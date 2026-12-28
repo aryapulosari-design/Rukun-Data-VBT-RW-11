@@ -1,0 +1,54 @@
+name: rukundata-dev
+services:
+  db:
+    image: postgres:16.16-bookworm
+    environment:
+      POSTGRES_USER: rd_owner
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Isi sandi migrasi lokal}
+      POSTGRES_DB: rd_local
+      APP_PASSWORD: ${APP_PASSWORD:?Isi sandi aplikasi lokal}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./init.sh:/docker-entrypoint-initdb.d/10-roles.sh:ro
+    ports:
+      - "127.0.0.1:55432:5432"
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U rd_owner -d rd_local"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+  migrate:
+    build:
+      context: ..
+      dockerfile: infrastructure/Dockerfile
+    image: rukundata:0.1.0
+    depends_on:
+      db:
+        condition: service_healthy
+    command: ["migrate"]
+    environment:
+      APP_ENV: local
+      MIGRATION_URL: postgres://rd_owner:${POSTGRES_PASSWORD}@db:5432/rd_local
+  api:
+    image: rukundata:0.1.0
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    ports:
+      - "127.0.0.1:5150:5150"
+    environment:
+      APP_ENV: local
+      APP_ORIGIN: ${APP_ORIGIN:-http://localhost:5173}
+      DATA_KEY: ${DATA_KEY:?Isi 32 byte dalam heksadesimal}
+      DATABASE_URL: postgres://rd_app:${APP_PASSWORD}@db:5432/rd_local
+      MAIL_DIR: /mail
+    volumes:
+      - mail:/mail
+    healthcheck:
+      test: ["CMD","curl","-fsS","http://127.0.0.1:5150/api/health/ready"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+volumes:
+  mail:
+  pgdata:

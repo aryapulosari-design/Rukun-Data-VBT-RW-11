@@ -1,0 +1,8 @@
+**
+!backend/
+!backend/Cargo.toml
+!backend/Cargo.lock
+!backend/src/
+!backend/src/**
+!backend/migration/
+!backend/migration/**

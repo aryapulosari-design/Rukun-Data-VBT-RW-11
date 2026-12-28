@@ -3,7 +3,13 @@
 **RukunData** adalah aplikasi internal pengurus RT dan RW yang dikembangkan oleh Velkira Studio untuk rencana uji coba di RW 11 Merjosari, Kota Malang. Uji coba dimulai dari satu RT dengan rencana perluasan hingga 18 RT setelah daftar wilayah dikonfirmasi pengurus.
 
 > **Status 0.1.0 · Pengembangan lokal**
-> Commit pertama hanya memuat README. Panduan menjalankan aplikasi di bawah memerlukan paket sumber lengkap. Gunakan data rekaan selama pengujian. Aplikasi belum siap untuk data penduduk asli.
+> Gunakan data rekaan selama pengujian. Aplikasi belum siap untuk data penduduk asli.
+
+[Panduan lokal](docs/LOCAL.md) · [Progres](docs/PROGRESS.md) · [Hasil uji](docs/TEST_RESULTS.md) · [Batasan](docs/KNOWN_ISSUES.md)
+
+![Halaman masuk RukunData di desktop](docs/screenshots/masuk-1366.png)
+
+[Lihat tampilan HP](docs/screenshots/masuk-390.png) · [Beranda Admin RW](docs/screenshots/admin-rw-390.png) · [Tambah RT sekaligus](docs/screenshots/tambah-rt-1366.png)
 
 ## Apa yang sudah bisa dilakukan?
 
@@ -20,9 +26,13 @@ Akun hanya tersedia melalui undangan. Setelah membuat kata sandi dan mengaktifka
 
 ## Menjalankan aplikasi di Windows
 
-Siapkan Windows x64, Node.js 26, Rust stable dengan Rustfmt dan Clippy, MSVC Build Tools C++ serta Windows SDK. Jalankan PowerShell dari folder utama paket sumber lengkap.
+Siapkan Windows x64, Node.js 26, Rust stable dengan Rustfmt dan Clippy, MSVC Build Tools C++ serta Windows SDK. Buka PowerShell. Jika proyek sudah tersedia, buka folder utamanya dan lewati langkah unduh.
 
 ```powershell
+# Unduh proyek sekali jika belum ada di komputer
+git clone https://github.com/aryapulosari-design/Rukun-Data-VBT-RW-11.git
+Set-Location Rukun-Data-VBT-RW-11
+
 # Instalasi pertama
 .\scripts\setup.ps1
 

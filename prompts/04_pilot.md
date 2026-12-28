@@ -1,0 +1,3 @@
+# Prompt untuk tahap 4 / Mutasi dan rekap
+
+Baca AGENTS.md, docs/00_MVP.md, docs/02_SRS.md, docs/16_Roadmap.md dan docs/superpowers/plans/2026-12-28-04-pilot.md. Periksa prasyarat dan kondisi repositori. Kerjakan hanya FR-23 sampai FR-30. Prioritaskan Rust. Mulai dari uji yang gagal, lalu implementasi minimum, uji lulus dan perapian. Gunakan kontrak api/openapi.json. Uji khusus kondisi berikut. Jaringan terputus setelah commit. Pastikan setiap tindakan punya pemeriksaan wilayah, kesalahan yang bisa dipahami dan jejak audit. Jangan mengakses data asli, mengubah produksi atau memperluas fase. Laporkan berkas, perubahan migrasi, tes yang benar-benar berjalan, hasil per ID, masalah tersisa dan petunjuk verifikasi lokal.

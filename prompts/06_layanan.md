@@ -1,0 +1,3 @@
+# Prompt untuk tahap 6 / Verifikasi dan persuratan
+
+Baca AGENTS.md, docs/00_MVP.md, docs/02_SRS.md, docs/16_Roadmap.md dan docs/superpowers/plans/2026-12-28-06-layanan.md. Periksa prasyarat dan kondisi repositori. Kerjakan hanya FR-34 sampai FR-39. Prioritaskan Rust. Mulai dari uji yang gagal, lalu implementasi minimum, uji lulus dan perapian. Gunakan kontrak api/openapi.json. Uji khusus kondisi berikut. Dua persetujuan serentak. Pastikan setiap tindakan punya pemeriksaan wilayah, kesalahan yang bisa dipahami dan jejak audit. Jangan mengakses data asli, mengubah produksi atau memperluas fase. Laporkan berkas, perubahan migrasi, tes yang benar-benar berjalan, hasil per ID, masalah tersisa dan petunjuk verifikasi lokal.

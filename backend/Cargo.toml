@@ -1,0 +1,32 @@
+[package]
+name = "rukundata"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+loco-rs = { version = "1.4", default-features = false, features = ["with-db","db-postgres","cache_inmem","cli","auth"] }
+axum = "0.8"
+tokio = { version = "1", features = ["full"] }
+sea-orm = { version = "2", default-features = false, features = ["runtime-tokio-rustls","sqlx-postgres","with-chrono","with-uuid","with-json"] }
+sea-orm-migration = { version = "2", default-features = false, features = ["sqlx-postgres","runtime-tokio-rustls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+async-trait = "0.1"
+uuid = { version = "1", features = ["v4","serde"] }
+chrono = { version = "0.4", features = ["serde"] }
+argon2 = "0.5"
+totp-rs = { version = "5", features = ["gen_secret","otpauth","qr"] }
+chacha20poly1305 = "0.10"
+sha2 = "0.10"
+hex = "0.4"
+validator = "0.20"
+dotenvy = "0.15"
+tower = { version = "0.5", features = ["util"] }
+
+[profile.dev]
+debug = 0
+[profile.dev.package.argon2]
+opt-level = 3
+[profile.dev.package.blake2]
+opt-level = 3

@@ -1,0 +1,4 @@
+RT,Kode Rumah,Alamat Domisili,Kode Warga,Nama Lengkap,NIK,Nomor KK,Hubungan KK,Domisili,Hunian,Tanggal Lahir,Mulai Tinggal,Jenis Kelamin
+01,A1-12,Blok A1 No 12,U-001,Contoh Satu,,,,Tetap,Milik,1980-03-20,2026-01-01,L
+01,A1-12,Blok A1 No 12,U-002,Contoh Dua,,,,Sementara,Kos,2004-04-08,2026-08-10,P
+02,B2-05,Blok B2 No 05,U-003,Contoh Tiga,,,,Tetap,Kontrak,1998-02-04,2026-09-01,P

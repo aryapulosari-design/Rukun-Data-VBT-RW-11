@@ -1,0 +1,17 @@
+.local/
+.env
+.env.*
+!.env.example
+**/target/
+node_modules/
+dist/
+*.log
+*.dump
+*.tsbuildinfo
+test-results/
+playwright-report/
+.local-mail/
+*.pem
+*.key
+*.pfx
+*.bak

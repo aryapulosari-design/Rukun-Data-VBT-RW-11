@@ -1,0 +1,3011 @@
+<!doctype html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RukunData 2.0 | Buku Produk</title><style>
+*{box-sizing:border-box}body{background:#f6f7f4;color:#172e2c;margin:0;font:16px/1.6 "Segoe UI",Arial,sans-serif}nav{position:fixed;top:0;bottom:0;width:245px;background:#103e36;padding:28px 18px;overflow:auto}nav a{display:block;color:white;text-decoration:none;padding:6px 8px;font-size:14px}nav a:hover{background:#24594c}nav small{color:#9ac6b2;margin-right:9px}nav strong{font-size:25px;color:white;padding-left:8px}main{margin-left:245px;max-width:1250px;padding:32px 4vw}article,header{padding:clamp(18px,3vw,48px);background:white;margin-bottom:26px;border:1px solid #dbe5df;border-radius:12px;overflow-wrap:anywhere}h1,h2,h3{line-height:1.18;letter-spacing:-.025em}h1{font-size:clamp(28px,3vw,42px);margin:15px 0 24px}h2{margin-top:40px;font-size:24px}header h1{font-size:clamp(38px,5vw,72px);max-width:800px}header p{max-width:700px;font-size:18px}a,.flag{color:#075c47}.flag{font-size:12px;letter-spacing:2px}table{border-collapse:collapse;font-size:14px;width:100%;min-width:620px}td,th{padding:10px 12px;text-align:left;border-bottom:1px solid #dae5de;vertical-align:top;min-width:84px;overflow-wrap:normal}th{background:#16483d;color:white}tr:nth-child(even){background:#f3f7f4}.sc,pre{overflow:auto}pre{background:#112e2b;color:#edf7f3;padding:18px;border-radius:8px;font-size:14px}code{font-size:14px}svg{width:100%;min-width:580px}svg text{text-anchor:middle;font:14px Arial;fill:#143b36}section{display:flex;gap:16px;align-items:start;flex-wrap:wrap}.desk,.phone{padding:18px;border:1px solid #c1d7cd;background:#f4f8f5;font-size:14px;border-radius:12px}.desk{flex:2;min-width:230px}.phone{flex:1;min-width:210px;max-width:300px;border:4px solid #21433a;border-radius:23px}.strip{padding:9px 0;border-bottom:1px solid #d8e3dd;display:flex;justify-content:space-between;gap:8px}.btn{display:block;background:#075c47;color:white;text-align:center;font-weight:bold;padding:10px;margin-top:16px;border-radius:6px}.warn{background:#fff2d9;color:#784412;padding:10px;margin-top:14px}h3{margin:10px 0}li{margin:5px 0}
+@media(max-width:850px){nav{position:static;width:auto;max-height:220px}main{margin:0;padding:12px}nav a{display:inline-block}nav strong{display:block}}
+@media print{nav{display:none}main{margin:0;padding:0}article,header{break-before:page;border:0;padding:0}header{break-before:auto}tr,svg{break-inside:avoid}table{min-width:0;font-size:10px}td,th{min-width:0;padding:4px;overflow-wrap:anywhere}pre{white-space:pre-wrap}body{font-size:12px}.sc{overflow:visible}h2,h3{break-after:avoid}}
+</style><nav><strong>RukunData</strong><a href="#start">Ringkasan produk</a><a href="#p0"><small>00</small> MVP</a><a href="#p1"><small>01</small> PRD</a><a href="#p2"><small>02</small> SRS</a><a href="#p3"><small>03</small> Aturan Bisnis</a><a href="#p4"><small>04</small> Alur dan Izin</a><a href="#p5"><small>05</small> Database</a><a href="#p6"><small>06</small> ERD</a><a href="#p7"><small>07</small> Arsitektur</a><a href="#p8"><small>08</small> API</a><a href="#p9"><small>09</small> Blueprint UI</a><a href="#p10"><small>10</small> Desain</a><a href="#p11"><small>11</small> Excel</a><a href="#p12"><small>12</small> Google Sheets</a><a href="#p13"><small>13</small> Privasi</a><a href="#p14"><small>14</small> Kasus Khusus</a><a href="#p15"><small>15</small> Matriks Uji</a><a href="#p16"><small>15</small> UAT</a><a href="#p17"><small>16</small> Roadmap</a><a href="#p18"><small>17</small> Hosting</a><a href="#p19"><small>18</small> CICD</a><a href="#p20"><small>19</small> Pemulihan</a><a href="#p21"><small>20</small> Operasional</a></nav><main><header id="start"><b class="flag">VELKIRA STUDIO &nbsp; / &nbsp; VERSI 2.0</b><h1>Pendataan warga<br>RT dan RW</h1><p>Rancangan untuk RW 11 Merjosari. Mulai dari satu RT, periksa hasil impor bersama pengurus, lalu perluas setelah saldo dan hak akses teruji.</p><p><a href="#p0">Baca MVP</a> &nbsp; · &nbsp; <a href="#p1">Buka PRD</a> &nbsp; · &nbsp; <a href="#p2">Telusuri SRS</a></p><h2>Contoh layar untuk data latihan</h2><section><div class="desk"><b class="flag">DESKTOP / RT 01</b><h3>Tinjau hasil impor</h3>Latihan.csv &nbsp; · &nbsp; 3 baris diperiksa<div class="strip"><b>Contoh Satu</b> <span>A1-12 &nbsp; · &nbsp; Baru</span></div><div class="strip"><b>Contoh Dua</b> <span>A1-12 &nbsp; · &nbsp; Baru</span></div><div class="warn">Baris 4 di luar RT 01. Minta pengurus RT terkait memeriksanya.</div><span class="btn">Simpan 2 warga RT 01</span></div><div class="phone"><b class="flag">HP / RT 01</b><h3>Rumah A1-12</h3>Blok A1 No 12<div class="strip">Penghuni <b>2</b></div><div class="strip">Tetap <b>1</b></div><div class="strip">Sementara <b>1</b></div><div class="strip">Belum terhubung KK <b>2</b></div><span class="btn">Tambah penghuni</span></div></section><p style="font-size:14px">Ilustrasi statis sebelum dan sesudah konfirmasi. Semua contoh memakai data fiktif. Menu dokumen dapat digunakan tanpa internet.</p></header><article id="p0"><b class="flag">RUKUNDATA &nbsp; / &nbsp; 00</b><h1 id="mvp-pilot-satu-rt">MVP / Pilot satu RT</h1>
+<p><strong>Keputusan produk</strong> — pilih satu RT yang bersedia menguji data lama dan memiliki contoh rumah dengan beberapa keluarga serta penghuni sementara. Nama RT ditentukan pengurus. Satu RW dengan 18 RT adalah cakupan rencana, bukan syarat agar pengguna pertama dapat bekerja.</p>
+<h2 id="pekerjaan-yang-harus-selesai-pada-hari-pertama">Pekerjaan yang harus selesai pada hari pertama</h2>
+<p>Ketua menerima undangan, mengaktifkan MFA, membuka wilayah, memilih Excel lama, memeriksa pemetaan dan mengesahkan kelompok valid. Ia mencari satu rumah, menambah satu penghuni, mencatat satu kepindahan lalu mengunduh laporan pada tanggal pilihan. RW dapat melihat agregat pilot. Operator teknis dapat memulihkan data tanpa memakai akun pengurus bersama.</p>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>Penentu</th>
+<th>P0 wajib sebelum pilot</th>
+<th>Ditunda</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pengguna</td>
+<td>Super Admin, Admin RW, Ketua RT dan sekretaris dengan izin minimum</td>
+<td>Akun warga di luar lingkup</td>
+</tr>
+<tr>
+<td>Data</td>
+<td>Rumah, KK, penghuni, kepemilikan, draf, riwayat, mutasi lokal, pemeriksaan ulang</td>
+<td>Perpindahan terotomasi lintas RT pada P1</td>
+</tr>
+<tr>
+<td>Impor</td>
+<td>XLSX, CSV, hasil unduhan Sheets, pemetaan, konflik, pembatalan</td>
+<td>Picker Google dan berkas gabungan RW pada P1</td>
+</tr>
+<tr>
+<td>Laporan</td>
+<td>Rekap agregat PDF dan XLSX, status kelengkapan, audit</td>
+<td>Pengesahan bulanan RW, surat dan arsip pada P1</td>
+</tr>
+<tr>
+<td>Infrastruktur</td>
+<td>HTTPS, MFA, isolasi wilayah, ekspor terbatas, cadangan, latihan pemulihan</td>
+<td>Flutter, peta dan perluasan SaaS pada P2</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="uji-demonstrasi-15-menit">Uji demonstrasi 15 menit</h2>
+<ol>
+<li>Menit 0–3. Masuk sebagai ketua. Pastikan wilayah benar dan belum ada penduduk. Impor Latihan.csv. Dua baris RT 01 valid dan satu RT 02 tertolak.</li>
+<li>Menit 3–6. Simpan dua baris. Ulangi impor tanpa perubahan. Tunjukkan dua penghuni dan satu rumah. Belum ada KK teridentifikasi.</li>
+<li>Menit 6–10. Tambah satu penghuni tetap ke rumah kedua, lalu keluarkan U-002 pada tanggal laporan melalui menu mutasi. Saldo akhir dua orang, dua rumah berpenghuni dan nol penghuni sementara.</li>
+<li>Menit 10–13. Unduh rekap, cocokkan saldo dan buka riwayat. Masuk sebagai sekretaris dan buktikan ia tidak dapat menyetujui impor.</li>
+<li>Menit 13–15. Tunjukkan hasil backup terakhir dan bukti pemulihan. Catat tugas yang membuat pengurus meminta bantuan.</li>
+</ol>
+<h2 id="kriteria-lanjut">Kriteria lanjut</h2>
+<ul>
+<li>[ ] Semua AT-01 sampai AT-30 dan NFR-01 sampai NFR-10 lulus pada build yang sama. Tidak ada isu penghalang terkait akses, kehilangan data atau saldo.</li>
+<li>[ ] Pengurus menyetujui daftar kolom, tujuan, wewenang, retensi dan hasil rekonsiliasi. Setiap konflik memiliki pemilik dan tanggal penyelesaian.</li>
+<li>[ ] Dua pengguna menyelesaikan tugas mandiri. Ada kontak dukungan, cadangan terverifikasi dan jalur kembali ke pencatatan lama dengan daftar perubahan sejak cutover.</li>
+<li>[ ] Sebelum skala RW, AT-31 sampai AT-39 dan regresi P0 lulus. AT-40 sampai AT-42 berlaku saat ekspansi P2.</li>
+</ul>
+<p>Jika syarat gagal, tunda perluasan, pertahankan sumber lama sebagai acuan dan perbaiki temuan di lingkungan uji. Pencatatan resmi hanya mempunyai satu sumber aktif pada satu waktu.</p>
+</article><article id="p1"><b class="flag">RUKUNDATA &nbsp; / &nbsp; 01</b><h1 id="rukundata">RukunData</h1>
+<h2 id="dokumen-kebutuhan-produk-untuk-pengurus-rt-dan-rw">Dokumen kebutuhan produk untuk pengurus RT dan RW</h2>
+<p><strong>Draf 2.0 • 28 Desember 2026</strong><br>Velkira Studio / Uji coba RW 11 Merjosari, Kota Malang<br>Nama produk masih sementara. Dokumen ini menjadi acuan pengembangan dan uji penerimaan.</p>
+<h2 id="1-masalah-yang-ingin-diselesaikan">1. Masalah yang ingin diselesaikan</h2>
+<p>Pengurus sudah memiliki Excel. Memindahkannya ke aplikasi harus mengurangi pekerjaan mereka. Ketua RT perlu menjawab “Siapa yang masih tinggal di rumah A1/12?” meski pemiliknya tinggal di tempat lain. Ketua RW perlu menjawab “RT mana yang sudah memeriksa data bulan ini?” tanpa mengumpulkan ulang 18 file.</p>
+<p>Mulai dari satu RT yang memiliki data rumah, keluarga dan penghuni sementara. Siapkan RT 01–18 sebagai konfigurasi awal yang dapat diubah. Konfirmasi daftar aktif kepada RW sebelum membuka akun. Jangan memakai angka KK dari profil publik sebagai saldo awal.</p>
+<p><strong>Sumber kebenaran setelah migrasi</strong> adalah catatan terkonfirmasi di PostgreSQL. File Excel dan Google Sheets adalah sumber masukan. Perubahan di luar aplikasi baru berlaku setelah pengurus memeriksa dan menyetujui perbedaannya.</p>
+<h2 id="2-batas-rilis">2. Batas rilis</h2>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>Rilis</th>
+<th>Yang harus bisa dilakukan pengurus</th>
+<th>Syarat selesai</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P0 • Uji coba</td>
+<td>Masuk, kelola wilayah, catat rumah dan KK, input manual, impor XLSX/CSV dan hasil unduhan Sheets, tinjau perubahan, catat mutasi, ekspor rekap, audit</td>
+<td>Satu RT merekonsiliasi data dan tim berhasil memulihkan cadangan</td>
+</tr>
+<tr>
+<td>P1 • Peluncuran RW</td>
+<td>Pilih Google Sheets privat langsung, impor beberapa RT, pantau verifikasi bulanan, buat surat dan arsipkan PDF</td>
+<td>Semua skenario akses dan impor lintas wilayah lulus sebelum perluasan</td>
+</tr>
+<tr>
+<td>P2 • Pengembangan</td>
+<td>Peta internal, Flutter dan onboarding RW kedua dengan isolasi data</td>
+<td>Ada kebutuhan terkonfirmasi dan pengujian pemisahan RW</td>
+</tr>
+</tbody>
+</table></div>
+<p>Ruang lingkup tidak mencakup iuran, transaksi keuangan, akun warga, pencarian identitas publik, sinkronisasi dua arah, OCR, atau perubahan data resmi Dukcapil. Penggunaan komersial memakai perangkat lunak yang sama dengan konfigurasi tiap RW terpisah. Data uji coba Merjosari dilarang menjadi materi demo pelanggan lain.</p>
+<h2 id="3-pengguna-dan-izin">3. Pengguna dan izin</h2>
+<p>Setiap orang memiliki akun pribadi. Jabatan, wilayah dan masa tugas ditentukan melalui penugasan. Izin yang tidak diberikan ditolak oleh server, termasuk untuk unduhan dan pekerjaan latar belakang.</p>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>Tindakan</th>
+<th>Super Admin Velkira</th>
+<th>Admin RW</th>
+<th>Ketua RT</th>
+<th>Sekretaris</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Membuat RW dan admin pertamanya</td>
+<td>Ya</td>
+<td>Tidak</td>
+<td>Tidak</td>
+<td>Tidak</td>
+</tr>
+<tr>
+<td>Membuat RT dan akun pengurus RT</td>
+<td>Ya</td>
+<td>Dalam RW sendiri</td>
+<td>Tidak</td>
+<td>Tidak</td>
+</tr>
+<tr>
+<td>Mengatur sekretaris</td>
+<td>Ya</td>
+<td>Dalam RW sendiri</td>
+<td>Mengusulkan</td>
+<td>Tidak</td>
+</tr>
+<tr>
+<td>Rekap</td>
+<td>Status layanan</td>
+<td>Semua RT sendiri</td>
+<td>RT sendiri</td>
+<td>Sesuai tugas</td>
+</tr>
+<tr>
+<td>Membaca detail dan mengubah warga</td>
+<td>Tidak secara bawaan</td>
+<td>Izin khusus berjangka</td>
+<td>RT sendiri</td>
+<td>Hanya izin yang diberikan</td>
+</tr>
+<tr>
+<td>Menyiapkan impor</td>
+<td>Tidak</td>
+<td>Izin impor RW</td>
+<td>RT sendiri</td>
+<td>Jika ditugaskan</td>
+</tr>
+<tr>
+<td>Menyetujui impor</td>
+<td>Tidak</td>
+<td>Izin impor RW</td>
+<td>RT sendiri</td>
+<td>Tidak</td>
+</tr>
+<tr>
+<td>Ekspor identitas lengkap</td>
+<td>Tidak</td>
+<td>Persetujuan khusus</td>
+<td>Persetujuan khusus</td>
+<td>Tidak</td>
+</tr>
+<tr>
+<td>Verifikasi akhir bulan</td>
+<td>Tidak</td>
+<td>Pantau dan buka ulang dengan alasan</td>
+<td>RT sendiri</td>
+<td>Siapkan draf</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Pergantian ketua.</strong> Admin memilih pengurus lama, calon pengganti dan tanggal efektif. Sistem menampilkan tugas terbuka. Saat pergantian, tutup penugasan lama, cabut sesi dan izin unduh, lalu aktifkan pengganti setelah undangan diterima. Jika aktivasi tertunda, tandai jabatan kosong. Data dan riwayat tetap milik wilayah. Cegah pencabutan admin RW terakhir tanpa pengganti atau prosedur pemulihan.</p>
+<h2 id="4-alur-layar-dan-kebutuhan-fungsional">4. Alur layar dan kebutuhan fungsional</h2>
+<h3 id="rd-01-identitas-dan-penyiapan-wilayah">RD-01 • Identitas dan penyiapan wilayah</h3>
+<p>Super Admin membuat RW dengan kelurahan dan kota, lalu RT satuan atau rentang nomor. Tolak RT ganda dalam RW yang sama. Akun baru menerima tautan aktivasi sekali pakai dengan masa berlaku 24 jam. Setelah kedaluwarsa, kirim undangan baru dan batalkan yang lama. Wajibkan verifikasi dua langkah untuk pengurus. Jika satu orang memegang dua jabatan, tampilkan pilihan wilayah aktif dan minta konfirmasi ketika berpindah.</p>
+<h3 id="rd-02-beranda">RD-02 • Beranda</h3>
+<p>Di HP, tampilkan wilayah aktif, pencarian, tombol Tambah warga dan Impor, lalu jumlah penghuni, KK teridentifikasi, rumah dan draf. Di laptop, tambahkan tabel RT dengan tanggal pembaruan, penanggung jawab dan status. Klik angka membuka daftar terfilter sesuai hak akses. Jika data belum masuk, tampilkan “Belum didata” agar tidak terbaca sebagai nol.</p>
+<p>Urutan status bulanan adalah Belum didata, Draf, Perlu pemeriksaan dan Terverifikasi. Ketua RT melihat total, selisih dan baris tertunda sebelum menandai selesai. Setiap koreksi setelah verifikasi membuka ulang bulan terdampak, mencatat alasan dan mempertahankan versi laporan terdahulu.</p>
+<h3 id="rd-03-rumah-kepemilikan-dan-penghuni">RD-03 • Rumah, kepemilikan dan penghuni</h3>
+<p>Daftarkan rumah kosong tanpa membuat warga fiktif. Simpan kode rumah per RT, alamat, blok, nomor dan unit bila ada. Bedakan rumah kosong yang telah diperiksa dari rumah yang statusnya belum diketahui. Catat pemilik secara terpisah jika diperlukan. Pemilik di luar wilayah tidak menambah jumlah penghuni. Satu rumah dapat ditempati beberapa KK dan penghuni kos. Perubahan alamat tidak menghapus riwayat.</p>
+<h3 id="rd-04-kk-dan-individu">RD-04 • KK dan individu</h3>
+<p>Cari berdasarkan nama atau kode rumah. Pencarian NIK utuh memerlukan izin dan tidak menampilkan saran identitas lintas RT. Pilih rumah, pilih atau tambah KK jika diketahui, lalu isi orang. Gunakan kode internal stabil untuk warga tanpa NIK. KK kosong tidak membuat satu keluarga bersama. Catat hubungan keluarga secara terpisah dari hunian. Peringatkan jika ada dua kepala aktif pada KK yang sama. Alamat KK tidak otomatis ikut berubah saat pindah kos.</p>
+<p>Simpan draf bila data wajib belum lengkap. Data opsional yang belum diketahui tetap kosong. Informasi pendidikan, pekerjaan, agama dan kontak hanya diaktifkan jika RW mendokumentasikan tujuan dan kewenangan. Jangan meminta foto KTP atau KK pada versi awal.</p>
+<h3 id="rd-05-migrasi-dan-pembaruan-massal">RD-05 • Migrasi dan pembaruan massal</h3>
+<p>Masuk ke Manajemen Data, pilih sumber, wilayah, lembar dan baris judul. Cocokkan kolom lama, periksa sampel tersamarkan lalu jalankan validasi. Tampilkan jumlah baru, berubah, tetap, konflik dan ditolak per RT. Jumlah kelima kelompok harus sama dengan baris nonkosong. Unduh laporan koreksi berisi nomor baris, kolom, kode masalah dan tindakan. Jangan menyalin NIK atau KK penuh ke laporan ini.</p>
+<p>Mode awal hanya menambahkan data baru. Mode pembaruan memerlukan pilihan eksplisit per perubahan. Sel kosong tidak menimpa nilai lama. Baris yang hilang tidak menandakan pindah. Pengurus dapat menyimpan hanya kelompok valid yang seluruh relasinya siap. Jika satu kelompok gagal, batalkan transaksi kelompok itu dan tampilkan hasil lainnya. Rincian ada di panduan 11.</p>
+<h3 id="rd-06-mutasi-dan-koreksi">RD-06 • Mutasi dan koreksi</h3>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>Kejadian</th>
+<th>Data minimum</th>
+<th>Dampak pada tanggal efektif</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lahir</td>
+<td>Nama, tanggal, rumah, wali atau relasi bila tersedia</td>
+<td>Tambah individu dan hunian setelah dikonfirmasi</td>
+</tr>
+<tr>
+<td>Masuk</td>
+<td>Warga, tujuan, tanggal, domisili</td>
+<td>Buka hunian setelah pemeriksaan duplikat</td>
+</tr>
+<tr>
+<td>Pindah rumah satu RT</td>
+<td>Rumah baru dan tanggal</td>
+<td>Tutup hunian lama lalu buka hunian baru</td>
+</tr>
+<tr>
+<td>Pindah antar-RT satu RW</td>
+<td>Usulan RT asal, tujuan, tanggal dan penerimaan RT tujuan</td>
+<td>Alihkan hak lihat aktif dan hunian dalam satu transaksi</td>
+</tr>
+<tr>
+<td>Keluar RW</td>
+<td>Tanggal dan alasan minimum</td>
+<td>Tutup hunian aktif. Jangan salin identitas ke RW lain</td>
+</tr>
+<tr>
+<td>Meninggal</td>
+<td>Tanggal dan verifikasi pengurus</td>
+<td>Akhiri hunian serta keanggotaan aktif, pertahankan riwayat sesuai retensi</td>
+</tr>
+</tbody>
+</table></div>
+<p>Selama usulan pindah menunggu atau ditolak, warga tetap dihitung di asal. Tujuan hanya melihat data yang perlu untuk mengambil keputusan. Jika salah tanggal, pengurus membuat koreksi beralasan. Tolak rentang tumpang tindih, tanggal sebelum lahir dan mutasi aktif setelah meninggal. Perubahan mundur wajib memperlihatkan bulan laporan yang ikut berubah.</p>
+<h3 id="rd-07-rekap-dan-ekspor">RD-07 • Rekap dan ekspor</h3>
+<p>Pilih tanggal acuan, RT dan jenis rekap. Rekap PDF mencantumkan periode, wilayah, waktu pembuatan WIB, cakupan verifikasi dan versi. XLSX berisi angka agregat secara bawaan. Ekspor detail memerlukan tujuan, izin terpisah, autentikasi ulang dan catatan audit. Batasi tautan unduh privat hingga 15 menit, cek kembali izin saat diunduh.</p>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>Ukuran</th>
+<th>Definisi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Penghuni aktif</td>
+<td>Orang unik dengan hunian terkonfirmasi yang mencakup tanggal laporan</td>
+</tr>
+<tr>
+<td>Tetap dan sementara</td>
+<td>Dua kategori domisili yang jumlahnya sama dengan penghuni aktif</td>
+</tr>
+<tr>
+<td>KK teridentifikasi</td>
+<td>KK unik yang memiliki sedikitnya satu penghuni aktif dalam cakupan. Hitung ulang di RW agar KK lintas RT tidak terhitung dua kali</td>
+</tr>
+<tr>
+<td>Belum terhubung KK</td>
+<td>Orang aktif yang belum memiliki relasi KK. Laporkan terpisah</td>
+</tr>
+<tr>
+<td>Rumah dihuni</td>
+<td>Rumah unik dengan sedikitnya satu penghuni aktif</td>
+</tr>
+<tr>
+<td>Cakupan verifikasi</td>
+<td>Banyak RT terverifikasi dibagi jumlah RT aktif pada periode itu. Tampilkan “Belum tersedia” jika penyebut nol</td>
+</tr>
+<tr>
+<td>Saldo akhir</td>
+<td>Saldo awal ditambah lahir dan masuk, dikurangi meninggal dan keluar, ditambah koreksi bersih. Pindah internal RW berdampak nol pada total RW</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="rd-08-persuratan-dan-folder-dokumen">RD-08 • Persuratan dan folder dokumen</h3>
+<p>Pengurus memilih warga dan templat yang disetujui RW, memeriksa isian, menyimpan draf, lalu mengajukan persetujuan sesuai jenis surat. Setelah disetujui, sistem mengalokasikan nomor unik per penerbit, jenis dan tahun secara atomik. Simpan PDF privat beserta versi templat. Surat dibatalkan tetap memiliki nomor dan alasan. Pengganti memperoleh nomor baru dan referensi ke surat lama. Konfirmasi format nomor, penandatangan dan jenis surat dengan pengurus sebelum aktivasi.</p>
+<p>Arsip menampilkan folder wilayah, tahun, bulan dan jenis surat. Pencarian memakai nomor atau tanggal. Simpan berkas dengan ID acak tanpa NIK di nama file. Pemeriksaan izin berlaku juga saat membuka tautan langsung. Jangan menyimpan dokumen identitas dalam repositori proyek.</p>
+<h3 id="rd-09-pengalaman-penggunaan">RD-09 • Pengalaman penggunaan</h3>
+<p>Gunakan bahasa Indonesia, tanggal lokal, ukuran teks utama minimal 16 px dan sasaran sentuh minimal 44 px. Tampilkan label selain warna. Di layar 360 px gunakan kartu ringkas dan detail yang dapat dibuka. Saat jaringan putus, hentikan pengiriman dan sediakan pemeriksaan status sebelum mencoba lagi. PWA hanya menyimpan aset statis publik. Jangan menyimpan daftar warga, dokumen atau respons API di cache luring.</p>
+<h2 id="5-target-penerimaan-yang-diusulkan">5. Target penerimaan yang diusulkan</h2>
+<ul>
+<li>Pada data uji 10.000 penghuni dan 20 pengguna bersamaan, 95% pencarian selesai dalam 2 detik dan beranda dalam 3 detik. Catat konfigurasi server dan beban saat mengukur.</li>
+<li>Pratinjau 1.000 baris standar selesai dalam 60 detik pada server uji. Impor besar menampilkan progres. Semua angka ini target pengujian.</li>
+<li>Impor ulang tanpa perubahan menghasilkan nol warga tambahan. Selisih rekap harus terjelaskan per baris. Setiap kasus akses lintas wilayah tanpa izin wajib ditolak.</li>
+<li>Dua pengurus uji dapat mencari rumah, mencatat penghuni dan mengunduh rekap tanpa pendamping setelah satu sesi pelatihan.</li>
+<li>Target kehilangan data maksimal 24 jam dan pemulihan maksimal 4 jam. Uji dengan pemulihan nyata sebelum data produksi.</li>
+</ul>
+<h2 id="6-keputusan-sebelum-peluncuran">6. Keputusan sebelum peluncuran</h2>
+<p>RW mengesahkan daftar wilayah, pemegang izin, tujuan penggunaan atribut, periode simpan, prosedur koreksi warga serta format surat. Tim teknis menguji 2–3 struktur Excel yang sudah disamarkan, menilai lokasi penyimpanan dan menyiapkan akun organisasi. Pengurus dan pengembang menandatangani hasil uji pada dokumen 15. Jika izin integrasi Google belum siap, tetap gunakan jalur unduh XLSX.</p>
+<p>Rujukan wilayah tersedia pada <a href="https://rw11merjosari.org/tentang-kami/">profil RW XI</a> dan <a href="https://rw11merjosari.org/2026/08/27/rw-xi-merjosari-sambut-tim-verifikasi-lapangan-proklim-utama-2026-klhk-dan-dlh-jatim/">kegiatan RT 01–18</a>.</p>
+<h2 id="7-ukuran-keberhasilan-produk">7. Ukuran keberhasilan produk</h2>
+<p>Pada bulan pertama pilot, ukur waktu menghasilkan rekap dari permintaan sampai unduhan. Bandingkan median tiga tugas yang sama di Excel dan RukunData dengan pengurus yang sama. Target usulan adalah penurunan waktu 30% tanpa selisih yang tidak dijelaskan. Jika baseline belum diukur, laporkan menit aktual. Catat juga jumlah koreksi per 100 baris, tiket dukungan dan penyebab penundaan. Jangan mengirim isi catatan warga ke analitik.</p>
+<h2 id="8-prioritas-dan-keputusan">8. Prioritas dan keputusan</h2>
+<p>Dokumen MVP menetapkan urutan rilis. SRS mendefinisikan perilaku terukur. Aturan bisnis mengatur pengecualian. Jika terjadi pertentangan, hentikan perubahan yang berisiko pada data, catat keputusan pengurus dan perbarui semua artefak terkait. Versi ini menambahkan persyaratan pemulihan akun, pemekaran RT, pengalihan kepemilikan, pergantian KK, konflik pembaruan, operasional dan pengujian.</p>
+</article><article id="p2"><b class="flag">RUKUNDATA &nbsp; / &nbsp; 02</b><h1 id="srs-spesifikasi-kebutuhan-perangkat-lunak">SRS / Spesifikasi kebutuhan perangkat lunak</h1>
+<p><strong>RukunData 2.0 · 28 Desember 2026</strong><br>Berlaku untuk web PWA internal, API Rust, worker dan basis data. P0 adalah pilot satu RT. P1 memperluas ke seluruh RW. P2 menyiapkan perubahan wilayah dan pelanggan baru. Seluruh butir berikut merupakan persyaratan yang akan dibuktikan, belum hasil pengujian.</p>
+<h2 id="lingkungan-dan-antarmuka">Lingkungan dan antarmuka</h2>
+<p>Browser modern pada Android dan desktop dengan HTTPS, lebar minimum 360 piksel CSS, keyboard atau sentuh. Server memakai PostgreSQL 16, penyimpanan privat, SMTP, serta OAuth Google opsional. Jika SMTP gagal, undangan tetap tertunda dan dapat dikirim ulang. Jika penyimpanan gagal, jangan menandai dokumen tersedia. Tanpa Google, gunakan XLSX. Koneksi internet diperlukan untuk data pribadi. Semua penulisan membawa konteks penugasan aktif, ID permintaan, serta versi untuk perubahan data.</p>
+<h2 id="kebutuhan-fungsional">Kebutuhan fungsional</h2>
+<p>Kondisi awal untuk setiap tugas pengurus adalah sesi aktif, peran sesuai dan wilayah dipilih. Pengecualian berlaku untuk aktivasi dan pemulihan. Setiap kegagalan mempertahankan status konsisten dan menampilkan tindakan pemulihan.</p>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Rilis</th>
+<th>Modul</th>
+<th>Aktor</th>
+<th>Perilaku wajib</th>
+<th>Bukti penerimaan</th>
+<th>Uji</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FR-01</td>
+<td>P0</td>
+<td>Wilayah</td>
+<td>Super Admin</td>
+<td>Buat RW dan RT unik per induk</td>
+<td>Duplikat kedua ditolak, RW 12 tetap bisa dibuatkan RT 01</td>
+<td>AT-01</td>
+</tr>
+<tr>
+<td>FR-02</td>
+<td>P0</td>
+<td>Akun</td>
+<td>Admin RW</td>
+<td>Undang ketua RT dalam wilayahnya</td>
+<td>Aktivasi pertama yang sah berhasil sekali, sisanya ditolak</td>
+<td>AT-02</td>
+</tr>
+<tr>
+<td>FR-03</td>
+<td>P0</td>
+<td>Akun</td>
+<td>Pengurus</td>
+<td>Masuk dengan sandi dan faktor kedua</td>
+<td>Tidak ada sesi bisnis hingga faktor kedua valid</td>
+<td>AT-03</td>
+</tr>
+<tr>
+<td>FR-04</td>
+<td>P0</td>
+<td>Akun</td>
+<td>Pengurus</td>
+<td>Pulihkan sandi melalui tautan sekali pakai</td>
+<td>Tautan lama gagal, sesi lama dicabut setelah reset berhasil</td>
+<td>AT-04</td>
+</tr>
+<tr>
+<td>FR-05</td>
+<td>P0</td>
+<td>Akun</td>
+<td>Admin RW</td>
+<td>Ganti ketua dan hentikan akses lama</td>
+<td>Pengurus lama tidak dapat mengunduh, riwayat tetap ada</td>
+<td>AT-05</td>
+</tr>
+<tr>
+<td>FR-06</td>
+<td>P0</td>
+<td>Akses</td>
+<td>Sekretaris</td>
+<td>Batasi tindakan sesuai penugasan</td>
+<td>Draf tersimpan dan konfirmasi ditolak</td>
+<td>AT-06</td>
+</tr>
+<tr>
+<td>FR-07</td>
+<td>P0</td>
+<td>Akses</td>
+<td>Ketua RT</td>
+<td>Batasi seluruh pembacaan ke wilayah aktif</td>
+<td>Tidak ada detail, jumlah atau unduhan lintas wilayah</td>
+<td>AT-07</td>
+</tr>
+<tr>
+<td>FR-08</td>
+<td>P0</td>
+<td>Rumah</td>
+<td>Ketua RT</td>
+<td>Daftarkan rumah tanpa penghuni</td>
+<td>Rumah bertambah satu, jumlah orang tetap</td>
+<td>AT-08</td>
+</tr>
+<tr>
+<td>FR-09</td>
+<td>P0</td>
+<td>Rumah</td>
+<td>Ketua RT</td>
+<td>Simpan riwayat kepemilikan</td>
+<td>Hanya riwayat rumah terpilih berubah, jumlah penghuni tetap</td>
+<td>AT-09</td>
+</tr>
+<tr>
+<td>FR-10</td>
+<td>P0</td>
+<td>Warga</td>
+<td>Operator</td>
+<td>Simpan draf dan aktifkan setelah data wajib lengkap</td>
+<td>Draf tidak dihitung sampai konfirmasi</td>
+<td>AT-10</td>
+</tr>
+<tr>
+<td>FR-11</td>
+<td>P0</td>
+<td>KK</td>
+<td>Ketua RT</td>
+<td>Hubungkan beberapa KK pada satu rumah</td>
+<td>Satu rumah, dua KK dan satu orang tanpa relasi KK</td>
+<td>AT-11</td>
+</tr>
+<tr>
+<td>FR-12</td>
+<td>P0</td>
+<td>KK</td>
+<td>Ketua RT</td>
+<td>Tutup keanggotaan lama saat pemisahan KK</td>
+<td>Laporan Januari memakai KK lama, Februari memakai KK baru</td>
+<td>AT-12</td>
+</tr>
+<tr>
+<td>FR-13</td>
+<td>P0</td>
+<td>KK</td>
+<td>Ketua RT</td>
+<td>Tangani perubahan kepala KK</td>
+<td>Status menunggu sampai disetujui, maksimal satu kepala aktif</td>
+<td>AT-13</td>
+</tr>
+<tr>
+<td>FR-14</td>
+<td>P0</td>
+<td>Pencarian</td>
+<td>Pengurus</td>
+<td>Cari nama, alamat atau kode dengan hasil tersaring</td>
+<td>Dua hasil terpisah dengan alamat dan identitas tersamarkan</td>
+<td>AT-14</td>
+</tr>
+<tr>
+<td>FR-15</td>
+<td>P0</td>
+<td>Impor</td>
+<td>Ketua RT</td>
+<td>Baca XLSX, CSV dan XLSX hasil unduhan Sheets</td>
+<td>Setiap jalur menghasilkan dua orang dan satu rumah</td>
+<td>AT-15</td>
+</tr>
+<tr>
+<td>FR-16</td>
+<td>P0</td>
+<td>Impor</td>
+<td>Operator</td>
+<td>Petakan judul lama dan tinjau nilai</td>
+<td>Lanjut diblokir sampai hanya satu sumber dipilih</td>
+<td>AT-16</td>
+</tr>
+<tr>
+<td>FR-17</td>
+<td>P0</td>
+<td>Impor</td>
+<td>Operator</td>
+<td>Tahan identitas yang berisiko berubah</td>
+<td>Angka ditahan, teks dipertahankan tepat termasuk nol awal</td>
+<td>AT-17</td>
+</tr>
+<tr>
+<td>FR-18</td>
+<td>P0</td>
+<td>Impor</td>
+<td>Ketua RT</td>
+<td>Tolak baris di luar wilayah akun</td>
+<td>Dua baris dapat disimpan, satu ditolak</td>
+<td>AT-18</td>
+</tr>
+<tr>
+<td>FR-19</td>
+<td>P0</td>
+<td>Impor</td>
+<td>Ketua RT</td>
+<td>Deduplikasi kode dan konflik NIK</td>
+<td>Kedua baris berkonflik, tidak ada penggabungan otomatis</td>
+<td>AT-19</td>
+</tr>
+<tr>
+<td>FR-20</td>
+<td>P0</td>
+<td>Impor</td>
+<td>Ketua RT</td>
+<td>Cegah penulisan berulang</td>
+<td>Satu hasil proses, impor berikutnya nol tambahan</td>
+<td>AT-20</td>
+</tr>
+<tr>
+<td>FR-21</td>
+<td>P0</td>
+<td>Impor</td>
+<td>Ketua RT</td>
+<td>Lindungi data setelah pembaruan parsial</td>
+<td>Hunian lama tetap dan orang tidak otomatis pindah</td>
+<td>AT-21</td>
+</tr>
+<tr>
+<td>FR-22</td>
+<td>P0</td>
+<td>Impor</td>
+<td>Ketua RT</td>
+<td>Batalkan kelompok yang masih memenuhi syarat</td>
+<td>Hanya kelompok independen yang utuh dipulihkan</td>
+<td>AT-22</td>
+</tr>
+<tr>
+<td>FR-23</td>
+<td>P0</td>
+<td>Mutasi</td>
+<td>Ketua RT</td>
+<td>Catat kelahiran dan kematian efektif</td>
+<td>Saldo tetap dengan dua kejadian terpisah</td>
+<td>AT-23</td>
+</tr>
+<tr>
+<td>FR-24</td>
+<td>P0</td>
+<td>Mutasi</td>
+<td>Ketua RT</td>
+<td>Pertahankan riwayat kembali tinggal</td>
+<td>Satu orang, dua periode, jeda tidak dihitung</td>
+<td>AT-24</td>
+</tr>
+<tr>
+<td>FR-25</td>
+<td>P0</td>
+<td>Mutasi</td>
+<td>Ketua RT</td>
+<td>Pindahkan rumah tanpa menambah warga</td>
+<td>Rumah tujuan aktif dan total orang tetap</td>
+<td>AT-25</td>
+</tr>
+<tr>
+<td>FR-26</td>
+<td>P0</td>
+<td>Konflik</td>
+<td>Operator</td>
+<td>Deteksi perubahan bersamaan</td>
+<td>Penulisan kedua menerima 409 dan pilihan muat ulang</td>
+<td>AT-26</td>
+</tr>
+<tr>
+<td>FR-27</td>
+<td>P0</td>
+<td>Rekap</td>
+<td>Ketua RT</td>
+<td>Hitung saldo dan ekspor agregat</td>
+<td>Dua orang, satu rumah, dua tanpa KK dan tanpa NIK</td>
+<td>AT-27</td>
+</tr>
+<tr>
+<td>FR-28</td>
+<td>P0</td>
+<td>Audit</td>
+<td>Admin RW</td>
+<td>Catat akses khusus dan tindakan pengurus</td>
+<td>Aktor, waktu, objek dan alasan tersedia tanpa identitas mentah</td>
+<td>AT-28</td>
+</tr>
+<tr>
+<td>FR-29</td>
+<td>P0</td>
+<td>PWA</td>
+<td>Pengurus</td>
+<td>Pulihkan status saat koneksi terputus</td>
+<td>Status diambil dari server, tidak ada pengiriman ganda</td>
+<td>AT-29</td>
+</tr>
+<tr>
+<td>FR-30</td>
+<td>P0</td>
+<td>Pemulihan</td>
+<td>Operator teknis</td>
+<td>Pulihkan salinan di lingkungan terpisah</td>
+<td>Jumlah cocok, akses terpisah, usia dan durasi tercatat</td>
+<td>AT-30</td>
+</tr>
+<tr>
+<td>FR-31</td>
+<td>P1</td>
+<td>Google</td>
+<td>Ketua RT</td>
+<td>Ambil rentang privat yang dipilih</td>
+<td>Konfirmasi berhenti tanpa perubahan dan tersedia jalur XLSX</td>
+<td>AT-31</td>
+</tr>
+<tr>
+<td>FR-32</td>
+<td>P1</td>
+<td>Google</td>
+<td>Ketua RT</td>
+<td>Periksa ulang versi sumber</td>
+<td>Versi lama ditolak dan perbedaan baru ditampilkan</td>
+<td>AT-32</td>
+</tr>
+<tr>
+<td>FR-33</td>
+<td>P1</td>
+<td>Impor</td>
+<td>Admin RW</td>
+<td>Impor lintas RT dengan izin aktif</td>
+<td>Tiga orang, dua rumah, rekap per RT 2 dan 1</td>
+<td>AT-33</td>
+</tr>
+<tr>
+<td>FR-34</td>
+<td>P1</td>
+<td>Mutasi</td>
+<td>Ketua RT</td>
+<td>Alihkan warga antar-RT dengan persetujuan</td>
+<td>Penolakan mempertahankan asal, penerimaan mengubah RT sekali</td>
+<td>AT-34</td>
+</tr>
+<tr>
+<td>FR-35</td>
+<td>P1</td>
+<td>Rekap</td>
+<td>Ketua RT</td>
+<td>Verifikasi dan revisi laporan bulanan</td>
+<td>Versi terdahulu utuh, bulan terdampak perlu verifikasi ulang</td>
+<td>AT-35</td>
+</tr>
+<tr>
+<td>FR-36</td>
+<td>P1</td>
+<td>Rekap</td>
+<td>Admin RW</td>
+<td>Pantau cakupan tanpa menggandakan KK</td>
+<td>Satu KK unik tingkat RW dan cakupan 1 dari 2</td>
+<td>AT-36</td>
+</tr>
+<tr>
+<td>FR-37</td>
+<td>P1</td>
+<td>Surat</td>
+<td>Penerbit</td>
+<td>Alokasikan nomor unik dan simpan arsip privat</td>
+<td>Nomor berbeda, tiap PDF sesuai versi templat</td>
+<td>AT-37</td>
+</tr>
+<tr>
+<td>FR-38</td>
+<td>P1</td>
+<td>Surat</td>
+<td>Penerbit</td>
+<td>Batalkan dan terbitkan pengganti</td>
+<td>Nomor lama tidak digunakan ulang, referensi asal tersimpan</td>
+<td>AT-38</td>
+</tr>
+<tr>
+<td>FR-39</td>
+<td>P1</td>
+<td>Dokumen</td>
+<td>Pengurus</td>
+<td>Batasi unduhan sesuai hak saat akses</td>
+<td>Tautan ditolak walau belum kedaluwarsa</td>
+<td>AT-39</td>
+</tr>
+<tr>
+<td>FR-40</td>
+<td>P2</td>
+<td>Wilayah</td>
+<td>Admin RW</td>
+<td>Pecah atau gabung RT dengan tanggal efektif</td>
+<td>Aktivasi ditahan sampai pemetaan lengkap dan total RW cocok</td>
+<td>AT-40</td>
+</tr>
+<tr>
+<td>FR-41</td>
+<td>P2</td>
+<td>Pelanggan</td>
+<td>Super Admin</td>
+<td>Aktifkan RW terpisah tanpa menyalin data pilot</td>
+<td>Rekap RW baru kosong sampai datanya sendiri ditambahkan</td>
+<td>AT-41</td>
+</tr>
+<tr>
+<td>FR-42</td>
+<td>P2</td>
+<td>Pelanggan</td>
+<td>Admin RW</td>
+<td>Akhiri layanan melalui serah terima terverifikasi</td>
+<td>Akses tertutup dan jadwal penghapusan terdokumentasi</td>
+<td>AT-42</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="kebutuhan-nonfungsional">Kebutuhan nonfungsional</h2>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Batas penerimaan</th>
+<th>Metode pembuktian</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NFR-01</td>
+<td>p95 pencarian ≤2 detik dan dashboard ≤3 detik</td>
+<td>20 sesi serentak pada 10.000 penghuni sintetis, 5 menit setelah pemanasan, catat latensi dari browser dan tingkat gagal</td>
+</tr>
+<tr>
+<td>NFR-02</td>
+<td>1.000 baris standar siap ditinjau ≤60 detik</td>
+<td>Ulang tiga kali dan laporkan yang paling lambat beserta beban server</td>
+</tr>
+<tr>
+<td>NFR-03</td>
+<td>Batas 10 MiB dan 10.000 baris data</td>
+<td>Uji tepat batas dan tambah satu byte atau satu baris secara terpisah. Tolak kelebihan sebelum commit</td>
+</tr>
+<tr>
+<td>NFR-04</td>
+<td>Tidak ada detail pribadi lintas wilayah atau dalam cache luring</td>
+<td>Uji dua RW bernomor RT sama, logout lalu kembali, audit respons API, ekspor dan worker</td>
+</tr>
+<tr>
+<td>NFR-05</td>
+<td>Kehilangan data maksimal 24 jam dan pemulihan maksimal 4 jam</td>
+<td>Ukur umur snapshot dan durasi sampai aplikasi serta dokumen lolos pemeriksaan bulanan</td>
+</tr>
+<tr>
+<td>NFR-06</td>
+<td>Tampilan 360 px, teks utama 16 px, target sentuh 44 px</td>
+<td>Uji keyboard, fokus, pembesaran 200%, status dengan teks dan tugas di Android tanpa gulir horizontal halaman</td>
+</tr>
+<tr>
+<td>NFR-07</td>
+<td>Tidak ada mutasi atau impor ganda saat percobaan ulang</td>
+<td>Simulasikan respons hilang, dua klik dan dua pekerja mengambil tugas sama. Cocokkan jumlah transaksi</td>
+</tr>
+<tr>
+<td>NFR-08</td>
+<td>Seluruh perubahan sensitif dapat ditelusuri tanpa data mentah di log</td>
+<td>Sampel akses khusus, perubahan jabatan, koreksi, ekspor ditolak dan berhasil</td>
+</tr>
+<tr>
+<td>NFR-09</td>
+<td>Dua pengurus menyelesaikan tiga tugas secara mandiri</td>
+<td>Setelah pelatihan, amati pencarian rumah, penambahan penghuni dan unduhan rekap</td>
+</tr>
+<tr>
+<td>NFR-10</td>
+<td>Kebijakan sesi diam 30 menit dan undangan 24 jam</td>
+<td>Majukan jam uji sampai sesaat sebelum batas dan tepat pada batas. Akses kedaluwarsa pada batas</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="integritas-dan-keluaran">Integritas dan keluaran</h2>
+<p>Istilah penghuni aktif, KK teridentifikasi dan cakupan verifikasi mengikuti PRD bagian RD-07. Jam audit UTC, tampilan Asia/Jakarta, tanggal sipil tanpa konversi zona. UUID eksternal berbeda dari kode warga dan NIK. Keluaran harus menyatakan periode, wilayah, versi dan status kelengkapan. Jika kolom opsional kosong, tampilkan “Belum tersedia”. Jangan menganggap nol atau mengisi otomatis dari nama.</p>
+<h2 id="perubahan-kebutuhan">Perubahan kebutuhan</h2>
+<p>Pemilik produk mencatat alasan, ID terdampak, skema, migrasi, dampak izin, strategi pemulihan dan penguji. Pengurus RW menerima aturan pelayanan. Pengembang menjaga konsistensi kontrak. Bukti penerimaan mencatat versi dan tanggal. Perubahan belum disetujui tidak mengubah data historis.</p>
+</article><article id="p3"><b class="flag">RUKUNDATA &nbsp; / &nbsp; 03</b><h1 id="aturan-bisnis-dan-keputusan-lapangan">Aturan bisnis dan keputusan lapangan</h1>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Keputusan yang diterapkan</th>
+<th>Contoh untuk pengurus</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B01</td>
+<td>Wilayah mengikuti hunian aktif. Pemilik dan anggota KK belum tentu tinggal di sana</td>
+<td>Pemilik dua rumah di luar RW tidak dihitung sebagai penghuni</td>
+</tr>
+<tr>
+<td>B02</td>
+<td>Satu penghuni hanya mempunyai satu hunian aktif dalam RW pada satu tanggal</td>
+<td>Masa kos berakhir tanggal 12. Tanggal 12 sudah tidak dihitung di kamar lama</td>
+</tr>
+<tr>
+<td>B03</td>
+<td>Satu rumah dapat berisi beberapa KK. Satu KK dapat tersebar di beberapa RT</td>
+<td>Hitung KK unik kembali saat rekap RW</td>
+</tr>
+<tr>
+<td>B04</td>
+<td>Kode warga stabil per RW. NIK kosong diperbolehkan dan tidak menjadi kunci bersama</td>
+<td>Dua orang tanpa NIK tetap dua orang</td>
+</tr>
+<tr>
+<td>B05</td>
+<td>Satu kepala aktif per KK pada satu tanggal</td>
+<td>Kematian kepala memicu peninjauan. Jangan mengangkat pasangan secara otomatis</td>
+</tr>
+<tr>
+<td>B06</td>
+<td>Perubahan komposisi keluarga memerlukan konfirmasi pengurus</td>
+<td>Pisah KK menutup relasi lama. Hindari menyimpan alasan pribadi yang tidak diperlukan</td>
+</tr>
+<tr>
+<td>B07</td>
+<td>Hak pengurus melekat pada penugasan, bukan rumah atau orang yang menginput</td>
+<td>Pengurus pengganti mewarisi pekerjaan wilayah, bukan sandi lama</td>
+</tr>
+<tr>
+<td>B08</td>
+<td>Koreksi berbeda dari kejadian baru</td>
+<td>Salah ketik tanggal memperbarui riwayat melalui revisi, tidak menciptakan kelahiran kedua</td>
+</tr>
+<tr>
+<td>B09</td>
+<td>Data tidak diketahui berbeda dari rumah kosong dan nilai nol</td>
+<td>Rumah tanpa penghuni yang belum diperiksa berstatus belum diketahui</td>
+</tr>
+<tr>
+<td>B10</td>
+<td>Akhir periode eksklusif. Tolak tanggal akhir sebelum atau sama dengan awal</td>
+<td>Kesalahan input hari yang sama diselesaikan melalui koreksi beralasan</td>
+</tr>
+<tr>
+<td>B11</td>
+<td>Riwayat terdahulu dibaca sesuai wilayah pada tanggal laporan, tetapi aksesnya tetap diperiksa saat ini</td>
+<td>Pengurus nonaktif tidak dapat membuka arsip lama</td>
+</tr>
+<tr>
+<td>B12</td>
+<td>Satu persetujuan hanya berlaku pada versi yang ditinjau</td>
+<td>Perubahan setelah tinjauan membatalkan persetujuan lama</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="keputusan-yang-perlu-dicatat-sebelum-data-asli">Keputusan yang perlu dicatat sebelum data asli</h2>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>Pertanyaan</th>
+<th>Pemilik keputusan</th>
+<th>Dampak jika belum jelas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Apa batas tetap dan sementara serta tanggal potong awal?</td>
+<td>Ketua RW dan RT</td>
+<td>Tahan aktivasi kategori yang ambigu</td>
+</tr>
+<tr>
+<td>Kolom apa yang benar-benar diperlukan, siapa boleh melihat detail, berapa lama disimpan?</td>
+<td>Penanggung jawab data RW</td>
+<td>Gunakan data fiktif saja</td>
+</tr>
+<tr>
+<td>Apakah cloud Google disetujui dan akun organisasi tersedia?</td>
+<td>RW dan operator</td>
+<td>Gunakan XLSX lokal setelah tata kelola data disetujui</td>
+</tr>
+<tr>
+<td>Apa format surat dan alur tanda tangan?</td>
+<td>Sekretariat</td>
+<td>Tunda penerbitan surat</td>
+</tr>
+<tr>
+<td>Siapa memegang domain, biaya infrastruktur dan kunci pemulihan setelah KKM?</td>
+<td>RW dan Velkira</td>
+<td>Tunda produksi hingga tanggung jawab jelas</td>
+</tr>
+</tbody>
+</table></div>
+<p>Untuk setiap keputusan simpan tanggal, pilihan, alasan, pemberi persetujuan, ID SRS, versi berlaku dan jadwal tinjau. Tidak ada jawaban wawancara yang diasumsikan.</p>
+</article><article id="p4"><b class="flag">RUKUNDATA &nbsp; / &nbsp; 04</b><h1 id="alur-pengguna-dan-hak-akses">Alur pengguna dan hak akses</h1>
+<p>Matriks dasar ada pada PRD bagian 3. Operator di SRS berarti sekretaris yang mendapat penugasan. Penerbit adalah ketua yang disahkan per jenis surat. Operator teknis mengurus infrastruktur dan tidak otomatis mempunyai izin aplikasi untuk melihat warga.</p>
+<h2 id="alur-layanan">Alur layanan</h2>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>Peran</th>
+<th>Mulai</th>
+<th>Keputusan</th>
+<th>Akhir atau pemulihan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Super Admin</td>
+<td>Daftar RW → tambah kelurahan dan nomor</td>
+<td>Periksa duplikat dan undang admin pertama</td>
+<td>Tunggu aktivasi atau batalkan undangan</td>
+</tr>
+<tr>
+<td>Admin RW</td>
+<td>Daftar RT → pilih ketua</td>
+<td>Pastikan wilayah dan masa berlaku</td>
+<td>Aktifkan, tampilkan status, cabut sesi lama bila penggantian</td>
+</tr>
+<tr>
+<td>Ketua RT</td>
+<td>Rumah → pilih atau buat → tambah penghuni</td>
+<td>Cari calon duplikat, hubungkan KK bila ada</td>
+<td>Konfirmasi dan periksa riwayat atau simpan draf</td>
+</tr>
+<tr>
+<td>Sekretaris</td>
+<td>Impor → pilih sumber → cocokkan kolom</td>
+<td>Periksa data yang ditolak</td>
+<td>Kirim ke antrean ketua, tanpa tombol menyetujui</td>
+</tr>
+<tr>
+<td>Ketua RT</td>
+<td>Mutasi → pilih orang dan tanggal</td>
+<td>Jika lintas RT, tujuan harus menerima</td>
+<td>Berhasil atomik atau tetap di asal dengan alasan penolakan</td>
+</tr>
+<tr>
+<td>Ketua RW</td>
+<td>Rekap → bulan → RT belum lengkap</td>
+<td>Minta koreksi dan pantau versi</td>
+<td>Unduh agregat berlabel cakupan</td>
+</tr>
+<tr>
+<td>Penerbit</td>
+<td>Surat → draf → tinjau isi</td>
+<td>Setujui atau kembalikan dengan alasan</td>
+<td>Nomor dialokasikan sekali. Jika PDF gagal, ulangi render nomor yang sama</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="izin-tambahan">Izin tambahan</h2>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>Izin</th>
+<th>Bawaan</th>
+<th>Batas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>territory.manage</td>
+<td>Super Admin dan Admin RW</td>
+<td>RW sendiri untuk admin lokal</td>
+</tr>
+<tr>
+<td>registry.write</td>
+<td>Ketua RT</td>
+<td>Sekretaris perlu pemberian tertulis per RT</td>
+</tr>
+<tr>
+<td>identity.reveal</td>
+<td>Tidak ada</td>
+<td>Tujuan wajib, autentikasi ulang, satu objek, tercatat</td>
+</tr>
+<tr>
+<td>import.prepare</td>
+<td>Ketua RT</td>
+<td>Sekretaris dapat diberi izin</td>
+</tr>
+<tr>
+<td>import.commit</td>
+<td>Ketua RT</td>
+<td>Admin RW perlu izin terpisah per RW. Sekretaris selalu ditolak</td>
+</tr>
+<tr>
+<td>report.aggregate</td>
+<td>Ketua RT dan Admin RW</td>
+<td>Sesuai wilayah aktif</td>
+</tr>
+<tr>
+<td>export.personal</td>
+<td>Tidak ada</td>
+<td>Persetujuan independen berjangka, kolom dan cakupan eksplisit</td>
+</tr>
+<tr>
+<td>letter.issue</td>
+<td>Tidak ada</td>
+<td>Penanda tangan yang ditetapkan per jenis dan wilayah</td>
+</tr>
+</tbody>
+</table></div>
+<p>Permintaan diajukan pemegang tugas. Penanggung jawab RW yang berbeda memeriksa alasan, cakupan dan waktu berakhir. Bila pemohon adalah satu-satunya pemeriksa, tunda sampai ada pemeriksa sah lain. Cabut izin jika tugas berakhir. Catat keputusan ditolak maupun diterima. Pengembang tidak boleh memberi dirinya akses rutin.</p>
+<h2 id="status">Status</h2>
+<ul>
+<li>Undangan bergerak dari tertunda ke terpakai, kedaluwarsa atau dicabut. Pengiriman ulang membatalkan tautan sebelumnya.</li>
+<li>Impor bergerak dari diterima ke dipetakan, divalidasi, ditinjau, diproses, lalu selesai, sebagian atau gagal. Pembatalan membentuk kejadian kompensasi tersendiri.</li>
+<li>Surat bergerak dari draf ke diajukan, disetujui, menunggu PDF, lalu terbit. Penolakan mengembalikan ke draf. Nomor terbit yang dibatalkan tetap tersimpan.</li>
+<li>Sesi yang kehilangan izin saat formulir terbuka harus menghentikan penulisan dan mengarahkan pengguna ke pilihan wilayah sah.</li>
+</ul>
+</article><article id="p5"><b class="flag">RUKUNDATA &nbsp; / &nbsp; 05</b><h1 id="postgresql-16-kamus-data-dan-migrasi">PostgreSQL 16 / kamus data dan migrasi</h1>
+<h2 id="konvensi">Konvensi</h2>
+<p>Semua tabel memakai id uuid PK, created_at dan updated_at timestamptz NOT NULL, version bigint NOT NULL default 1. Selain rws, users dan sessions, setiap tabel membawa rw_id uuid NOT NULL FK rws.id serta UNIQUE(rw_id,id). Referensi antarentitas wilayah memakai FK (rw_id, kolom_id) ke (rw_id,id). Sufiks _id bertipe uuid, _on date dan _at timestamptz kecuali disebut lain. Tanda ? berarti boleh NULL. Kolom lain NOT NULL. Rentang aktif [start_on,end_on) dengan end_on kosong berarti belum berakhir. Tanggal mulai aktual yang tidak diketahui memakai awal observasi yang ditandai.</p>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>Tabel</th>
+<th>Kolom domain</th>
+<th>Keunikan atau batas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>rws</td>
+<td>village_code text, number text, name text, state text</td>
+<td>unique(village_code,number)</td>
+</tr>
+<tr>
+<td>rts</td>
+<td>number text, start_on, end_on?</td>
+<td>Nomor unik selama periode aktif di RW</td>
+</tr>
+<tr>
+<td>users</td>
+<td>email_normalized text, password_hash text, mfa_ref text?, disabled_at?</td>
+<td>email_normalized unik. Jangan gunakan satu akun bersama</td>
+</tr>
+<tr>
+<td>sessions</td>
+<td>user_id, expires_at, revoked_at?, last_seen_at, token_hash bytea</td>
+<td>token_hash unik. FK users</td>
+</tr>
+<tr>
+<td>assignments</td>
+<td>user_id, rt_id?, role text, start_on, end_on?, revoked_at?</td>
+<td>FK users, rts. Peran RT mewajibkan rt_id</td>
+</tr>
+<tr>
+<td>grants</td>
+<td>assignment_id, approved_by_id?, permission text, reason text, expires_at, state text</td>
+<td>Pemeriksa merujuk assignments. Harus berbeda dari pemohon</td>
+</tr>
+<tr>
+<td>invitations</td>
+<td>rt_id?, email_cipher bytea, role text, token_hash bytea, expires_at, used_at?, revoked_at?</td>
+<td>token_hash unik. Role terikat wilayah</td>
+</tr>
+<tr>
+<td>houses</td>
+<td>rt_id, code text, address text, occupancy_check text, checked_on?, archived_at?</td>
+<td>unique(rw_id,rt_id,code)</td>
+</tr>
+<tr>
+<td>ownerships</td>
+<td>house_id, resident_id?, external_owner_cipher bytea?, start_on, end_on?</td>
+<td>Pilih satu referensi pemilik. Boleh ada beberapa pemilik bersama</td>
+</tr>
+<tr>
+<td>residents</td>
+<td>code text, name text, nik_cipher bytea?, nik_index bytea?, birth_on?, sex char(1)?, state text</td>
+<td>unique(rw_id,code), indeks unik parsial untuk nik_index terisi</td>
+</tr>
+<tr>
+<td>families</td>
+<td>kk_cipher bytea, kk_index bytea, registered_address_cipher bytea?, state text</td>
+<td>unique(rw_id,kk_index). Tanpa nomor jangan buat KK fiktif</td>
+</tr>
+<tr>
+<td>memberships</td>
+<td>resident_id, family_id, relationship text, start_on, end_on?</td>
+<td>Satu KK pada suatu tanggal, satu kepala per KK</td>
+</tr>
+<tr>
+<td>stays</td>
+<td>resident_id, house_id, domicile text, tenure text?, start_on, end_on?, date_origin text</td>
+<td>Satu hunian per orang pada satu tanggal</td>
+</tr>
+<tr>
+<td>movements</td>
+<td>resident_id, from_house_id?, to_house_id?, effective_on, kind text, state text, proposer_id, reviewer_id?, reason text?</td>
+<td>FKs houses dan assignments. Validasi sesuai jenis</td>
+</tr>
+<tr>
+<td>import_batches</td>
+<td>assignment_id, source text, observed_on, source_digest bytea, mapping jsonb, state text, expires_at</td>
+<td>Hindari isi data mentah di metadata</td>
+</tr>
+<tr>
+<td>import_rows</td>
+<td>batch_id, row_no int, tab text, group_key text, result text, issues jsonb, payload_cipher bytea?</td>
+<td>unique(rw_id,batch_id,tab,row_no)</td>
+</tr>
+<tr>
+<td>change_sets</td>
+<td>batch_id, group_key text, before_cipher bytea?, after_versions jsonb, undo_until timestamptz</td>
+<td>Perubahan satu kelompok disimpan atomik</td>
+</tr>
+<tr>
+<td>request_keys</td>
+<td>assignment_id, operation text, key_hash bytea, payload_hash bytea, result_id?, expires_at</td>
+<td>unique(rw_id,assignment_id,operation,key_hash). result_id adalah penunjuk lintas jenis</td>
+</tr>
+<tr>
+<td>monthly_reviews</td>
+<td>rt_id, month date, revision int, totals jsonb, state text, reviewer_id?</td>
+<td>unique(rw_id,rt_id,month,revision), month tanggal satu</td>
+</tr>
+<tr>
+<td>letters</td>
+<td>rt_id?, resident_id, issuer_code text, kind text, issue_year smallint, serial int?, state text, template_version text, replaces_id?</td>
+<td>Unik per RW, penerbit, tahun, jenis dan nomor terisi</td>
+</tr>
+<tr>
+<td>documents</td>
+<td>letter_id?, object_key text, checksum bytea, expires_at?, state text, assignment_id</td>
+<td>Kunci objek unik. Akses bergantung izin terkini</td>
+</tr>
+<tr>
+<td>audit_events</td>
+<td>actor_id?, action text, object_type text, object_id?, reason text?, outcome text, request_id</td>
+<td>Aktor merujuk users. ID objek polimorfik. Hanya tambah melalui layanan</td>
+</tr>
+<tr>
+<td>territory_changes</td>
+<td>effective_on, plan jsonb, expected_totals jsonb, state text, approved_by_id?</td>
+<td>Validasi semua rumah sumber dan tujuan sebelum aktivasi P2</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="kendala-waktu-dan-konkurensi">Kendala waktu dan konkurensi</h2>
+<p>Contoh fragmen setelah tabel tersedia. Siapkan ekstensi btree_gist lewat migrasi berizin. Gunakan bentuk serupa untuk memberships per orang dan untuk kepala per family_id dengan predikat relationship = &#39;Kepala&#39;.</p>
+<pre><code class="lang-sql">CREATE EXTENSION IF NOT EXISTS btree_gist;
+ALTER TABLE stays ADD CHECK (end_on IS NULL OR end_on &gt; start_on);
+ALTER TABLE stays ADD CONSTRAINT stays_no_overlap
+EXCLUDE USING gist (
+  rw_id WITH =, resident_id WITH =,
+  daterange(start_on, end_on, &#39;[)&#39;) WITH &amp;&amp;
+);
+CREATE UNIQUE INDEX resident_identity_idx
+  ON residents(rw_id, nik_index) WHERE nik_index IS NOT NULL;
+CREATE INDEX stays_house_idx ON stays(rw_id, house_id, start_on);
+CREATE INDEX house_scope_idx ON houses(rw_id, rt_id, code);
+CREATE INDEX audit_time_idx ON audit_events(rw_id, created_at DESC);</code></pre>
+<p>Perubahan serentak menggunakan pemeriksaan version lama pada UPDATE. Jika nol baris terpengaruh, cek akses lalu kembalikan konflik. Pada pindah rumah, kunci penghuni dan masa aktif, validasi kedua wilayah, tutup masa lama dan buka masa baru, tulis audit dalam satu transaksi. Kegagalan membatalkan semuanya. Nomor surat dialokasikan dengan pencacah transaksional per penerbit, tahun dan jenis, disertai batas unik. Hindari MAX+1 tanpa penguncian.</p>
+<h2 id="urutan-migrasi-dan-seed">Urutan migrasi dan seed</h2>
+<ol>
+<li>M001 menyiapkan users, sesi, wilayah, penugasan dan izin. Identitas platform dikelola di luar hak data tenant. Gunakan peran layanan terbatas untuk bootstrap.</li>
+<li>M002 menambahkan registri, relasi, kendala periode dan peristiwa. M003 menambahkan proses impor, kunci permintaan, audit dan kebijakan isolasi. Aktifkan isolasi sebelum endpoint dibuka.</li>
+<li>M004 menambahkan rekap, surat dan arsip P1. M005 menambah rencana perubahan wilayah P2. Untuk pemekaran tutup rumah lama dan buat referensi rumah penerus pada tanggal efektif dengan pemetaan ID tersimpan di plan. Pisahkan riwayat kepemilikan dan hunian tanpa menciptakan orang baru.</li>
+<li>Muat dua RW fiktif, dua RT per RW, satu akun per peran lewat undangan uji dan data Latihan.csv pada RW pertama. Seed harus menolak lingkungan produksi dan aman dijalankan ulang. Uji basis data kosong dan peningkatan dari versi sebelumnya.</li>
+<li>Tambah kolom kompatibel dahulu, isi ulang bertahap, bandingkan hasil lalu aktifkan kendala. Hapus struktur lama hanya pada rilis terpisah sesudah cadangan diuji. Arsipkan dengan tanggal efektif. Jangan memakai CASCADE untuk menghapus riwayat warga.</li>
+</ol>
+<p><a href="https://www.postgresql.org/docs/16/rangetypes.html">Rujukan rentang PostgreSQL</a></p>
+</article><article id="p6"><b class="flag">RUKUNDATA &nbsp; / &nbsp; 06</b><h1 id="erd-inti-rukundata">ERD inti RukunData</h1>
+<p>Baca diagram pertama untuk membedakan domisili aktual dari KK. Kunci RW pada hubungan bisnis mengikuti kamus data. Kotak relasi menyimpan tanggal mulai dan akhir.</p>
+<div class="sc"><svg viewBox="0 0 680 499" role="img" aria-label="Relasi entitas"><g transform="translate(0 2)"><rect x="1" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><rect x="474" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><path d="M206 29H474" stroke="#40655b"/><text x="103" y="29">RWS</text><text x="576" y="29">RTS</text><text x="340" y="20">menaungi</text><text x="240" y="45">1</text><text x="440" y="45">0..<em></text></g><g transform="translate(0 57)"><rect x="1" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><rect x="474" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><path d="M206 29H474" stroke="#40655b"/><text x="103" y="29">RTS</text><text x="576" y="29">HOUSES</text><text x="340" y="20">memiliki</text><text x="240" y="45">1</text><text x="440" y="45">0..</em></text></g><g transform="translate(0 112)"><rect x="1" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><rect x="474" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><path d="M206 29H474" stroke="#40655b"/><text x="103" y="29">HOUSES</text><text x="576" y="29">STAYS</text><text x="340" y="20">ditempati</text><text x="240" y="45">1</text><text x="440" y="45">0..<em></text></g><g transform="translate(0 167)"><rect x="1" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><rect x="474" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><path d="M206 29H474" stroke="#40655b"/><text x="103" y="29">RESIDENTS</text><text x="576" y="29">STAYS</text><text x="340" y="20">menghuni</text><text x="240" y="45">1</text><text x="440" y="45">0..</em></text></g><g transform="translate(0 222)"><rect x="1" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><rect x="474" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><path d="M206 29H474" stroke="#40655b"/><text x="103" y="29">RESIDENTS</text><text x="576" y="29">MEMBERSHIPS</text><text x="340" y="20">tercatat</text><text x="240" y="45">1</text><text x="440" y="45">0..<em></text></g><g transform="translate(0 277)"><rect x="1" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><rect x="474" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><path d="M206 29H474" stroke="#40655b"/><text x="103" y="29">FAMILIES</text><text x="576" y="29">MEMBERSHIPS</text><text x="340" y="20">memuat</text><text x="240" y="45">1</text><text x="440" y="45">0..</em></text></g><g transform="translate(0 332)"><rect x="1" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><rect x="474" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><path d="M206 29H474" stroke="#40655b"/><text x="103" y="29">HOUSES</text><text x="576" y="29">OWNERSHIPS</text><text x="340" y="20">dimiliki</text><text x="240" y="45">1</text><text x="440" y="45">0..<em></text></g><g transform="translate(0 387)"><rect x="1" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><rect x="474" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><path d="M206 29H474" stroke="#40655b"/><text x="103" y="29">RESIDENTS</text><text x="576" y="29">OWNERSHIPS</text><text x="340" y="20">pemilik</text><text x="240" y="45">0..1</text><text x="440" y="45">0..</em></text></g><g transform="translate(0 442)"><rect x="1" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><rect x="474" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><path d="M206 29H474" stroke="#40655b"/><text x="103" y="29">RESIDENTS</text><text x="576" y="29">MOVEMENTS</text><text x="340" y="20">mengalami</text><text x="240" y="45">1</text><text x="440" y="45">0..*</text></g></svg></div>
+
+<h2 id="akses-dan-impor">Akses dan impor</h2>
+<div class="sc"><svg viewBox="0 0 680 499" role="img" aria-label="Relasi entitas"><g transform="translate(0 2)"><rect x="1" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><rect x="474" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><path d="M206 29H474" stroke="#40655b"/><text x="103" y="29">USERS</text><text x="576" y="29">SESSIONS</text><text x="340" y="20">masuk</text><text x="240" y="45">1</text><text x="440" y="45">0..<em></text></g><g transform="translate(0 57)"><rect x="1" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><rect x="474" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><path d="M206 29H474" stroke="#40655b"/><text x="103" y="29">USERS</text><text x="576" y="29">ASSIGNMENTS</text><text x="340" y="20">bertugas</text><text x="240" y="45">1</text><text x="440" y="45">0..</em></text></g><g transform="translate(0 112)"><rect x="1" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><rect x="474" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><path d="M206 29H474" stroke="#40655b"/><text x="103" y="29">RWS</text><text x="576" y="29">ASSIGNMENTS</text><text x="340" y="20">membatasi</text><text x="240" y="45">1</text><text x="440" y="45">0..<em></text></g><g transform="translate(0 167)"><rect x="1" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><rect x="474" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><path d="M206 29H474" stroke="#40655b"/><text x="103" y="29">RTS</text><text x="576" y="29">ASSIGNMENTS</text><text x="340" y="20">membatasi</text><text x="240" y="45">0..1</text><text x="440" y="45">0..</em></text></g><g transform="translate(0 222)"><rect x="1" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><rect x="474" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><path d="M206 29H474" stroke="#40655b"/><text x="103" y="29">ASSIGNMENTS</text><text x="576" y="29">GRANTS</text><text x="340" y="20">menerima</text><text x="240" y="45">1</text><text x="440" y="45">0..<em></text></g><g transform="translate(0 277)"><rect x="1" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><rect x="474" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><path d="M206 29H474" stroke="#40655b"/><text x="103" y="29">ASSIGNMENTS</text><text x="576" y="29">IMPORT_BATCHES</text><text x="340" y="20">menyiapkan</text><text x="240" y="45">1</text><text x="440" y="45">0..</em></text></g><g transform="translate(0 332)"><rect x="1" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><rect x="474" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><path d="M206 29H474" stroke="#40655b"/><text x="103" y="29">IMPORT_BATCHES</text><text x="576" y="29">IMPORT_ROWS</text><text x="340" y="20">memvalidasi</text><text x="240" y="45">1</text><text x="440" y="45">0..<em></text></g><g transform="translate(0 387)"><rect x="1" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><rect x="474" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><path d="M206 29H474" stroke="#40655b"/><text x="103" y="29">IMPORT_BATCHES</text><text x="576" y="29">CHANGE_SETS</text><text x="340" y="20">menyimpan</text><text x="240" y="45">1</text><text x="440" y="45">0..</em></text></g><g transform="translate(0 442)"><rect x="1" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><rect x="474" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><path d="M206 29H474" stroke="#40655b"/><text x="103" y="29">ASSIGNMENTS</text><text x="576" y="29">REQUEST_KEYS</text><text x="340" y="20">mengajukan</text><text x="240" y="45">1</text><text x="440" y="45">0..*</text></g></svg></div>
+
+<h2 id="pelaporan-dan-arsip">Pelaporan dan arsip</h2>
+<div class="sc"><svg viewBox="0 0 680 279" role="img" aria-label="Relasi entitas"><g transform="translate(0 2)"><rect x="1" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><rect x="474" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><path d="M206 29H474" stroke="#40655b"/><text x="103" y="29">RTS</text><text x="576" y="29">MONTHLY_REVIEWS</text><text x="340" y="20">melaporkan</text><text x="240" y="45">1</text><text x="440" y="45">0..<em></text></g><g transform="translate(0 57)"><rect x="1" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><rect x="474" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><path d="M206 29H474" stroke="#40655b"/><text x="103" y="29">RESIDENTS</text><text x="576" y="29">LETTERS</text><text x="340" y="20">terkait</text><text x="240" y="45">1</text><text x="440" y="45">0..</em></text></g><g transform="translate(0 112)"><rect x="1" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><rect x="474" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><path d="M206 29H474" stroke="#40655b"/><text x="103" y="29">LETTERS</text><text x="576" y="29">DOCUMENTS</text><text x="340" y="20">menghasilkan</text><text x="240" y="45">0..1</text><text x="440" y="45">0..<em></text></g><g transform="translate(0 167)"><rect x="1" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><rect x="474" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><path d="M206 29H474" stroke="#40655b"/><text x="103" y="29">ASSIGNMENTS</text><text x="576" y="29">DOCUMENTS</text><text x="340" y="20">meminta</text><text x="240" y="45">1</text><text x="440" y="45">0..</em></text></g><g transform="translate(0 222)"><rect x="1" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><rect x="474" y="1" width="205" height="46" rx="6" fill="#e2eee8"/><path d="M206 29H474" stroke="#40655b"/><text x="103" y="29">USERS</text><text x="576" y="29">AUDIT_EVENTS</text><text x="340" y="20">bertindak</text><text x="240" y="45">0..1</text><text x="440" y="45">0..*</text></g></svg></div>
+
+<p>Satu orang dapat memiliki banyak catatan hunian sepanjang waktu. Di satu tanggal, jumlah catatan aktifnya maksimal satu per RW. Pemilik eksternal dapat tidak memiliki baris residents.</p>
+</article><article id="p7"><b class="flag">RUKUNDATA &nbsp; / &nbsp; 07</b><h1 id="rancangan-teknis-rukundata">Rancangan teknis RukunData</h1>
+<h2 id="pembagian-komponen">Pembagian komponen</h2>
+<p>Gunakan satu repositori dengan backend Rust Loco.rs di atas Axum, SeaORM dan PostgreSQL. Web memakai React, TypeScript, Vite, Tailwind dan komponen shadcn/ui. Rilis awal memakai satu domain. Nginx melayani hasil build PWA dan meneruskan /api/ ke Rust. Flutter dapat memakai kontrak yang sama kelak.</p>
+<p>Backend memisahkan modul accounts, territories, registry, imports, movements, reports, letters dan audit. Controller memeriksa sesi dan bentuk input. Service menerapkan aturan wilayah serta transaksi. Repository selalu menerima konteks wilayah. Worker Loco memproses file memakai antrean persisten. Gunakan Calamine untuk membaca XLSX, csv untuk CSV, rust_xlsxwriter untuk ekspor dan penyimpanan objek privat untuk dokumen. Kunci versi dependensi dan uji migrasi pada staging.</p>
+<h2 id="skema-logis">Skema logis</h2>
+<p>Semua entitas bisnis membawa rw_id, id acak, version, created_at dan updated_at. Terapkan foreign key gabungan dengan rw_id agar hubungan lintas RW tertolak. Waktu kejadian teknis disimpan UTC. Tanggal sipil menggunakan DATE dan laporan lokal Asia/Jakarta.</p>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>Tabel</th>
+<th>Isi dan aturan utama</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>rws, rts</td>
+<td>Kode kelurahan dan nomor RW unik bersama. Nomor RT unik dalam RW. Simpan awal dan akhir aktif</td>
+</tr>
+<tr>
+<td>users, assignments</td>
+<td>Identitas login terpisah dari warga. user_id, role, rw_id, rt_id opsional, valid_from, valid_to, status</td>
+</tr>
+<tr>
+<td>grants, invitations</td>
+<td>Aksi khusus, pemberi izin, tujuan, masa berlaku. Undangan sekali pakai menyimpan hash token</td>
+</tr>
+<tr>
+<td>houses, ownerships</td>
+<td>rt_id, kode, alamat, status pemeriksaan. Riwayat pemilik terpisah. Unik per RT dan kode</td>
+</tr>
+<tr>
+<td>residents</td>
+<td>kode_warga unik per RW, nama, nik terenkripsi opsional, tanggal lahir, jenis kelamin, status</td>
+</tr>
+<tr>
+<td>families, memberships</td>
+<td>Nomor KK terenkripsi dan alamat KK. Keanggotaan menghubungkan warga, KK, hubungan dan periode. Maksimal satu KK aktif per orang</td>
+</tr>
+<tr>
+<td>stays</td>
+<td>resident_id, house_id, domisili, hunian, mulai, akhir, asal_tanggal. Cegah periode tumpang tindih per orang</td>
+</tr>
+<tr>
+<td>movements</td>
+<td>Jenis, asal, tujuan, tanggal efektif, alasan, status, pengusul dan pemeriksa</td>
+</tr>
+<tr>
+<td>import_batches, import_rows</td>
+<td>Pemilik, sumber, waktu, sidik isi, versi pemetaan, posisi baris, status, masalah dan referensi perubahan</td>
+</tr>
+<tr>
+<td>change_sets</td>
+<td>Versi sebelum dan sesudah, referensi kelompok, batas pembatalan. Enkripsi nilai pemulihan dan hapus saat jendela berakhir</td>
+</tr>
+<tr>
+<td>monthly_reviews</td>
+<td>rt_id, bulan, versi, total, status, pemeriksa dan waktu verifikasi</td>
+</tr>
+<tr>
+<td>letters, documents</td>
+<td>Nomor, jenis, penerbit, tahun, status, versi templat, object_key privat, checksum</td>
+</tr>
+<tr>
+<td>audit_events</td>
+<td>Aktor, peran, wilayah, waktu, tindakan, ID objek, alasan dan hasil. Tanpa nilai NIK, isi berkas atau token</td>
+</tr>
+</tbody>
+</table></div>
+<p>Periode hunian memakai [mulai, akhir). Pada hari pindah, warga sudah terhitung di tujuan. Rumah terhubung ke KK lewat penghuni dan keanggotaan. Hindari satu kolom rumah permanen pada KK. Untuk pencarian tepat nomor identitas, gunakan indeks pencarian berkunci per RW terpisah dari data terenkripsi. Nomor kosong tidak ikut batas unik. Simpan kunci di pengelola rahasia dengan prosedur rotasi dan pemulihan.</p>
+<h2 id="ringkasan-http">Ringkasan HTTP</h2>
+<p>Semua rute bisnis berawalan /api/v1. Gunakan JSON, unggahan multipart, ID acak dan paginasi cursor dengan batas 100. Konteks RT berasal dari penugasan aktif. Server memeriksa setiap objek, termasuk relasi dan hasil pekerjaan. Jangan mempercayai pilihan wilayah di browser.</p>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>Metode dan rute</th>
+<th>Perilaku</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>POST /sessions, DELETE /sessions/current</td>
+<td>Masuk dengan faktor kedua, keluar dan cabut sesi</td>
+</tr>
+<tr>
+<td>POST /rws, POST /rts, POST /invitations</td>
+<td>Buat wilayah atau undangan setelah cek peran</td>
+</tr>
+<tr>
+<td>POST /assignments/{id}/replace</td>
+<td>Alihkan jabatan dan cabut akses lama</td>
+</tr>
+<tr>
+<td>GET /dashboard?as_of=2026-12-28</td>
+<td>Rekap, cakupan dan waktu pembaruan</td>
+</tr>
+<tr>
+<td>GET atau POST /houses, /families, /residents</td>
+<td>Daftar terfilter atau buat entitas. Gunakan PATCH /residents/{id} dengan If-Match untuk koreksi</td>
+</tr>
+<tr>
+<td>POST /imports/upload, POST /imports/google</td>
+<td>Buat proses dari file atau pilihan Google. Kembalikan 202 dan batch_id</td>
+</tr>
+<tr>
+<td>PUT /imports/{id}/mapping</td>
+<td>Pilih lembar, header, cakupan RT dan kolom. Jalankan validasi ulang</td>
+</tr>
+<tr>
+<td>GET /imports/{id}</td>
+<td>Progres, ringkasan, versi pratinjau dan baris yang diizinkan</td>
+</tr>
+<tr>
+<td>POST /imports/{id}/commit</td>
+<td>Kirim preview_version, mode dan daftar kelompok terpilih dengan Idempotency-Key</td>
+</tr>
+<tr>
+<td>POST /imports/{id}/undo</td>
+<td>Tinjau dampak terlebih dahulu, konfirmasi dengan alasan dan versi</td>
+</tr>
+<tr>
+<td>POST /movements, POST /movements/{id}/decision</td>
+<td>Usulkan dan putuskan mutasi</td>
+</tr>
+<tr>
+<td>POST /reviews, POST /exports</td>
+<td>Verifikasi bulanan atau antrekan ekspor</td>
+</tr>
+<tr>
+<td>POST /letters, POST /letters/{id}/approve</td>
+<td>Buat draf lalu terbitkan setelah persetujuan</td>
+</tr>
+<tr>
+<td>GET /documents/{id}/download</td>
+<td>Periksa kembali izin, masa berlaku, lalu catat akses</td>
+</tr>
+</tbody>
+</table></div>
+<p>Contoh respons pratinjau untuk data latihan setelah pemetaan.</p>
+<pre><code class="lang-json">{&quot;status&quot;:&quot;review&quot;,&quot;preview_version&quot;:1,&quot;rows&quot;:3,&quot;new&quot;:3,&quot;changed&quot;:0,&quot;unchanged&quot;:0,&quot;conflict&quot;:0,&quot;rejected&quot;:0,&quot;by_rt&quot;:{&quot;01&quot;:2,&quot;02&quot;:1}}</code></pre>
+<p>401 meminta login ulang, 403 untuk tindakan yang tidak diizinkan, 404 untuk objek di luar wilayah, 409 untuk versi usang, 413 untuk berkas terlalu besar, 422 untuk kolom tidak valid dan 429 untuk pembatasan permintaan. Beri kode masalah dan pesan Indonesia yang bisa ditindaklanjuti. Jangan memasukkan nilai identitas dalam URL, log atau pesan kesalahan.</p>
+<h2 id="keamanan-dan-siklus-data">Keamanan dan siklus data</h2>
+<ul>
+<li>Terapkan kebijakan akses gagal tertutup, pemeriksaan di service dan pembatasan per RW di PostgreSQL sebagai lapisan tambahan. Jalankan aplikasi dengan peran tanpa hak pemilik tabel atau bypass RLS. Uji juga worker dan koneksi yang dipakai ulang.</li>
+<li>Gunakan pustaka autentikasi terpelihara, Argon2id untuk sandi, cookie Secure, HttpOnly dan SameSite, perlindungan CSRF, pembatasan percobaan dan rotasi sesi. Akhiri sesi diam setelah 30 menit sebagai nilai awal. Cache-Control no-store untuk data privat.</li>
+<li>Batasi unggahan di proxy dan aplikasi. Ekspor nilai masukan sebagai teks literal untuk mencegah eksekusi formula. Jangan memasukkan data produksi ke analitik, pengujian, repositori atau layanan AI.</li>
+<li>Usulan retensi sementara adalah maksimum 24 jam untuk sumber impor dan salinan pembatalan, 15 menit untuk akses unduh dan 14 hari untuk cadangan harian. Masa simpan data induk, audit dan surat ditetapkan bersama penanggung jawab sebelum penerapan. Catat penghapusan dan terapkan ulang setelah pemulihan.</li>
+<li>Sebelum data asli, dokumentasikan tujuan, dasar pemrosesan, penanggung jawab, permintaan koreksi, pemberitahuan kepada warga, lokasi dan pihak pemroses. Tinjau kewajiban perlindungan data yang berlaku bersama pihak berwenang. Jika terjadi insiden, batasi akses, jaga bukti, laporkan ke penanggung jawab dan jalankan prosedur pemberitahuan yang disepakati.</li>
+</ul>
+<p>Rujukan teknis <a href="https://loco.rs/docs/">Loco</a>, <a href="https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html">OWASP Authorization</a> dan <a href="https://www.postgresql.org/docs/current/ddl-rowsecurity.html">PostgreSQL Row Security</a>.</p>
+<p>Kontrak lengkap untuk rilis yang direncanakan ada di 08_API.md dan api/openapi.json. Ringkasan di atas hanya mencakup rute utama.</p>
+</article><article id="p8"><b class="flag">RUKUNDATA &nbsp; / &nbsp; 08</b><h1 id="api-rest-kontrak-rilis">API REST / kontrak rilis</h1>
+<p>Buka api/openapi.json pada editor OpenAPI 3.1 lokal. Seluruh rute di bawah diawali /api/v1. Pengecualian GET /api/health/ready mengembalikan 200 bila siap, 503 bila tidak. Dokumen ini merupakan kontrak desain. Item.data, pemetaan impor dan ringkasan agregat masih berupa objek fleksibel yang harus dikunci dengan uji kontrak tiap modul sebelum implementasi klien.</p>
+<p>Gunakan cookie sesi HttpOnly, token CSRF dan Idempotency-Key untuk mutasi terautentikasi. Server mengikat kunci ke aktor, wilayah, operasi dan sidik payload selama 24 jam. Payload sama mengembalikan hasil sebelumnya setelah cek akses, payload berbeda mengembalikan 409. PATCH dan PUT mengirim If-Match berisi versi dalam tanda petik. PATCH hanya mengganti kolom yang dikirim. Pemeriksaan kepemilikan mendahului validasi versi. Publik hanya untuk aktivasi, pemulihan atau login terbatas laju. GET tidak mengubah data. Pencarian sensitif memakai POST dan tidak dicatat dalam log isi.</p>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>Fase</th>
+<th>Rute</th>
+<th>Izin minimum</th>
+<th>Tujuan</th>
+<th>Sukses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P0</td>
+<td>POST <code>/sessions</code></td>
+<td>Publik</td>
+<td>Mulai sesi</td>
+<td>200 Session</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>POST <code>/sessions/mfa</code></td>
+<td>Publik</td>
+<td>Selesaikan faktor kedua</td>
+<td>200 Session</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>POST <code>/sessions/context</code></td>
+<td>Pengurus</td>
+<td>Pilih penugasan</td>
+<td>200 Session</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>DELETE <code>/sessions/current</code></td>
+<td>Pengurus</td>
+<td>Cabut sesi</td>
+<td>200 Receipt</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>POST <code>/password/request</code></td>
+<td>Publik</td>
+<td>Kirim instruksi bila cocok</td>
+<td>200 Receipt</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>POST <code>/password/reset</code></td>
+<td>Publik</td>
+<td>Atur ulang sandi</td>
+<td>200 Receipt</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>POST <code>/rws</code></td>
+<td>Super Admin</td>
+<td>Buat RW</td>
+<td>200 Item</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>POST <code>/rts</code></td>
+<td>Pengelola wilayah</td>
+<td>Buat RT</td>
+<td>200 Item</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>GET <code>/rts</code></td>
+<td>Pengurus</td>
+<td>Daftar RT</td>
+<td>200 Page</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>POST <code>/invitations</code></td>
+<td>Pengelola wilayah</td>
+<td>Undang pengurus</td>
+<td>200 Item</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>POST <code>/invitations/accept</code></td>
+<td>Publik</td>
+<td>Aktivasi dan daftarkan MFA</td>
+<td>200 Receipt</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>POST <code>/assignments/{id}/replace</code></td>
+<td>Pengelola wilayah</td>
+<td>Alihkan jabatan</td>
+<td>200 Item</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>POST <code>/grants</code></td>
+<td>Pengurus</td>
+<td>Ajukan izin terbatas</td>
+<td>200 Item</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>POST <code>/grants/{id}/decision</code></td>
+<td>Pemeriksa independen</td>
+<td>Putuskan izin</td>
+<td>200 Item</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>GET <code>/dashboard</code></td>
+<td>Pengurus</td>
+<td>Rekap wilayah</td>
+<td>200 Item</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>GET <code>/houses</code></td>
+<td>Pengurus wilayah</td>
+<td>Daftar rumah</td>
+<td>200 Page</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>POST <code>/houses</code></td>
+<td>Penulis wilayah</td>
+<td>Buat rumah</td>
+<td>200 Item</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>PATCH <code>/houses/{id}</code></td>
+<td>Penulis wilayah</td>
+<td>Koreksi rumah</td>
+<td>200 Item</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>POST <code>/houses/{id}/ownerships</code></td>
+<td>Ketua RT</td>
+<td>Catat alih kepemilikan</td>
+<td>200 Item</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>GET <code>/families</code></td>
+<td>Pengurus wilayah</td>
+<td>Daftar KK tersamarkan</td>
+<td>200 Page</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>POST <code>/families</code></td>
+<td>Penulis wilayah</td>
+<td>Buat KK</td>
+<td>200 Item</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>POST <code>/families/{id}/memberships</code></td>
+<td>Ketua RT</td>
+<td>Ubah keanggotaan</td>
+<td>200 Item</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>GET <code>/residents</code></td>
+<td>Pengurus wilayah</td>
+<td>Daftar warga</td>
+<td>200 Page</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>GET <code>/residents/{id}</code></td>
+<td>Pengurus wilayah</td>
+<td>Detail tersamarkan</td>
+<td>200 Item</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>POST <code>/residents/search</code></td>
+<td>Pengurus wilayah</td>
+<td>Cari dalam wilayah</td>
+<td>200 Page</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>POST <code>/residents</code></td>
+<td>Penulis wilayah</td>
+<td>Simpan draf atau warga</td>
+<td>200 Item</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>PATCH <code>/residents/{id}</code></td>
+<td>Penulis wilayah</td>
+<td>Koreksi data</td>
+<td>200 Item</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>POST <code>/residents/{id}/reveal</code></td>
+<td>Izin identity.reveal</td>
+<td>Tampilkan identitas setelah autentikasi ulang</td>
+<td>200 Item</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>POST <code>/imports/upload</code></td>
+<td>Penyiap impor</td>
+<td>Unggah sumber</td>
+<td>202 Job</td>
+</tr>
+<tr>
+<td>P1</td>
+<td>POST <code>/imports/google</code></td>
+<td>Penyiap impor</td>
+<td>Ambil file dari Picker</td>
+<td>202 Job</td>
+</tr>
+<tr>
+<td>P1</td>
+<td>POST <code>/google/connect</code></td>
+<td>Penyiap impor</td>
+<td>Mulai persetujuan OAuth</td>
+<td>200 Item</td>
+</tr>
+<tr>
+<td>P1</td>
+<td>DELETE <code>/google/{id}</code></td>
+<td>Pemilik koneksi</td>
+<td>Cabut koneksi</td>
+<td>200 Receipt</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>PUT <code>/imports/{id}/mapping</code></td>
+<td>Penyiap impor</td>
+<td>Validasi kolom</td>
+<td>202 Job</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>GET <code>/imports/{id}</code></td>
+<td>Penyiap atau pemeriksa</td>
+<td>Ringkasan pratinjau</td>
+<td>200 Preview</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>GET <code>/imports/{id}/rows</code></td>
+<td>Penyiap atau pemeriksa</td>
+<td>Baris dan koreksi</td>
+<td>200 Page</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>POST <code>/imports/{id}/commit</code></td>
+<td>Penyetuju impor</td>
+<td>Simpan kelompok</td>
+<td>202 Job</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>POST <code>/imports/{id}/undo</code></td>
+<td>Penyetuju impor</td>
+<td>Simulasi atau kompensasi</td>
+<td>202 Job</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>GET <code>/jobs/{id}</code></td>
+<td>Pemilik berizin</td>
+<td>Pantau proses</td>
+<td>200 Item</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>POST <code>/movements</code></td>
+<td>Ketua RT</td>
+<td>Catat mutasi</td>
+<td>200 Item</td>
+</tr>
+<tr>
+<td>P1</td>
+<td>POST <code>/movements/{id}/decision</code></td>
+<td>Ketua RT tujuan</td>
+<td>Tanggapi pindah</td>
+<td>200 Item</td>
+</tr>
+<tr>
+<td>P1</td>
+<td>POST <code>/reviews</code></td>
+<td>Ketua wilayah</td>
+<td>Verifikasi atau buka ulang</td>
+<td>200 Item</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>POST <code>/exports</code></td>
+<td>Pengurus berizin</td>
+<td>Buat rekap</td>
+<td>202 Job</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>GET <code>/documents/{id}/download</code></td>
+<td>Pengurus berizin</td>
+<td>Unduh berkas</td>
+<td>200 File</td>
+</tr>
+<tr>
+<td>P0</td>
+<td>GET <code>/audit</code></td>
+<td>Pemeriksa wilayah</td>
+<td>Tinjau aktivitas</td>
+<td>200 Page</td>
+</tr>
+<tr>
+<td>P1</td>
+<td>POST <code>/letters</code></td>
+<td>Penulis surat</td>
+<td>Buat draf</td>
+<td>200 Item</td>
+</tr>
+<tr>
+<td>P1</td>
+<td>POST <code>/letters/{id}/submit</code></td>
+<td>Penulis surat</td>
+<td>Ajukan surat</td>
+<td>200 Item</td>
+</tr>
+<tr>
+<td>P1</td>
+<td>POST <code>/letters/{id}/approve</code></td>
+<td>Penerbit</td>
+<td>Setujui dan render</td>
+<td>202 Job</td>
+</tr>
+<tr>
+<td>P1</td>
+<td>POST <code>/letters/{id}/decision</code></td>
+<td>Penerbit</td>
+<td>Tolak atau batalkan</td>
+<td>200 Item</td>
+</tr>
+<tr>
+<td>P1</td>
+<td>GET <code>/letters</code></td>
+<td>Pengurus berizin</td>
+<td>Daftar arsip</td>
+<td>200 Page</td>
+</tr>
+<tr>
+<td>P2</td>
+<td>POST <code>/territory-changes</code></td>
+<td>Admin RW</td>
+<td>Pratinjau pemekaran atau gabungan</td>
+<td>200 Item</td>
+</tr>
+<tr>
+<td>P2</td>
+<td>POST <code>/territory-changes/{id}/apply</code></td>
+<td>Admin RW</td>
+<td>Terapkan pemetaan</td>
+<td>202 Job</td>
+</tr>
+<tr>
+<td>P2</td>
+<td>POST <code>/rws/{id}/closure</code></td>
+<td>Super Admin</td>
+<td>Proses penghentian layanan</td>
+<td>202 Job</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="siklus-dan-contoh">Siklus dan contoh</h2>
+<p>Setelah login, simpan cookie sementara untuk challenge MFA. Setelah verifikasi, putar sesi, pilih penugasan lalu peroleh token CSRF dari header respons. Job memberi job_id. Pada impor job_id sama dengan ID batch. Gunakan GET /jobs/{id} untuk status queued, running, succeeded atau failed. Setelah validasi berhasil, GET /imports/{id} memberi Preview. Untuk ekspor selesai, data.document_id menunjuk unduhan privat. Daftar memakai items dan next_cursor opsional. Batas halaman 100.</p>
+<p>Contoh konfirmasi hanya untuk kelompok yang tampil pada pratinjau versi 3.</p>
+<pre><code class="lang-json">{&quot;preview_version&quot;:3,&quot;mode&quot;:&quot;insert&quot;,&quot;groups&quot;:[&quot;rt01-a1-12&quot;]}</code></pre>
+<p>Contoh konflik 409. Muat ulang dan minta konfirmasi baru sebelum mengulangi.</p>
+<pre><code class="lang-json">{&quot;code&quot;:&quot;STALE_PREVIEW&quot;,&quot;message&quot;:&quot;Data berubah. Periksa kembali pratinjau.&quot;,&quot;request_id&quot;:&quot;11111111-1111-4111-8111-111111111111&quot;}</code></pre>
+<p>Gunakan 400 untuk format rusak, 401 untuk sesi tidak sah, 403 untuk tindakan terlarang, 404 untuk objek tidak terlihat, 413 untuk ukuran, 422 untuk masalah kolom, 429 untuk jeda dan 503 untuk ketergantungan tidak siap. Uji kontrak dengan akun sah dan peran tanpa izin. Nomor identitas hanya keluar melalui izin khusus. Rujukan <a href="https://spec.openapis.org/oas/v3.1.0.html">OpenAPI 3.1</a>.</p>
+</article><article id="p9"><b class="flag">RUKUNDATA &nbsp; / &nbsp; 09</b><h1 id="blueprint-antarmuka-per-layar">Blueprint antarmuka per layar</h1>
+<p>Contoh visual ada di awal buku panduan HTML. Angka pada mockup berasal dari latihan. Gunakan satu konteks wilayah aktif yang terlihat di setiap layar. Menu desktop berada di kiri dan isi utama di kanan. Pada HP tampilkan Beranda, Warga, Rumah, Lainnya di bawah. Impor dan Tambah warga juga tersedia dari beranda.</p>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>Rute web</th>
+<th>Informasi utama</th>
+<th>Tindakan dan validasi</th>
+<th>Keadaan kosong atau gagal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>/masuk</td>
+<td>Email, sandi, langkah MFA</td>
+<td>Masuk, kirim pemulihan, masukkan kode</td>
+<td>Pesan umum tanpa mengungkap akun</td>
+</tr>
+<tr>
+<td>/aktivasi</td>
+<td>Wilayah, peran, tanggal akhir</td>
+<td>Atur sandi dan faktor kedua, konfirmasi</td>
+<td>Undangan lama mengarahkan ke pengurus</td>
+</tr>
+<tr>
+<td>/wilayah</td>
+<td>Daftar penugasan pribadi</td>
+<td>Pilih satu wilayah aktif</td>
+<td>Tampilkan kontak pemberi undangan</td>
+</tr>
+<tr>
+<td>/platform</td>
+<td>RW aktif, status layanan dan admin</td>
+<td>Tambah RW, undang admin</td>
+<td>Tidak ada tabel identitas warga</td>
+</tr>
+<tr>
+<td>/rw</td>
+<td>Jumlah RT, cakupan, status per bulan</td>
+<td>Filter RT dan periode, unduh rekap</td>
+<td>Belum didata berbeda dari nol</td>
+</tr>
+<tr>
+<td>/rt</td>
+<td>Pencarian, saldo, mutasi, draf</td>
+<td>Tambah warga, impor atau lanjutkan draf</td>
+<td>Arahkan ke impor pertama</td>
+</tr>
+<tr>
+<td>/pengurus</td>
+<td>Nama, jabatan, masa tugas, izin</td>
+<td>Undang, alihkan, cabut dengan ringkasan dampak</td>
+<td>Tahan pencabutan admin terakhir</td>
+</tr>
+<tr>
+<td>/rumah</td>
+<td>Filter blok, status dan kode</td>
+<td>Tambah atau pilih rumah</td>
+<td>Tawarkan rumah baru setelah pencarian</td>
+</tr>
+<tr>
+<td>/rumah/:id</td>
+<td>Alamat, pemilik, penghuni, KK, riwayat</td>
+<td>Alihkan kepemilikan dengan tanggal</td>
+<td>Tanpa penghuni tidak otomatis kosong</td>
+</tr>
+<tr>
+<td>/kk/:id</td>
+<td>Nomor tersamar, kepala, relasi, alamat KK</td>
+<td>Tambah anggota atau pisah KK, tinjau tanggal</td>
+<td>Tampilkan tugas pilih kepala</td>
+</tr>
+<tr>
+<td>/warga</td>
+<td>Daftar nama, kode, rumah, domisili</td>
+<td>Filter, cari, buka detail</td>
+<td>Kosongkan filter tanpa membuang data</td>
+</tr>
+<tr>
+<td>/warga/baru</td>
+<td>Rumah, identitas, KK, periode</td>
+<td>Tinjau calon duplikat, simpan draf atau konfirmasi</td>
+<td>Fokus ke kolom salah pertama</td>
+</tr>
+<tr>
+<td>/warga/:id</td>
+<td>Identitas tersamar, relasi, riwayat</td>
+<td>Koreksi beralasan atau ajukan mutasi</td>
+<td>Perubahan serentak membuka perbandingan versi</td>
+</tr>
+<tr>
+<td>/impor</td>
+<td>Sumber, lembar, header, tanggal potong</td>
+<td>Pilih file, petakan, validasi</td>
+<td>Tawarkan XLSX jika Google gagal</td>
+</tr>
+<tr>
+<td>/impor/:id</td>
+<td>Lima hasil, contoh baris, wilayah, selisih</td>
+<td>Pilih kelompok valid, periksa perubahan lalu setujui</td>
+<td>Versi usang wajib divalidasi ulang</td>
+</tr>
+<tr>
+<td>/riwayat-impor</td>
+<td>Waktu, aktor, jumlah, batas pembatalan</td>
+<td>Simulasikan dampak, batalkan yang memenuhi syarat</td>
+<td>Tautkan ke koreksi manual setelah batas</td>
+</tr>
+<tr>
+<td>/mutasi</td>
+<td>Jenis, orang, tanggal, tujuan</td>
+<td>Tinjau perubahan saldo, setujui atau tolak</td>
+<td>Pertahankan asal jika tertunda</td>
+</tr>
+<tr>
+<td>/laporan</td>
+<td>Tanggal, versi, cakupan, saldo</td>
+<td>Unduh PDF atau XLSX, verifikasi bulanan</td>
+<td>Tampilkan RT yang belum lengkap</td>
+</tr>
+<tr>
+<td>/surat</td>
+<td>Jenis, pemohon, templat, status</td>
+<td>Tinjau isi, ajukan lalu terbitkan</td>
+<td>Ulangi render dengan nomor tetap</td>
+</tr>
+<tr>
+<td>/arsip</td>
+<td>Wilayah, tahun, bulan, jenis</td>
+<td>Cari, buka, unduh dokumen</td>
+<td>Perbarui izin unduh tanpa URL publik</td>
+</tr>
+<tr>
+<td>/audit</td>
+<td>Aktor, waktu, tindakan, hasil</td>
+<td>Filter periode dan jenis</td>
+<td>Tidak menampilkan payload mentah</td>
+</tr>
+<tr>
+<td>/profil</td>
+<td>Penugasan, perangkat dan MFA</td>
+<td>Keluar dari perangkat lain, ganti sandi</td>
+<td>Jalur pemulihan terverifikasi</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="alur-formulir-hp">Alur formulir HP</h2>
+<p>Pisahkan pemilihan rumah, data orang, relasi KK dan ringkasan. Simpan draf di server setelah izin diperiksa. Tampilkan tahap aktif dan tombol kembali. Pada layar konfirmasi, baca ulang nama, RT, alamat dan tanggal efektif. Gunakan tindakan jelas seperti “Simpan 2 warga RT 01”. Jika pengguna menutup form yang belum tersimpan, beri pilihan kembali mengedit atau membuang perubahan.</p>
+<h2 id="keadaan-bersama">Keadaan bersama</h2>
+<p>Tampilkan indikator pemuatan dengan label. Setelah 10 detik beri status masih diproses dan pilihan melihat riwayat. Jika koneksi putus saat menulis, periksa ID permintaan lama sebelum mengizinkan ulangan. Jika sesi berakhir, hapus data layar dan minta masuk ulang. Jika izin baru lebih sempit, jangan memulihkan detail yang kini dilarang.</p>
+</article><article id="p10"><b class="flag">RUKUNDATA &nbsp; / &nbsp; 10</b><h1 id="pedoman-desain-aplikasi">Pedoman desain aplikasi</h1>
+<p>Gunakan latar putih hangat dan aksen hijau gelap. Fokus utama adalah nama wilayah, tugas pengurus dan status pemeriksaan. Hindari dekorasi yang menggeser tabel ke bawah.</p>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>Token</th>
+<th>Nilai usulan</th>
+<th>Pemakaian</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>canvas / surface</td>
+<td>#F6F7F4 / #FFFFFF</td>
+<td>Latar halaman dan panel</td>
+</tr>
+<tr>
+<td>ink / muted</td>
+<td>#152C29 / #49625E</td>
+<td>Teks utama dan keterangan</td>
+</tr>
+<tr>
+<td>primary</td>
+<td>#075C47</td>
+<td>Tombol dengan teks putih, tautan bergaris bawah</td>
+</tr>
+<tr>
+<td>warning</td>
+<td>#784412 pada #FFF2D9</td>
+<td>Perlu tinjauan</td>
+</tr>
+<tr>
+<td>danger</td>
+<td>#982C2C pada #FDECEC</td>
+<td>Tindakan ditolak atau pembatalan</td>
+</tr>
+<tr>
+<td>focus</td>
+<td>#195FBE</td>
+<td>Garis fokus 3 px di luar kontrol</td>
+</tr>
+<tr>
+<td>type</td>
+<td>system-ui, Arial, sans-serif</td>
+<td>Judul 28/36, subjudul 20/28, teks 16/24, metadata 14/20 px</td>
+</tr>
+<tr>
+<td>spacing</td>
+<td>4, 8, 12, 16, 24, 32 px</td>
+<td>Jarak kontrol, bagian dan margin</td>
+</tr>
+</tbody>
+</table></div>
+<p>Gunakan lebar konten maksimum 1280 px. Di bawah 768 px, sembunyikan navigasi samping dan tampilkan ringkasan per baris dengan tombol detail. Di atas 1024 px, gunakan sidebar 232 px. HP memakai margin 16 px. Setiap target sentuh minimal 44 × 44 px.</p>
+<ul>
+<li><strong>Tabel.</strong> Header tetap terlihat. Mulai 25 baris per halaman. Tampilkan rentang dan total jika berwenang. Pertahankan posisi sesudah kembali dari detail.</li>
+<li><strong>Input.</strong> Label di atas, petunjuk contoh, status wajib dan pesan kesalahan di bawah. Nomor identitas memakai input teks dengan keyboard numerik. Hindari input angka yang dapat membulatkan nilai.</li>
+<li><strong>Dialog.</strong> Sebut objek dan dampak. Fokus awal pada pilihan aman, Escape membatalkan, fokus kembali ke tombol pembuka. Hindari dialog bertumpuk.</li>
+<li><strong>Aksesibilitas.</strong> Target kontras teks biasa 4,5:1. Uji keyboard, pembaca layar, pembesaran dan preferensi gerakan berkurang. Teks status selalu menyertai warna. Umumkan progres impor tanpa memindahkan fokus.</li>
+<li><strong>Bahasa.</strong> Gunakan “Nomor KK perlu diperiksa di file asal” dan “Data sudah diubah pengurus lain. Muat versi terbaru.” Hindari menampilkan kode teknis sebagai satu-satunya penjelasan.</li>
+</ul>
+</article><article id="p11"><b class="flag">RUKUNDATA &nbsp; / &nbsp; 11</b><h1 id="memindahkan-data-lama-tanpa-mengetik-ulang">Memindahkan data lama tanpa mengetik ulang</h1>
+<p>Template dapat diisi sekarang. Tombol aplikasi di panduan ini merupakan rancangan untuk pengembang. Gunakan contoh fiktif selama latihan.</p>
+<h2 id="pilih-jalur-kerja">Pilih jalur kerja</h2>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>Kondisi</th>
+<th>Langkah</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RT punya Excel lama</td>
+<td>Gandakan file, pilih tab dan baris judul, petakan kolom. Tidak perlu menyalin semua data ke template</td>
+</tr>
+<tr>
+<td>Mulai pendataan baru</td>
+<td>Salin templates/Template_Warga.xlsx per RT, isi tab Warga mulai baris 6. Ada 500 baris berformat. Buat salinan lanjutan jika perlu</td>
+</tr>
+<tr>
+<td>Beberapa pengurus mengisi bersama</td>
+<td>Impor template ke Google Sheets privat milik organisasi. Batasi editor ke pengurus RT yang berwenang. Gunakan satu file per RT karena tab bukan pembatas akses</td>
+</tr>
+<tr>
+<td>RW memiliki satu buku gabungan</td>
+<td>Admin dengan izin lintas RT memilih kolom RT atau menetapkan satu RT per tab. Periksa rekap tiap RT sebelum menyetujui</td>
+</tr>
+<tr>
+<td>Tanpa koneksi API Google</td>
+<td>Di Sheets pilih File, Download, Microsoft Excel (.xlsx). Unggah salinan terbaru dan catat waktu unduh</td>
+</tr>
+<tr>
+<td>Koneksi Google aktif</td>
+<td>Di RukunData pilih Hubungkan Google, pilih file, pilih tab, tentukan rentang lalu klik Ambil pratinjau. Lanjutkan setelah memeriksa perubahan</td>
+</tr>
+</tbody>
+</table></div>
+<p>Jangan aktifkan publikasi ke web atau akses siapa pun yang memiliki tautan. Jangan kirim data asli melalui grup percakapan. Gunakan perangkat pengurus dan penyimpanan yang disetujui. Bila kewenangan menyimpan data di Google belum jelas, gunakan jalur Excel lokal.</p>
+<h2 id="kamus-template">Kamus template</h2>
+<p>Header berada di B5:N5. Jangan gabungkan sel. Isi satu penghuni per baris. Kolom B–F dan J wajib untuk template. Kolom lain boleh kosong bila tidak diperlukan atau belum diketahui.</p>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>Kolom</th>
+<th>Isi dan pemeriksaan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B • RT</td>
+<td>Teks seperti 01. Harus terdaftar. RT akun tunggal dapat diisikan server jika kolom lama tidak ada. Tolak perbedaan RT</td>
+</tr>
+<tr>
+<td>C • Kode Rumah</td>
+<td>Kode tetap per RT, misalnya A1-12. Gunakan kode sama untuk semua penghuni rumah ini</td>
+</tr>
+<tr>
+<td>D • Alamat Domisili</td>
+<td>Alamat aktual, misalnya Blok A1 No 12. Kode rumah sama dengan alamat berbeda masuk pemeriksaan</td>
+</tr>
+<tr>
+<td>E • Kode Warga</td>
+<td>Kode unik dalam satu RW, misalnya M11-01-0001. Jangan gunakan nomor baris atau mengganti kode saat pindah RT</td>
+</tr>
+<tr>
+<td>F • Nama Lengkap</td>
+<td>Nama sesuai catatan yang diperiksa. Kemiripan nama hanya menjadi usulan pemeriksaan</td>
+</tr>
+<tr>
+<td>G • NIK</td>
+<td>Opsional. Jika diisi, wajib 16 digit teks. Pemeriksaan format tidak membuktikan identitas resmi</td>
+</tr>
+<tr>
+<td>H • Nomor KK</td>
+<td>Opsional, 16 digit teks. Boleh sama untuk beberapa anggota. Jangan isi dengan angka pengganti</td>
+</tr>
+<tr>
+<td>I • Hubungan KK</td>
+<td>Kepala, Pasangan, Anak atau Lainnya. Isi bila KK tersedia</td>
+</tr>
+<tr>
+<td>J • Domisili</td>
+<td>Tetap atau Sementara. Perjelas definisi keduanya bersama RW</td>
+</tr>
+<tr>
+<td>K • Hunian</td>
+<td>Milik, Kontrak, Kos atau Menumpang. Penghuni kontrakan bisa berdomisili tetap</td>
+</tr>
+<tr>
+<td>L • Tanggal Lahir</td>
+<td>Tanggal Excel atau YYYY-MM-DD. Tolak tanggal mendatang</td>
+</tr>
+<tr>
+<td>M • Mulai Tinggal</td>
+<td>Tanggal aktual. Jika tidak diketahui, gunakan tanggal pendataan sebagai awal observasi setelah dikonfirmasi dan tandai tanggal asli tidak diketahui</td>
+</tr>
+<tr>
+<td>N • Jenis Kelamin</td>
+<td>L atau P jika tersedia. Jangan menyimpulkan dari nama</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Sebelum menempel data</strong>, pastikan RT, kode dan kedua nomor identitas berformat Text di Excel atau Plain text di Sheets. Tempel nilai saja. Jika nomor 16 digit sudah tersimpan sebagai angka, perubahan format belakangan tidak mengembalikan digit yang hilang. Minta pengurus memeriksa sumber asli. Tahan nomor dalam notasi ilmiah, angka yang dibulatkan dan sel hasil rumus. Jangan menebak digit. Lihat <a href="https://support.microsoft.com/id-id/excel/format-numbers-as-text">panduan Microsoft</a>.</p>
+<h2 id="menghadapi-format-lama">Menghadapi format lama</h2>
+<ol>
+<li>Simpan salinan asli terbatas. Catat tanggal potong dan total baris data menurut pengurus. Jangan sertakan baris subtotal atau judul berulang.</li>
+<li>Pilih lembar dan header sebenarnya. Untuk CSV pilih UTF-8, pemisah koma atau titik koma, dan impor kolom identitas sebagai teks. Konversi XLS lama ke XLSX setelah memeriksa digit.</li>
+<li>Cocokkan Nama Warga dengan Nama Lengkap, No KTP dengan NIK dan No KK dengan Nomor KK. Pisahkan TTL secara manual bila format ambigu. Jangan menafsirkan 03/04/05 tanpa konfirmasi.</li>
+<li>Untuk rumah tanpa kode, kelompokkan alamat di RT yang sama lalu minta persetujuan atas kode hasil usulan. Jika tidak ada kode warga, buat kode stabil di server setelah deduplikasi dan kembalikan daftar kode kepada RT melalui unduhan terbatas. Pakai kode ini pada pembaruan berikutnya.</li>
+<li>Peta kolom dapat disimpan per RT dan susunan judul. Perubahan judul mewajibkan pemeriksaan ulang. Tolak dua kolom yang dipetakan ke atribut sama.</li>
+<li>Pilih tanggal observasi. Periksa sampel rumah, orang dan KK. Bandingkan jumlah baris nonkosong dengan lima kelompok hasil. Setelah persetujuan, simpan nomor proses, waktu dan ringkasan per RT.</li>
+<li>Perbaiki baris yang ditahan di sumber lalu ambil pratinjau baru. Catat juga rumah kosong melalui menu Rumah. Jangan membuat warga bernama “Kosong”.</li>
+</ol>
+<h2 id="aturan-implementasi-impor">Aturan implementasi impor</h2>
+<ul>
+<li>Batasi awal 10 MiB dan 10.000 baris data per proses. Batasi pula ukuran hasil ekstraksi dan waktu kerja. Tolak berkas terkunci, makro, rumus pada kolom yang dipakai dan format tidak dikenal. Abaikan baris kosong berformat. Tampilkan baris tersembunyi dalam hitungan dan minta konfirmasi.</li>
+<li>Cocokkan kode warga dalam RW, lalu periksa konsistensi NIK bila ada. NIK sama dengan kode berbeda, dua nilai berbeda untuk satu kode, atau dugaan pindah RT masuk konflik. Balas “Perlu tinjauan RW” tanpa membuka data RT lain. Nama dan tanggal lahir yang mirip tidak boleh digabung otomatis.</li>
+<li>Prioritas klasifikasi satu baris adalah ditolak, konflik, tetap, berubah, baru. Kode duplikat dalam satu file ditahan sebagai satu kelompok. Pencocokan yang belum pasti selalu ditinjau. Nilai kosong berarti tidak ada pembaruan. Pengosongan data dilakukan lewat formulir terpisah.</li>
+<li>Simpan salinan pratinjau sementara, nomor versi data tujuan dan sidik isi. Perubahan sumber Sheets atau data tujuan setelah pratinjau membatalkan konfirmasi lama. Pada unggahan lokal, tampilkan waktu dan nama file karena aplikasi tidak bisa melihat perubahan file di laptop.</li>
+<li>Konfirmasi memeriksa ulang izin, versi dan kunci permintaan. Simpan rumah, KK, orang dan hunian terkait dalam transaksi yang sama. Pisahkan kelompok lintas RT yang saling bergantung untuk tinjauan RW. Klik ganda mengembalikan hasil proses yang sama.</li>
+<li>Sediakan pembatalan dalam 24 jam sebagai usulan awal. Tampilkan dampak lebih dahulu. Pulihkan hanya kelompok yang versinya belum berubah tanpa relasi baru, termasuk surat atau mutasi. Sisanya masuk koreksi manual. Catatan audit tetap ada.</li>
+</ul>
+<h2 id="latihan-rekonsiliasi">Latihan rekonsiliasi</h2>
+<p>Impor Latihan.csv ke lingkungan uji kosong dengan kewenangan RW. Gunakan tanggal laporan 28 Desember 2026. Hasil yang diharapkan ialah 3 orang, 2 rumah, 2 tetap, 1 sementara, 0 KK teridentifikasi dan 3 orang belum terhubung KK. Akun RT 01 hanya boleh menyimpan dua baris pertama. Impor ulang persis menghasilkan 3 baris tetap pada tingkat RW. Ubah hunian U-003 menjadi Menumpang untuk menguji satu pembaruan. Menghapus U-002 dari file tidak boleh mengeluarkannya dari sistem.</p>
+</article><article id="p12"><b class="flag">RUKUNDATA &nbsp; / &nbsp; 12</b><h1 id="koneksi-langsung-google-sheets-untuk-pengembang">Koneksi langsung Google Sheets untuk pengembang</h1>
+<ol>
+<li>Siapkan proyek Google Cloud organisasi. Aktifkan Sheets API dan Google Picker API, serta Drive API bila memakai metadata versi. Konfigurasikan consent screen, OAuth web client, domain dan callback HTTPS untuk uji dan produksi secara terpisah.</li>
+<li>Usulkan Google Picker dan scope drive.file untuk file yang dipilih. Scope ini dapat memberi hak tulis pada file tersebut. Batasi kode integrasi pada operasi baca, tanpa endpoint tulis. Jika organisasi mewajibkan izin hanya baca pada tingkat penyedia, evaluasi alternatif yang disetujui sebelum rilis.</li>
+<li>Simpan kredensial rahasia di server. Gunakan state dan PKCE, batasi origin serta kunci Picker. Ambil akses hanya selama sesi impor. Tidak perlu refresh token untuk sinkronisasi berkala. Akun Google tidak menggantikan penugasan RT.</li>
+<li>Ambil hanya tab dan rentang pilihan. Untuk template baca B5:N505. Periksa tipe userEnteredValue dengan spreadsheets.get dan field mask terbatas agar rumus dan identitas bertipe angka dapat ditandai. Tangani tanggal berdasarkan format sel dan locale. Validasi cakupan RT di server.</li>
+<li>Jika Google menolak izin, hentikan proses tanpa perubahan. Jika kuota sementara habis, coba ulang terbatas dengan jeda bertambah. Jika sumber berubah, tampilkan perbedaan baru. Tombol Putuskan koneksi menghapus akses tersimpan dan membatalkan proses tertunda.</li>
+<li>Uji kebijakan organisasi dan kebutuhan verifikasi OAuth sebelum peluncuran. Jalur XLSX tetap tersedia saat layanan Google bermasalah.</li>
+</ol>
+<p><a href="https://developers.google.com/workspace/sheets/api/scopes">Ruang lingkup Sheets API</a> • <a href="https://developers.google.com/workspace/drive/picker/guides/overview">Picker</a> • <a href="https://developers.google.com/workspace/sheets/api/reference/rest/v4/spreadsheets/get">Pembacaan spreadsheet</a></p>
+<h2 id="skenario-penerimaan-p1">Skenario penerimaan P1</h2>
+<p>Pengurus memilih file privat per RT. Tampilkan nama file, tab, rentang dan waktu baca WIB. Simpan pemetaan berdasarkan sidik judul, tanpa token di browser persisten. Ambil ulang rentang saat konfirmasi dan cocokkan dengan versi pratinjau. Commit memakai salinan persis yang telah ditinjau. Jika sumber berubah sesudah pembacaan terakhir, laporkan pada impor berikutnya. Tidak ada transaksi lintas Google dan PostgreSQL.</p>
+<p>Untuk lebih dari 500 baris perluas rentang eksplisit dan periksa baris terakhir. Sebelum mengizinkan lanjut, tampilkan peringatan jika ada isi di luar rentang terpilih. Bila 429, coba maksimal tiga kali dengan jeda 1, 2 dan 4 detik ditambah variasi acak dan hormati Retry-After. Jika gagal, kembali ke pemilihan sumber. Untuk 401 minta sambung ulang, untuk 403 periksa hak file, untuk 404 minta pilih ulang. Tutup koneksi saat jabatan berakhir.</p>
+</article><article id="p13"><b class="flag">RUKUNDATA &nbsp; / &nbsp; 13</b><h1 id="privasi-dan-pengelolaan-akses">Privasi dan pengelolaan akses</h1>
+<p>Sebelum penerapan, dokumentasikan dasar pemrosesan dan pembagian tanggung jawab RW, Velkira serta penyedia layanan. Gunakan data sintetis sampai penanggung jawab menyetujui daftar tujuan, atribut dan prosedur. Dokumen ini tidak menyatakan kepatuhan hukum telah terverifikasi.</p>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>Kelompok</th>
+<th>Tujuan dan pembaca</th>
+<th>Batas simpan usulan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nama, kode, alamat, periode</td>
+<td>Pelayanan pengurus wilayah aktif</td>
+<td>Sesuai jadwal arsip tertulis RW, tinjau saat pindah</td>
+</tr>
+<tr>
+<td>NIK dan KK</td>
+<td>Pencocokan jika disetujui. Tersamar untuk tampilan biasa</td>
+<td>Tinjau kebutuhan berkala, hapus sesuai keputusan penanggung jawab</td>
+</tr>
+<tr>
+<td>File dan baris impor</td>
+<td>Validasi, koreksi, pembatalan terbatas</td>
+<td>Maksimal 24 jam per salinan sementara, hapus juga hasil gagal</td>
+</tr>
+<tr>
+<td>Ekspor sementara</td>
+<td>Pengunduh yang diberi izin</td>
+<td>Akses maksimal 15 menit, hapus objek sementara setelah masa berlaku</td>
+</tr>
+<tr>
+<td>Surat dan audit</td>
+<td>Pelayanan dan penelusuran</td>
+<td>Tetapkan jadwal per jenis sebelum produksi</td>
+</tr>
+<tr>
+<td>Backup</td>
+<td>Pemulihan oleh operator terbatas</td>
+<td>Rotasi harian 14 hari setelah disetujui. Catat pengecualian retensi</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="pemulihan-akses">Pemulihan akses</h2>
+<p>Permintaan lupa sandi selalu mengeluarkan jawaban umum. Batasi laju, gunakan tautan acak sekali pakai berlaku 15 menit, batalkan tautan sebelumnya dan cabut sesi setelah berhasil. Reset sandi tidak menonaktifkan MFA. Jika HP hilang, gunakan kode pemulihan sekali pakai atau pemeriksaan manual oleh dua petugas berwenang yang berbeda. Jangan memakai NIK sebagai bukti tunggal. Catat keputusan, beri tahu pemilik melalui kanal terdaftar, batalkan faktor lama dan wajibkan pendaftaran ulang sebelum membuka data.</p>
+<h2 id="permintaan-warga-dan-insiden">Permintaan warga dan insiden</h2>
+<ol>
+<li>Sekretariat menerima permintaan koreksi melalui kanal resmi tanpa membuat akun warga. Catat nomor tiket, tujuan dan bukti minimum. Verifikasi hubungan pemohon dengan data secara proporsional.</li>
+<li>Pengurus mengecek catatan, mengoreksi melalui perubahan berversi dan memberi hasil melalui kanal yang sesuai. Catat alasan bila ditunda. Tentukan proses keberatan dan masa tanggap bersama RW.</li>
+<li>Untuk dugaan paparan, cabut akses terdampak, hentikan ekspor, pertahankan bukti terbatas, hubungi penanggung jawab dan dokumentasikan cakupan serta waktu. Evaluasi kewajiban pemberitahuan sesuai aturan yang berlaku. Pulihkan hanya sesudah pemeriksaan dan catat tindakan perbaikan.</li>
+<li>Tinjau akses setiap bulan dan setiap pergantian pengurus. Uji pencabutan sesi, tautan, token Google dan worker tertunda. Simpan kunci terpisah dari backup. Jangan menyalin data pribadi ke issue, screenshot publik atau prompt AI.</li>
+</ol>
+<p><a href="https://cheatsheetseries.owasp.org/cheatsheets/Forgot_Password_Cheat_Sheet.html">Rujukan pemulihan akun OWASP</a></p>
+</article><article id="p14"><b class="flag">RUKUNDATA &nbsp; / &nbsp; 14</b><h1 id="penanganan-kondisi-khusus">Penanganan kondisi khusus</h1>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>Kejadian</th>
+<th>Respons sistem</th>
+<th>Bukti pemulihan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Jual beli rumah</td>
+<td>Akhiri relasi pemilik lama lalu aktifkan pemilik baru pada tanggal efektif</td>
+<td>Penghuni dan KK tetap sampai ada mutasi terpisah</td>
+</tr>
+<tr>
+<td>Warisan belum selesai</td>
+<td>Tandai kepemilikan perlu tinjauan. Jangan menganggap ahli waris tertentu sebagai pemilik</td>
+<td>Pengurus mencatat keputusan setelah ada dasar</td>
+</tr>
+<tr>
+<td>Ahli waris beberapa orang</td>
+<td>Buat relasi bersama sesuai konfirmasi</td>
+<td>Satu rumah, beberapa pemilik, tidak menambah jumlah orang aktif</td>
+</tr>
+<tr>
+<td>Kepala KK meninggal</td>
+<td>Akhiri relasi kepala dan minta tinjauan pengganti</td>
+<td>Tidak ada dua kepala aktif atau penetapan otomatis</td>
+</tr>
+<tr>
+<td>Cerai atau pecah KK</td>
+<td>Tutup relasi individu terdampak. Hubungkan ke KK baru jika diketahui</td>
+<td>Alamat tinggal tidak berubah otomatis</td>
+</tr>
+<tr>
+<td>Kos kembali</td>
+<td>Gunakan kode lama bila identitas dikonfirmasi dan buka periode baru</td>
+<td>Jeda kosong tetap terlihat</td>
+</tr>
+<tr>
+<td>Nama sama dan NIK kosong</td>
+<td>Tahan dugaan duplikat dan tunjukkan data minimum ke pemeriksa sah</td>
+<td>Pemisahan atau penggabungan terdokumentasi. Tidak ada penggabungan otomatis</td>
+</tr>
+<tr>
+<td>RT pecah atau bergabung</td>
+<td>Bekukan perubahan saat cutover, petakan tiap rumah, rekonsiliasi, alihkan akun, arsipkan wilayah lama</td>
+<td>Jumlah orang unik sama sebelum dan sesudah. Histori lama terbaca sesuai izin</td>
+</tr>
+<tr>
+<td>Salah impor massal</td>
+<td>Tampilkan simulasi pembatalan dan jumlah relasi baru</td>
+<td>Pulihkan kelompok independen saja dan beri daftar kelompok yang perlu koreksi</td>
+</tr>
+<tr>
+<td>Dua pengurus menyimpan</td>
+<td>Tolak versi lama dan tampilkan beda setiap kolom</td>
+<td>Pengguna memilih ulang, tidak terjadi penimpaan diam-diam</td>
+</tr>
+<tr>
+<td>File yang sama diurutkan ulang</td>
+<td>Gunakan kode stabil dan isi baris untuk pencocokan</td>
+<td>Tidak ada warga baru karena perpindahan nomor baris</td>
+</tr>
+<tr>
+<td>Satu tab kosong atau header berubah</td>
+<td>Nyatakan tab kosong dan minta pemetaan ulang</td>
+<td>Data lama tetap utuh</td>
+</tr>
+<tr>
+<td>Perubahan tujuan antar-RT ditolak</td>
+<td>Simpan alasan, buka opsi usulan baru</td>
+<td>Saldo asal tidak berubah</td>
+</tr>
+<tr>
+<td>Mutasi melampaui tanggal kematian</td>
+<td>Tahan dan arahkan ke koreksi riwayat</td>
+<td>Persetujuan perubahan berdampak pada laporan terkait</td>
+</tr>
+<tr>
+<td>HP hilang atau sandi lupa</td>
+<td>Gunakan prosedur terpisah di dokumen 13</td>
+<td>Sesi lama ditutup, faktor pengganti aktif</td>
+</tr>
+<tr>
+<td>Storage tidak tersedia</td>
+<td>Tandai render tertunda dan antrekan ulang terbatas</td>
+<td>Satu nomor, satu PDF terbit</td>
+</tr>
+<tr>
+<td>Tugas latar belakang terputus</td>
+<td>Gunakan lease dengan kedaluwarsa dan kunci idempoten</td>
+<td>Kelompok selesai tidak diproses dua kali</td>
+</tr>
+<tr>
+<td>Akses dicabut saat ekspor</td>
+<td>Periksa izin kembali sebelum render dan sebelum unduh</td>
+<td>Tolak akses, bersihkan berkas sementara</td>
+</tr>
+<tr>
+<td>Laporan bulan lama dikoreksi</td>
+<td>Simpan versi terdahulu dan hitung ulang periode terdampak</td>
+<td>Penanggung jawab mengetahui alasan dan perlu mengesahkan ulang</td>
+</tr>
+</tbody>
+</table></div>
+</article><article id="p15"><b class="flag">RUKUNDATA &nbsp; / &nbsp; 15</b><h1 id="ketertelusuran-kebutuhan-dan-pengujian">Ketertelusuran kebutuhan dan pengujian</h1>
+<p>Semua kasus berstatus belum dijalankan. Pakai fixture terpisah untuk setiap kasus. P0 diuji sebelum pilot, P1 sebelum perluasan, P2 sebelum aktivasi fitur. Gunakan lampiran UAT untuk serah terima.</p>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>Uji</th>
+<th>SRS</th>
+<th>Rilis</th>
+<th>Aktor</th>
+<th>Langkah dan masukan</th>
+<th>Hasil wajib</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AT-01</td>
+<td>FR-01</td>
+<td>P0</td>
+<td>Super Admin</td>
+<td>Buat RT 01 dua kali di RW 11 lalu sekali di RW 12</td>
+<td>Duplikat kedua ditolak, RW 12 tetap bisa dibuatkan RT 01</td>
+</tr>
+<tr>
+<td>AT-02</td>
+<td>FR-02</td>
+<td>P0</td>
+<td>Admin RW</td>
+<td>Gunakan undangan dua kali atau lewat 24 jam</td>
+<td>Aktivasi pertama yang sah berhasil sekali, sisanya ditolak</td>
+</tr>
+<tr>
+<td>AT-03</td>
+<td>FR-03</td>
+<td>P0</td>
+<td>Pengurus</td>
+<td>Kirim sandi benar tanpa faktor kedua</td>
+<td>Tidak ada sesi bisnis hingga faktor kedua valid</td>
+</tr>
+<tr>
+<td>AT-04</td>
+<td>FR-04</td>
+<td>P0</td>
+<td>Pengurus</td>
+<td>Ajukan reset dua kali kemudian gunakan tautan pertama</td>
+<td>Tautan lama gagal, sesi lama dicabut setelah reset berhasil</td>
+</tr>
+<tr>
+<td>AT-05</td>
+<td>FR-05</td>
+<td>P0</td>
+<td>Admin RW</td>
+<td>Ganti ketua saat ada ekspor tertunda</td>
+<td>Pengurus lama tidak dapat mengunduh, riwayat tetap ada</td>
+</tr>
+<tr>
+<td>AT-06</td>
+<td>FR-06</td>
+<td>P0</td>
+<td>Sekretaris</td>
+<td>Siapkan impor lalu usulkan konfirmasi sendiri</td>
+<td>Draf tersimpan dan konfirmasi ditolak</td>
+</tr>
+<tr>
+<td>AT-07</td>
+<td>FR-07</td>
+<td>P0</td>
+<td>Ketua RT</td>
+<td>Buka rekaman fiktif RT 02 dari RT 01</td>
+<td>Tidak ada detail, jumlah atau unduhan lintas wilayah</td>
+</tr>
+<tr>
+<td>AT-08</td>
+<td>FR-08</td>
+<td>P0</td>
+<td>Ketua RT</td>
+<td>Buat rumah lalu tandai kosong terverifikasi</td>
+<td>Rumah bertambah satu, jumlah orang tetap</td>
+</tr>
+<tr>
+<td>AT-09</td>
+<td>FR-09</td>
+<td>P0</td>
+<td>Ketua RT</td>
+<td>Alihkan satu dari dua rumah pemilik yang sama</td>
+<td>Hanya riwayat rumah terpilih berubah, jumlah penghuni tetap</td>
+</tr>
+<tr>
+<td>AT-10</td>
+<td>FR-10</td>
+<td>P0</td>
+<td>Operator</td>
+<td>Kosongkan nama lalu lengkapi dan konfirmasi</td>
+<td>Draf tidak dihitung sampai konfirmasi</td>
+</tr>
+<tr>
+<td>AT-11</td>
+<td>FR-11</td>
+<td>P0</td>
+<td>Ketua RT</td>
+<td>Isi dua keluarga dan satu penghuni kos tanpa KK</td>
+<td>Satu rumah, dua KK dan satu orang tanpa relasi KK</td>
+</tr>
+<tr>
+<td>AT-12</td>
+<td>FR-12</td>
+<td>P0</td>
+<td>Ketua RT</td>
+<td>Pindahkan satu anggota ke KK baru pada 1 Februari</td>
+<td>Laporan Januari memakai KK lama, Februari memakai KK baru</td>
+</tr>
+<tr>
+<td>AT-13</td>
+<td>FR-13</td>
+<td>P0</td>
+<td>Ketua RT</td>
+<td>Akhiri masa kepala lama lalu ajukan pengganti</td>
+<td>Status menunggu sampai disetujui, maksimal satu kepala aktif</td>
+</tr>
+<tr>
+<td>AT-14</td>
+<td>FR-14</td>
+<td>P0</td>
+<td>Pengurus</td>
+<td>Cari dua orang bernama sama di alamat berbeda</td>
+<td>Dua hasil terpisah dengan alamat dan identitas tersamarkan</td>
+</tr>
+<tr>
+<td>AT-15</td>
+<td>FR-15</td>
+<td>P0</td>
+<td>Ketua RT</td>
+<td>Masukkan dua baris RT 01 melalui setiap jalur pada DB kosong terpisah</td>
+<td>Setiap jalur menghasilkan dua orang dan satu rumah</td>
+</tr>
+<tr>
+<td>AT-16</td>
+<td>FR-16</td>
+<td>P0</td>
+<td>Operator</td>
+<td>Petakan No KTP dan NIK ke satu atribut sekaligus</td>
+<td>Lanjut diblokir sampai hanya satu sumber dipilih</td>
+</tr>
+<tr>
+<td>AT-17</td>
+<td>FR-17</td>
+<td>P0</td>
+<td>Operator</td>
+<td>Bandingkan sel angka 16 digit dengan teks 16 digit fiktif</td>
+<td>Angka ditahan, teks dipertahankan tepat termasuk nol awal</td>
+</tr>
+<tr>
+<td>AT-18</td>
+<td>FR-18</td>
+<td>P0</td>
+<td>Ketua RT</td>
+<td>Masukkan Latihan.csv melalui RT 01</td>
+<td>Dua baris dapat disimpan, satu ditolak</td>
+</tr>
+<tr>
+<td>AT-19</td>
+<td>FR-19</td>
+<td>P0</td>
+<td>Ketua RT</td>
+<td>Masukkan dua kode untuk satu NIK fiktif</td>
+<td>Kedua baris berkonflik, tidak ada penggabungan otomatis</td>
+</tr>
+<tr>
+<td>AT-20</td>
+<td>FR-20</td>
+<td>P0</td>
+<td>Ketua RT</td>
+<td>Klik konfirmasi dua kali lalu unggah ulang sumber identik</td>
+<td>Satu hasil proses, impor berikutnya nol tambahan</td>
+</tr>
+<tr>
+<td>AT-21</td>
+<td>FR-21</td>
+<td>P0</td>
+<td>Ketua RT</td>
+<td>Kosongkan hunian dan hilangkan satu orang dari file</td>
+<td>Hunian lama tetap dan orang tidak otomatis pindah</td>
+</tr>
+<tr>
+<td>AT-22</td>
+<td>FR-22</td>
+<td>P0</td>
+<td>Ketua RT</td>
+<td>Ubah satu kelompok setelah impor lalu minta pembatalan dalam 24 jam</td>
+<td>Hanya kelompok independen yang utuh dipulihkan</td>
+</tr>
+<tr>
+<td>AT-23</td>
+<td>FR-23</td>
+<td>P0</td>
+<td>Ketua RT</td>
+<td>Tambahkan bayi dan akhiri hunian orang lain hari yang sama</td>
+<td>Saldo tetap dengan dua kejadian terpisah</td>
+</tr>
+<tr>
+<td>AT-24</td>
+<td>FR-24</td>
+<td>P0</td>
+<td>Ketua RT</td>
+<td>Tutup masa kos, lalu buka lagi untuk kode sama bulan berikutnya</td>
+<td>Satu orang, dua periode, jeda tidak dihitung</td>
+</tr>
+<tr>
+<td>AT-25</td>
+<td>FR-25</td>
+<td>P0</td>
+<td>Ketua RT</td>
+<td>Pindah rumah dalam satu RT pada tanggal laporan</td>
+<td>Rumah tujuan aktif dan total orang tetap</td>
+</tr>
+<tr>
+<td>AT-26</td>
+<td>FR-26</td>
+<td>P0</td>
+<td>Operator</td>
+<td>Dua sesi menyimpan dari versi 4 secara berurutan</td>
+<td>Penulisan kedua menerima 409 dan pilihan muat ulang</td>
+</tr>
+<tr>
+<td>AT-27</td>
+<td>FR-27</td>
+<td>P0</td>
+<td>Ketua RT</td>
+<td>Unduh rekap latihan RT 01 per 28 Desember 2026</td>
+<td>Dua orang, satu rumah, dua tanpa KK dan tanpa NIK</td>
+</tr>
+<tr>
+<td>AT-28</td>
+<td>FR-28</td>
+<td>P0</td>
+<td>Admin RW</td>
+<td>Periksa log setelah ekspor dan koreksi</td>
+<td>Aktor, waktu, objek dan alasan tersedia tanpa identitas mentah</td>
+</tr>
+<tr>
+<td>AT-29</td>
+<td>FR-29</td>
+<td>P0</td>
+<td>Pengurus</td>
+<td>Putuskan jaringan setelah konfirmasi lalu sambung ulang</td>
+<td>Status diambil dari server, tidak ada pengiriman ganda</td>
+</tr>
+<tr>
+<td>AT-30</td>
+<td>FR-30</td>
+<td>P0</td>
+<td>Operator teknis</td>
+<td>Ikuti simulasi pada dokumen 19</td>
+<td>Jumlah cocok, akses terpisah, usia dan durasi tercatat</td>
+</tr>
+<tr>
+<td>AT-31</td>
+<td>FR-31</td>
+<td>P1</td>
+<td>Ketua RT</td>
+<td>Pilih B5:N505 lalu cabut akses Google sebelum simpan</td>
+<td>Konfirmasi berhenti tanpa perubahan dan tersedia jalur XLSX</td>
+</tr>
+<tr>
+<td>AT-32</td>
+<td>FR-32</td>
+<td>P1</td>
+<td>Ketua RT</td>
+<td>Edit nama di Sheets setelah pratinjau</td>
+<td>Versi lama ditolak dan perbedaan baru ditampilkan</td>
+</tr>
+<tr>
+<td>AT-33</td>
+<td>FR-33</td>
+<td>P1</td>
+<td>Admin RW</td>
+<td>Impor seluruh Latihan.csv di RW kosong</td>
+<td>Tiga orang, dua rumah, rekap per RT 2 dan 1</td>
+</tr>
+<tr>
+<td>AT-34</td>
+<td>FR-34</td>
+<td>P1</td>
+<td>Ketua RT</td>
+<td>RT tujuan menolak lalu menyetujui usulan baru</td>
+<td>Penolakan mempertahankan asal, penerimaan mengubah RT sekali</td>
+</tr>
+<tr>
+<td>AT-35</td>
+<td>FR-35</td>
+<td>P1</td>
+<td>Ketua RT</td>
+<td>Koreksi tanggal efektif setelah verifikasi</td>
+<td>Versi terdahulu utuh, bulan terdampak perlu verifikasi ulang</td>
+</tr>
+<tr>
+<td>AT-36</td>
+<td>FR-36</td>
+<td>P1</td>
+<td>Admin RW</td>
+<td>Dua RT memiliki anggota KK sama, satu RT terverifikasi</td>
+<td>Satu KK unik tingkat RW dan cakupan 1 dari 2</td>
+</tr>
+<tr>
+<td>AT-37</td>
+<td>FR-37</td>
+<td>P1</td>
+<td>Penerbit</td>
+<td>Setujui dua draf serentak</td>
+<td>Nomor berbeda, tiap PDF sesuai versi templat</td>
+</tr>
+<tr>
+<td>AT-38</td>
+<td>FR-38</td>
+<td>P1</td>
+<td>Penerbit</td>
+<td>Batalkan surat terbit lalu buat pengganti</td>
+<td>Nomor lama tidak digunakan ulang, referensi asal tersimpan</td>
+</tr>
+<tr>
+<td>AT-39</td>
+<td>FR-39</td>
+<td>P1</td>
+<td>Pengurus</td>
+<td>Cabut penugasan sebelum 15 menit berlalu</td>
+<td>Tautan ditolak walau belum kedaluwarsa</td>
+</tr>
+<tr>
+<td>AT-40</td>
+<td>FR-40</td>
+<td>P2</td>
+<td>Admin RW</td>
+<td>Simulasikan rumah tanpa RT tujuan lalu lengkapi</td>
+<td>Aktivasi ditahan sampai pemetaan lengkap dan total RW cocok</td>
+</tr>
+<tr>
+<td>AT-41</td>
+<td>FR-41</td>
+<td>P2</td>
+<td>Super Admin</td>
+<td>Daftarkan RW baru dengan kode rumah yang sama</td>
+<td>Rekap RW baru kosong sampai datanya sendiri ditambahkan</td>
+</tr>
+<tr>
+<td>AT-42</td>
+<td>FR-42</td>
+<td>P2</td>
+<td>Admin RW</td>
+<td>Ekspor, verifikasi penerimaan, tutup akses lalu uji ulang</td>
+<td>Akses tertutup dan jadwal penghapusan terdokumentasi</td>
+</tr>
+</tbody>
+</table></div>
+</article><article id="p16"><b class="flag">RUKUNDATA &nbsp; / &nbsp; 15</b><h1 id="uji-penerimaan-dan-serah-terima">Uji penerimaan dan serah terima</h1>
+<p>Gunakan database latihan kosong. Siapkan dua RW fiktif dengan RT 01 dan 02, akun pengurus terpisah, serta satu operator tanpa hak persetujuan. Semua hasil masih menunggu implementasi. Catat tanggal, versi, penguji dan bukti tersamarkan untuk tiap kasus.</p>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Percobaan</th>
+<th>Hasil yang harus terlihat</th>
+<th>Hasil aktual</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>U01</td>
+<td>Super Admin buat RW dan admin RW buat RT</td>
+<td>Keduanya berhasil sesuai peran. RT ganda ditolak</td>
+<td>—</td>
+</tr>
+<tr>
+<td>U02</td>
+<td>Operator mencoba konfirmasi</td>
+<td>Ditolak, data tetap</td>
+<td>—</td>
+</tr>
+<tr>
+<td>U03</td>
+<td>RT 01 membuka data atau dokumen RT 02</td>
+<td>Tidak ada data atau tautan yang diberikan</td>
+<td>—</td>
+</tr>
+<tr>
+<td>U04</td>
+<td>Admin RW lain membuka rekap dengan nomor RT sama</td>
+<td>Hanya data RW sendiri</td>
+<td>—</td>
+</tr>
+<tr>
+<td>U05</td>
+<td>Impor Latihan.csv oleh RW</td>
+<td>3 orang, 2 rumah, 2 tetap, 1 sementara</td>
+<td>—</td>
+</tr>
+<tr>
+<td>U06</td>
+<td>Ulangi impor dan klik konfirmasi dua kali</td>
+<td>Nol tambahan orang</td>
+<td>—</td>
+</tr>
+<tr>
+<td>U07</td>
+<td>Impor file latihan sebagai RT 01</td>
+<td>Baris RT 02 ditolak. Hanya 2 orang boleh tersimpan</td>
+<td>—</td>
+</tr>
+<tr>
+<td>U08</td>
+<td>Unggah identitas numerik 16 digit, tanggal ambigu dan rumus</td>
+<td>Baris ditahan dengan alasan yang tepat</td>
+<td>—</td>
+</tr>
+<tr>
+<td>U09</td>
+<td>Dua KK fiktif dalam satu rumah dan pemilik tinggal di luar</td>
+<td>Dua KK dan satu rumah. Pemilik tidak menambah penghuni</td>
+<td>—</td>
+</tr>
+<tr>
+<td>U10</td>
+<td>Ubah Sheets setelah pratinjau dan cabut izin pada percobaan kedua</td>
+<td>Wajib tinjau ulang atau sambungkan kembali. Tidak ada perubahan diam-diam</td>
+<td>—</td>
+</tr>
+<tr>
+<td>U11</td>
+<td>Pindah dari RT 01 ke 02 pada 1 Februari</td>
+<td>Pada 31 Januari masih di asal. Setelah persetujuan 1 Februari hanya di tujuan. Total RW tetap</td>
+<td>—</td>
+</tr>
+<tr>
+<td>U12</td>
+<td>Batalkan impor setelah satu catatan diubah</td>
+<td>Kelompok terkait ditahan. Perubahan baru tetap ada</td>
+<td>—</td>
+</tr>
+<tr>
+<td>U13</td>
+<td>Ganti ketua lalu coba sesi lama</td>
+<td>Akses lama berakhir. Riwayat wilayah tetap tersedia</td>
+<td>—</td>
+</tr>
+<tr>
+<td>U14</td>
+<td>Dua pengurus menerbitkan surat bersamaan</td>
+<td>Nomor berbeda dan arsip bisa dibuka sesuai izin</td>
+<td>—</td>
+</tr>
+<tr>
+<td>U15</td>
+<td>Putus jaringan saat menyimpan, periksa status lalu ulangi</td>
+<td>Tidak ada entri ganda atau data pribadi dalam cache PWA</td>
+<td>—</td>
+</tr>
+<tr>
+<td>U16</td>
+<td>Pulihkan backup di server terpisah</td>
+<td>Rekap dan sampel dokumen cocok. Catat durasi dan usia data</td>
+<td>—</td>
+</tr>
+<tr>
+<td>U17</td>
+<td>Catat lahir, meninggal dan koreksi bulan lalu</td>
+<td>Saldo cocok. Laporan lama tersimpan dan bulan terdampak perlu ditinjau</td>
+<td>—</td>
+</tr>
+<tr>
+<td>U18</td>
+<td>Uji 10.000 orang dan 20 pengguna</td>
+<td>Lampirkan hasil pencarian, beranda dan pratinjau sesuai target PRD</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="urutan-penerapan">Urutan penerapan</h2>
+<ol>
+<li>Kumpulkan 2–3 contoh struktur lama tanpa identitas. Tunjuk pengurus penanggung jawab dan sepakati kamus kolom.</li>
+<li>Bangun akun, wilayah, pembatasan akses dan riwayat. Lanjutkan rumah, KK, warga, impor, mutasi, laporan dan pemulihan. Untuk U05 dan U06 di P0, gunakan hanya dua baris RT 01 dengan hasil 2 orang dan 1 rumah. Uji skenario lengkap lintas RT pada P1.</li>
+<li>Jalankan satu RT percontohan. Catat batas waktu data lama, simpan daftar perubahan selama migrasi dan cocokkan hasil per rumah. Hentikan pencatatan ganda setelah verifikasi.</li>
+<li>Tambahkan koneksi Sheets, impor lintas RT dan surat. Uji P1. Perluas ke tiga RT berikutnya, lalu 14 sisanya secara bertahap jika daftar 18 RT dikonfirmasi.</li>
+<li>Tunda perluasan jika ada kebocoran akses, selisih yang belum dijelaskan, kehilangan digit identitas atau pemulihan gagal.</li>
+</ol>
+<h2 id="lembar-verifikasi-per-rt">Lembar verifikasi per RT</h2>
+<ul>
+<li>Wilayah, operator dan tanggal potong <strong><strong><strong><strong><strong>__</strong></strong></strong></strong></strong></li>
+<li>Versi aplikasi, sumber dan nomor impor <strong><strong><strong><strong><strong>__</strong></strong></strong></strong></strong></li>
+<li>Baris sumber <strong><strong> = baru </strong></strong> + berubah <strong><strong> + tetap </strong></strong> + konflik <strong><strong> + ditolak </strong></strong></li>
+<li>Saldo awal <strong><strong> + masuk </strong></strong> + lahir <strong><strong> − keluar </strong></strong> − meninggal <strong><strong> + koreksi bersih </strong></strong> = akhir <em>__</em></li>
+<li>Rumah dihuni <strong><strong> / kosong terverifikasi </strong></strong> / belum diketahui <em>__</em></li>
+<li>KK teridentifikasi <strong><strong> / orang tanpa relasi KK </strong></strong></li>
+<li>Selisih, alasan, penanggung jawab dan batas perbaikan <strong><strong><strong><strong><strong>__</strong></strong></strong></strong></strong></li>
+<li>Bukti uji pemulihan, akses, pelatihan dan kontak dukungan <strong><strong><strong><strong><strong>__</strong></strong></strong></strong></strong></li>
+<li>Keputusan lanjut atau tunda <strong><strong> / pemeriksa RT </strong></strong> / pemeriksa RW <strong><strong> / tanggal </strong></strong></li>
+</ul>
+<p>Saat serah terima, serahkan inventaris domain, penyedia hosting, repositori, versi, jadwal perpanjangan, prosedur pemulihan dan daftar pengurus. Pindahkan akses melalui pengelola sandi organisasi, cabut akses sementara tim KKM dan pastikan pengurus dapat masuk sendiri.</p>
+</article><article id="p17"><b class="flag">RUKUNDATA &nbsp; / &nbsp; 16</b><h1 id="roadmap-berbasis-hasil">Roadmap berbasis hasil</h1>
+<p>Setiap tahap selesai setelah hasilnya didemonstrasikan. Urutan ini tidak menyatakan tanggal selesai. Siapkan sampel tersamarkan, keputusan privasi dan akses organisasi bersamaan dengan pengembangan lokal.</p>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>Urutan</th>
+<th>Pekerjaan</th>
+<th>Dependensi</th>
+<th>Gerbang</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>Lingkungan lokal, autentikasi, wilayah dan izin</td>
+<td>Data sintetis</td>
+<td>AT-01–07 lulus pada dua RW</td>
+</tr>
+<tr>
+<td>B</td>
+<td>Rumah, KK, warga dan pencarian</td>
+<td>A</td>
+<td>AT-08–14, tidak ada hitung ganda</td>
+</tr>
+<tr>
+<td>C</td>
+<td>Impor, pratinjau, transaksi dan undo</td>
+<td>B</td>
+<td>AT-15–22, angka Excel terjaga</td>
+</tr>
+<tr>
+<td>D</td>
+<td>Mutasi, rekap, audit, PWA dan restore</td>
+<td>A–C</td>
+<td>AT-23–30, seluruh NFR dan persetujuan pilot</td>
+</tr>
+<tr>
+<td>E</td>
+<td>Picker Google dan impor terotorisasi lintas RT</td>
+<td>Pilot diterima dan persetujuan Google</td>
+<td>AT-31–33</td>
+</tr>
+<tr>
+<td>F</td>
+<td>Pindah lintas RT, verifikasi dan surat</td>
+<td>D dan keputusan sekretariat</td>
+<td>AT-34–39, regresi, peluncuran bertahap</td>
+</tr>
+<tr>
+<td>G</td>
+<td>Perubahan wilayah, onboarding dan keluar</td>
+<td>Kesiapan layanan</td>
+<td>AT-40–42, uji isolasi tenant</td>
+</tr>
+<tr>
+<td>Opsional</td>
+<td>Flutter dan peta internal</td>
+<td>Riset kebutuhan setelah pilot</td>
+<td>Susun spesifikasi baru sebelum implementasi</td>
+</tr>
+</tbody>
+</table></div>
+<p>Rencana per modul tersimpan di superpowers/plans. Setiap tahap mempunyai tes integrasi Rust dan pemeriksaan layar. Jangan mengaktifkan rute P1 jika masih pada P0. Terbitkan versi pra-rilis untuk staging sebelum pilot nyata.</p>
+<h2 id="definisi-selesai-per-perubahan">Definisi selesai per perubahan</h2>
+<p>Kriteria SRS teruji, pemeriksaan format dan tipe lulus, migrasi dari versi sebelumnya berhasil, akses lintas wilayah ditolak, antarmuka HP bisa dipakai, perubahan sensitif tercatat dan tersedia cara kembali. Lampirkan bukti sintetis serta daftar yang belum diuji.</p>
+</article><article id="p18"><b class="flag">RUKUNDATA &nbsp; / &nbsp; 17</b><h1 id="hosting-rukundata-di-vps-ubuntu">Hosting RukunData di VPS Ubuntu</h1>
+<p><strong>Status:</strong> panduan untuk rilis yang akan dibangun. Paket ini berisi spesifikasi dan template pendataan. Belum ada image aplikasi, domain aktif, akun Google terhubung atau server yang dipasang. Semua nama domain di bawah adalah contoh. Uji langkah di staging dengan data fiktif dahulu.</p>
+<h2 id="1-siapkan-aset-yang-mudah-diserahterimakan">1. Siapkan aset yang mudah diserahterimakan</h2>
+<p>Gunakan akun organisasi untuk domain, VPS, penyimpanan dan proyek Google. Tentukan pemegang akses utama dan cadangan, aktifkan MFA serta simpan kode pemulihan di pengelola sandi. Catat jadwal perpanjangan. Untuk pilot, pertimbangkan VPS Ubuntu 24.04 LTS dengan 2 vCPU, RAM 4 GB dan SSD 60 GB. Ini titik awal uji beban. Anggarkan juga ruang cadangan terpisah, email undangan dan penyimpanan dokumen.</p>
+<p>Gunakan subdomain khusus, misalnya data.rw11merjosari.org jika pemilik mengizinkan. Tambahkan record A subdomain ke IPv4 VPS. Hanya pasang AAAA bila IPv6 berfungsi. Biarkan domain utama dan DNS email tetap seperti semula. Contoh perintah menggunakan data.example.org yang harus diganti.</p>
+<h2 id="2-kontrak-paket-rilis-untuk-pengembang">2. Kontrak paket rilis untuk pengembang</h2>
+<p>Sebelum mengikuti perintah, pipeline rilis harus menghasilkan paket berikut. Minta setiap versi lolos tes otomatis dan uji pemulihan di staging.</p>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>Lokasi di VPS</th>
+<th>Yang harus disediakan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>/opt/rukundata/compose.yaml</td>
+<td>Layanan db, api, worker dan migrate. Gunakan image versi terkunci. Jangan gunakan latest</td>
+</tr>
+<tr>
+<td>/opt/rukundata/.env</td>
+<td>Konfigurasi nonpublik dan referensi rahasia. Hak 600, pemilik operator deploy. Jangan masukkan ke Git</td>
+</tr>
+<tr>
+<td>/var/www/rukundata/releases/v1/dist</td>
+<td>Hasil npm ci dan npm run build dari frontend dengan API relatif /api/v1</td>
+</tr>
+<tr>
+<td>/var/www/rukundata/current</td>
+<td>Symlink menuju dist yang aktif</td>
+</tr>
+<tr>
+<td>Penyimpanan privat</td>
+<td>Dokumen berversi, cadangan di lokasi terpisah dan kunci pemulihan yang dikelola terpisah</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Kontrak Compose.</strong> db memakai PostgreSQL 16 dengan volume permanen pada /var/lib/postgresql/data dan healthcheck pg_isready. Jangan publikasikan 5432. api mendengarkan 0.0.0.0:5150 di dalam kontainer dengan pemetaan host 127.0.0.1:5150:5150. Worker dan migrate tidak memiliki port publik. migrate adalah tugas sekali jalan yang menjalankan migrasi versi rilis lalu keluar. Gunakan akun migrasi terpisah dari akun runtime, kebijakan restart untuk layanan tetap, log berotasi dan proses aplikasi non-root. Sediakan GET /api/health/ready yang memeriksa koneksi DB dan versi skema tanpa membeberkan detail.</p>
+<p>Pengembang harus memetakan parameter produksi ke konfigurasi Loco. Siapkan APP<em>ORIGIN, DATABASE_URL, kunci sesi, kunci data, SMTP, bucket privat dan OAuth Google bila aktif. Gunakan secret store atau file rahasia di luar webroot. Semua variabel VITE</em>* dianggap dapat dibaca publik. Pisahkan kunci dan database staging dari produksi.</p>
+<h2 id="3-persiapan-server">3. Persiapan server</h2>
+<p>Masuk sebagai operator dengan SSH key dan sudo. Batasi SSH ke IP admin atau VPN pada firewall penyedia. Izinkan publik hanya TCP 80 dan 443. Verifikasi akses operator kedua sebelum mengubah akses administrasi. Gunakan sistem yang baru disiapkan. Jalankan perintah Linux berikut setelah login dari PowerShell dengan ssh operator@IP_VPS.</p>
+<pre><code class="lang-bash">sudo apt update
+sudo apt install -y ca-certificates curl nginx certbot python3-certbot-nginx
+sudo install -m 0755 -d /etc/apt/keyrings
+sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
+sudo chmod a+r /etc/apt/keyrings/docker.asc
+. /etc/os-release
+echo &quot;deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu $VERSION_CODENAME stable&quot; | sudo tee /etc/apt/sources.list.d/docker.list
+sudo apt update
+sudo apt install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+sudo systemctl enable --now docker nginx
+sudo docker compose version
+sudo install -d -m 0750 -o &quot;$USER&quot; /opt/rukundata
+sudo install -d -m 0755 /var/www/rukundata/releases</code></pre>
+<p>Salin paket rilis terverifikasi ke lokasi pada tabel melalui kanal privat. Periksa checksum dan izin baca Nginx pada dist. Masuk ke registry privat jika diperlukan. Jangan menempatkan .env di dist.</p>
+<h2 id="4-jalankan-aplikasi">4. Jalankan aplikasi</h2>
+<pre><code class="lang-bash">cd /opt/rukundata
+chmod 600 .env
+sudo docker compose config --quiet
+sudo docker compose pull
+sudo docker compose up -d --wait db
+sudo docker compose run --rm migrate
+sudo docker compose up -d --wait api worker
+sudo docker compose ps
+curl -fsS http://127.0.0.1:5150/api/health/ready
+sudo ln -sfn /var/www/rukundata/releases/v1/dist /var/www/rukundata/current</code></pre>
+<p>Jalankan bertahap. Hentikan jika migrasi gagal atau readiness tidak memberi HTTP 200. Pada pemasangan pertama buat Super Admin melalui prosedur bootstrap sekali pakai yang harus disediakan rilis, lalu tutup bootstrap dan aktifkan MFA. Jangan membuka registrasi publik.</p>
+<h2 id="5-nginx-dan-https">5. Nginx dan HTTPS</h2>
+<p>Simpan konfigurasi ini sebagai /etc/nginx/sites-available/rukundata. Ganti domain. Batas proxy memberi ruang untuk metadata formulir. Aplikasi tetap membatasi file 10 MiB.</p>
+<pre><code class="lang-nginx">server {
+    listen 80;
+    server_name data.example.org;
+    root /var/www/rukundata/current;
+    index index.html;
+    client_max_body_size 12m;
+
+    location /api/ {
+        proxy_pass http://127.0.0.1:5150;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $remote_addr;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        add_header Cache-Control &quot;no-store&quot; always;
+        access_log off;
+    }
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+}</code></pre>
+<p>Gunakan log aplikasi tersamarkan untuk audit. Pada aktivasi awal, batasi akses aplikasi hingga TLS aktif. Pastikan DNS sudah mengarah ke server dan jalur verifikasi sertifikat dapat diakses.</p>
+<pre><code class="lang-bash">sudo ln -s /etc/nginx/sites-available/rukundata /etc/nginx/sites-enabled/rukundata
+sudo nginx -t &amp;&amp; sudo systemctl reload nginx
+sudo certbot --nginx -d data.example.org --redirect
+sudo certbot renew --dry-run
+curl -fsS https://data.example.org/api/health/ready</code></pre>
+<p>Daftarkan callback OAuth produksi persis seperti yang disediakan backend. Uji login, akses RT berbeda, PWA di HP, unggah templates/Latihan.csv dan unduhan privat sebelum membuka akses. Pastikan halaman masuk tidak menampilkan data setelah logout dan tombol kembali.</p>
+<h2 id="6-cadangan-dan-simulasi-pemulihan">6. Cadangan dan simulasi pemulihan</h2>
+<p>Jadwalkan harian pukul 01.00 WIB melalui systemd timer atau layanan backup terkelola. Pastikan zona waktu scheduler sesuai. Berikut potongan untuk menghasilkan dump lokal di volume terenkripsi. Diasumsikan POSTGRES_USER dan POSTGRES_DB tersedia di kontainer db dan akun backup berhak membaca seluruh data. Verifikasi cakupan RLS. Gunakan akun khusus backup di produksi.</p>
+<pre><code class="lang-bash">cd /opt/rukundata
+umask 077
+mkdir -p backup
+file=&quot;backup/rd-$(date -u +%Y%m%dT%H%M%SZ).dump&quot;
+sudo docker compose exec -T db sh -c &#39;pg_dump -U &quot;$POSTGRES_USER&quot; -d &quot;$POSTGRES_DB&quot; -Fc&#39; &gt; &quot;$file&quot; &amp;&amp;
+sudo docker compose exec -T db pg_restore --list &lt; &quot;$file&quot; &gt; /dev/null</code></pre>
+<p>Dump ini belum terenkripsi secara mandiri. Enkripsi dengan alat backup organisasi, kirim ke lokasi berbeda, verifikasi checksum dan beri alarm saat salah satu tahap gagal. Cadangkan pula dokumen privat beserta manifest versi, konfigurasi, definisi role dan prosedur akses kunci. Dump database tunggal tidak mencakup semuanya. Jangan hapus salinan baik terakhir. Terapkan rotasi 14 hari setelah disepakati.</p>
+<p><strong>Latihan bulanan di server pemulihan terisolasi.</strong> Siapkan PostgreSQL dengan role yang sama, salinan berkas privat dan kunci pemulihan. Matikan pengiriman email dan integrasi eksternal. Verifikasi checksum lalu buka enkripsi di ruang terlindungi. Jalankan hanya pada database uji baru. Berhenti jika nama sudah dipakai.</p>
+<pre><code class="lang-bash">cd /opt/rukundata
+test -s backup/restore.dump &amp;&amp;
+sudo docker compose exec -T db sh -c &#39;createdb -U &quot;$POSTGRES_USER&quot; rd_restore_test&#39; &amp;&amp;
+sudo docker compose exec -T db sh -c &#39;pg_restore --exit-on-error --single-transaction -U &quot;$POSTGRES_USER&quot; -d rd_restore_test&#39; &lt; backup/restore.dump</code></pre>
+<p>Arahkan salinan aplikasi ke rd_restore_test. Cocokkan jumlah orang, KK, rumah dan mutasi per RT dengan manifest. Buka sampel surat, periksa pembatasan wilayah dan data terenkripsi. Catat waktu pulih dan usia snapshot. Hentikan akses uji dan bersihkan salinan sesuai prosedur organisasi.</p>
+<h2 id="7-pembaruan-gangguan-dan-pindah-vps">7. Pembaruan, gangguan dan pindah VPS</h2>
+<ol>
+<li>Pantau readiness, kegagalan worker, usia backup, masa berlaku TLS dan disk. Mulai beri peringatan saat disk 80% atau cadangan terakhir lebih dari 24 jam.</li>
+<li>Uji rilis berikutnya di staging. Catat tag image lama, symlink dan versi skema. Batasi penulisan, tunggu antrean selesai lalu ambil backup. Terapkan migrasi kompatibel mundur, perbarui api dan worker, arahkan symlink ke dist baru dan uji ulang.</li>
+<li>Bila rilis gagal dan skema kompatibel, kembalikan tag lama serta symlink, jalankan kembali layanan dan periksa readiness. Bila tidak kompatibel, tahan penulisan dan pulihkan ke lingkungan terpisah. Rekonsiliasi perubahan sejak backup sebelum peralihan. Jangan menjalankan docker compose down -v pada produksi.</li>
+<li>Untuk pindah VPS, turunkan TTL DNS sehari sebelumnya. Siapkan server baru, lakukan simulasi pemulihan, hentikan penulisan dan worker lama, salin snapshot final dan dokumen, lalu verifikasi. Alihkan DNS setelah TLS siap. Aktifkan satu worker dan satu sumber penulisan saja. Pertahankan server lama dalam mode baca selama masa pengamatan.</li>
+<li>Jika muncul 502, periksa readiness lokal dan status api. Untuk 413 cek batas proxy dan aplikasi. Jika halaman kosong, cek symlink dist dan izin baca. Jika impor tertahan, cek worker dan antrean sebelum mencoba ulang. Hindari mengirim log mentah berisi identitas.</li>
+</ol>
+<p>Panduan resmi <a href="https://docs.docker.com/engine/install/ubuntu/">Docker Ubuntu</a>, <a href="https://docs.docker.com/compose/install/linux/">Docker Compose</a>, <a href="https://certbot.eff.org/">Certbot</a>, <a href="https://www.postgresql.org/docs/current/app-pgdump.html">pg_dump</a> dan <a href="https://www.postgresql.org/docs/current/app-pgrestore.html">pg_restore</a>.</p>
+</article><article id="p19"><b class="flag">RUKUNDATA &nbsp; / &nbsp; 18</b><h1 id="github-actions-dan-rilis-terkontrol">GitHub Actions dan rilis terkontrol</h1>
+<p>Rancangan untuk repositori aplikasi yang akan dibangun. Simpan workflow di .github/workflows saat kode sudah tersedia. Pisahkan database, domain, bucket, OAuth, SMTP dan kunci per lingkungan.</p>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>Lingkungan</th>
+<th>Data dan pemicu</th>
+<th>Ketentuan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lokal</td>
+<td>Seed sintetis dan Docker Compose lokal</td>
+<td>Debug hanya lokal, email ditangkap di kotak uji</td>
+</tr>
+<tr>
+<td>CI</td>
+<td>PostgreSQL 16 sementara setiap pull request</td>
+<td>Tanpa rahasia produksi, izin baca sumber, hasil tes tersamarkan</td>
+</tr>
+<tr>
+<td>Staging</td>
+<td>Merge main yang hijau</td>
+<td>Deploy otomatis image berdigest, migrasi, smoke test, UAT sintetis</td>
+</tr>
+<tr>
+<td>Produksi</td>
+<td>Tag versi dari commit staging yang disetujui</td>
+<td>Persetujuan operator, satu deployment pada satu waktu, promosi digest sama</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="urutan-pekerjaan">Urutan pekerjaan</h2>
+<ol>
+<li><strong>verify-backend</strong> dari backend/. Jalankan cargo fmt --all -- --check, cargo clippy --locked --all-targets -- -D warnings lalu cargo test --locked. Uji migrasi DB kosong dan dari snapshot sintetis versi terdahulu.</li>
+<li><strong>verify-web</strong> dari frontend/. Jalankan npm ci, npm run lint, npm run typecheck, npm test -- --run dan npm run build. Jalankan pengujian alur browser pada layar 360 dan 1366 px. Skrip npm ini perlu didefinisikan saat scaffolding.</li>
+<li><strong>contract</strong> memeriksa OpenAPI, request dan respons, penolakan lintas wilayah, impor ulang dan riwayat. Gagalkan build jika kontrak tidak sama. Lindungi main dengan pemeriksaan wajib.</li>
+<li><strong>package</strong> hanya di cabang tepercaya. Bangun satu image Rust untuk api, worker dan perintah migrasi. Arsipkan dist, checksum, daftar dependensi, commit dan versi migrasi. Jangan masukkan .env ke konteks build.</li>
+<li><strong>stage</strong> jalankan prosedur 17. Uji readiness, login, impor, mutasi, ekspor dan pemulihan. Catat durasi dan hasil. Jangan mempromosikan build yang diuji dengan tag berbeda.</li>
+<li><strong>promote</strong> gunakan environment terlindungi jika tersedia atau persetujuan manual tercatat. Tolak jika backup usang, migrasi belum diuji atau persetujuan tidak cocok. Batasi deployment serentak dengan concurrency group production. Jangan membatalkan migrasi aktif.</li>
+<li>Setelah deploy pantau 15 menit. Kembalikan versi jika readiness gagal berulang, rekap tidak cocok atau akses salah. Ikuti langkah 17 dan 19. Catat pemilik keputusan dan waktu.</li>
+</ol>
+<p>Gunakan OIDC bila tersedia, beri izin minimum per job, kunci action pihak ketiga ke SHA terverifikasi dan hindari ekspansi teks PR sebagai perintah. Jangan menjalankan kode PR eksternal bersama kredensial rilis. <a href="https://docs.github.com/en/actions/reference/security/secure-use">Panduan GitHub</a></p>
+</article><article id="p20"><b class="flag">RUKUNDATA &nbsp; / &nbsp; 19</b><h1 id="runbook-pemulihan-dan-keputusan-rollback">Runbook pemulihan dan keputusan rollback</h1>
+<p>Perintah dump, restore dan konfigurasi terdapat di bagian 6–7 dokumen 17. Salin lembar ini setiap kali latihan. Target RPO 24 jam menghitung selisih antara gangguan dan snapshot konsisten terakhir. Target RTO 4 jam dihitung dari awal gangguan sampai layanan disahkan kembali.</p>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>Kondisi</th>
+<th>Tindakan pertama</th>
+<th>Kapan membuka kembali</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rilis web gagal, skema kompatibel</td>
+<td>Balikkan symlink dan digest setelah menahan penulisan</td>
+<td>Readiness dan tugas utama lulus</td>
+</tr>
+<tr>
+<td>Impor salah satu RT</td>
+<td>Batasi kelompok, simulasikan undo</td>
+<td>Rekap RT cocok tanpa menghapus perubahan RT lain</td>
+</tr>
+<tr>
+<td>DB rusak atau migrasi tidak kompatibel</td>
+<td>Bekukan penulisan dan worker, salin bukti, pulihkan di host terpisah</td>
+<td>Saldo, identitas, izin, dokumen dan perubahan setelah snapshot diperiksa</td>
+</tr>
+<tr>
+<td>Bucket hilang</td>
+<td>Pulihkan versi objek berdasar manifest</td>
+<td>Checksum serta akses privat sesuai</td>
+</tr>
+<tr>
+<td>Kunci tidak tersedia</td>
+<td>Aktifkan prosedur pemulihan kunci oleh pemegang yang ditunjuk</td>
+<td>Data uji dapat dibaca dan akses lama dikendalikan</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="lembar-latihan">Lembar latihan</h2>
+<ul>
+<li>[ ] Catat versi, ID snapshot, checksum, waktu insiden, waktu snapshot dan pemegang keputusan.</li>
+<li>[ ] Isolasi target. Nonaktifkan email, Google dan integrasi eksternal. Pastikan layanan uji tidak menunjuk produksi.</li>
+<li>[ ] Pulihkan role, database, objek, kunci dan konfigurasi yang cocok. Terapkan kembali pencabutan akses dan daftar penghapusan sejak snapshot.</li>
+<li>[ ] Cocokkan saldo per RT, KK lintas RT, tiga sampel dokumen bila tersedia, audit dan penolakan akses. Daftar perubahan setelah snapshot harus direkonsiliasi sebelum cutover.</li>
+<li>[ ] Aktifkan hanya satu sumber penulisan. Catat waktu siap, RPO aktual, RTO aktual dan selisih yang diterima penanggung jawab.</li>
+<li>[ ] Hapus salinan uji sesuai prosedur, buat backup baru, catat penanggung jawab perbaikan dan tanggal latihan berikutnya.</li>
+</ul>
+<p>Jika target gagal, jangan menyatakan latihan sukses. Tinjau frekuensi backup, kapasitas restore dan kebutuhan arsip WAL sebelum memperluas cakupan.</p>
+</article><article id="p21"><b class="flag">RUKUNDATA &nbsp; / &nbsp; 20</b><h1 id="operasional-dukungan-dan-siklus-pelanggan">Operasional, dukungan dan siklus pelanggan</h1>
+<div class="sc"><table>
+<thead>
+<tr>
+<th>Frekuensi</th>
+<th>Penanggung jawab</th>
+<th>Pekerjaan dan bukti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Harian</td>
+<td>Operator</td>
+<td>Readiness, backup, disk, antrean dan galat. Simpan ringkasan teknis</td>
+</tr>
+<tr>
+<td>Mingguan</td>
+<td>Koordinator RT</td>
+<td>Baris tertunda, mutasi, data tanpa KK dan tiket koreksi. Catat pemilik dan tenggat</td>
+</tr>
+<tr>
+<td>Bulanan</td>
+<td>Admin RW dan operator</td>
+<td>Rekonsiliasi, izin berakhir, undangan lama, uji restore dan peninjauan biaya infrastruktur</td>
+</tr>
+<tr>
+<td>Tiap rilis</td>
+<td>Pengembang</td>
+<td>Catatan versi, migrasi, kompatibilitas API, tes dan rollback</td>
+</tr>
+<tr>
+<td>Tiap pergantian</td>
+<td>RW</td>
+<td>Cabut akun lama, periksa MFA dan alihkan domain serta dukungan</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="monitoring-dan-tiket">Monitoring dan tiket</h2>
+<p>Alarm awal bila readiness gagal tiga kali berturut-turut per menit, disk mencapai 80%, umur backup melebihi 24 jam atau tugas impor tertua berjalan lebih dari 10 menit tanpa progres. Tinjau juga lonjakan 5xx. Simpan request_id, versi, waktu, jenis pekerjaan dan durasi. Saring nama, identitas, alamat, token, query dan isi file sebelum mengirim galat ke layanan pemantauan.</p>
+<p>Prioritas kritis mencakup paparan data, saldo rusak dan layanan lumpuh. Operator segera membatasi modul, memberi kabar ke penanggung jawab dan memakai runbook pemulihan. Prioritas tinggi mencakup impor gagal berulang tanpa kehilangan data. Sediakan jalur alternatif dan jadwalkan perbaikan. Masalah kosmetik dicatat untuk sprint berikutnya. Jam layanan dan kontak ditetapkan saat serah terima.</p>
+<h2 id="onboarding-rw-baru">Onboarding RW baru</h2>
+<p>Verifikasi mandat pengurus, daftar wilayah, pemilik data, persetujuan penyedia dan ketentuan keluar. Buat tenant kosong, admin terpisah dan konfigurasi nomor. Jalankan uji dengan data fiktif, pastikan tenant lain tidak terlihat, lalu migrasikan satu RT. Rekonsiliasi dan latih pengganti sebelum memperluas.</p>
+<h2 id="penghentian-layanan">Penghentian layanan</h2>
+<p>Konfirmasi permintaan melalui penanggung jawab yang berwenang. Tetapkan tanggal pembekuan, buat ekspor terbatas berisi data terkait, kamus kolom, riwayat dan manifest dokumen. Serahkan lewat kanal privat. Catat checksum dan penerimaan. Cabut akun serta integrasi, tutup tenant dan hapus data sesuai jadwal yang disetujui termasuk siklus backup. Jangan menghapus data yang masih memiliki kewajiban simpan. Berikan bukti penyelesaian dan catat pengecualian.</p>
+<h2 id="perubahan-versi">Perubahan versi</h2>
+<p>Gunakan penomoran mayor untuk kontrak tidak kompatibel, minor untuk tambahan kompatibel dan patch untuk perbaikan. Simpan daftar perubahan, tindakan operator dan kontrak klien yang terdampak. Jaga /api/v1 selama klien lama masih didukung. Tentukan jendela penghentian bersama pelanggan sebelum menghapus versi.</p>
+</article></main></html>
