@@ -85,6 +85,8 @@ Pada 28 Desember 2026, pengujian lokal paket sumber mencatat **19 tes Rust, 4 te
 
 ## Tahap berikutnya
 
+[Rencana 30 Desember 2026 — Rumah dan riwayat kepemilikan](docs/RENCANA_2026-12-30.md)
+
 Prioritas berikutnya adalah pencatatan rumah, kartu keluarga, penduduk dan pencarian. Impor, mutasi, ekspor dan laporan dijadwalkan setelah registri tersedia. Pengujian akses terhadap data warga, impor dan unduhan masih perlu dilengkapi sebelum uji lapangan.
 
 Dalam paket lengkap, mulai dari `docs/00_MVP.md` untuk ruang lingkup, `docs/02_SRS.md` untuk persyaratan, serta `docs/PROGRESS.md`, `docs/TEST_RESULTS.md` dan `docs/KNOWN_ISSUES.md` untuk bukti dan batasan. Panduan pengembangan ada di `AGENTS.md`.
