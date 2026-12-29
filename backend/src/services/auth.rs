@@ -189,9 +189,17 @@ pub async fn login(tx: &Tx, v: &Value, challenge: Option<&str>) -> Result<(Value
             cid
         ))
         .await?;
-        tx.execute_raw(sql!("INSERT INTO sessions(user_id,assignment_id,token_hash,expires_at,verified) VALUES($1,$2,$3,now()+interval '12 hours',true)",uid,active,hash(&token))).await?;
+        let remember = match v.get("remember_device") {
+            None => false,
+            Some(value) => value.as_bool().ok_or(INVALID)?,
+        };
+        let ttl: i32 = if remember { 30 * 86400 } else { 12 * 3600 };
+        tx.execute_raw(sql!("INSERT INTO sessions(user_id,assignment_id,token_hash,expires_at,verified,remembered) VALUES($1,$2,$3,now()+$4::int * interval '1 second',true,$5)",uid,active,hash(&token),ttl,remember)).await?;
         tx.execute_raw(sql!("INSERT INTO audit_events(actor_id,action,object_id,request_id,outcome) VALUES($1,'login',$2,$3,'success')",uid,cid,Uuid::new_v4())).await?;
-        Ok((json!({"status":"verified","assignment_ids":ids}), token))
+        Ok((
+            json!({"status":"verified","assignment_ids":ids,"remember_seconds":if remember {ttl} else {0}}),
+            token,
+        ))
     } else {
         let mail = email(v)?;
         let pass = password(v)?;

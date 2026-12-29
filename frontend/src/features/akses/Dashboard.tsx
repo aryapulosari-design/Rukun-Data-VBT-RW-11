@@ -68,6 +68,7 @@ type Data = {
 type Props = {
   ctx: Context;
   name: string;
+  expiresAt: number | null;
   onExpire: () => void;
   onSwitch?: () => void;
   logout: (all?: boolean) => Promise<void>;
@@ -131,6 +132,7 @@ const activities: Record<string, string> = {
 export default function Dashboard({
   ctx,
   name,
+  expiresAt,
   onExpire,
   onSwitch,
   logout,
@@ -666,6 +668,17 @@ export default function Dashboard({
                 <KeyRound size={18} />
                 Verifikasi dua langkah aktif
               </div>
+              <p className="info">
+                {expiresAt
+                  ? "Perangkat ini diingat sampai " +
+                    new Date(expiresAt).toLocaleString("id-ID", {
+                      dateStyle: "long",
+                      timeStyle: "short",
+                      timeZone: "Asia/Jakarta",
+                    }) +
+                    " WIB. Pilih Keluar untuk berhenti mengingat perangkat ini."
+                  : "Sesi biasa. Anda akan keluar setelah 30 menit tanpa aktivitas."}
+              </p>
               {onSwitch && (
                 <Button variant="outline" onClick={onSwitch}>
                   Ganti penugasan

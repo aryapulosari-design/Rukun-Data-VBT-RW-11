@@ -40,7 +40,9 @@ Set-Location Rukun-Data-VBT-RW-11
 .\scripts\start.ps1
 ```
 
-Biarkan terminal terbuka, lalu buka [halaman masuk](http://localhost:5173/masuk). Skrip menjalankan PostgreSQL 16, API Rust dan frontend Vite. Jika halaman gagal dimuat, periksa koneksi API dan database dari terminal kedua.
+Setelah setup, pengguna Windows dengan Chrome juga bisa mengeklik dua kali **Buka RukunData.cmd**. Gunakan pintasan itu setiap kali untuk membuka profil yang sama. Saat verifikasi pertama, pilih **Ingat perangkat ini selama 30 hari** hanya di perangkat pribadi.
+
+Jika menggunakan start.ps1 secara manual, biarkan terminal terbuka, lalu buka [halaman masuk](http://localhost:5173/masuk). Skrip menjalankan PostgreSQL 16, API Rust dan frontend Vite. Jika halaman gagal dimuat, periksa koneksi API dan database dari terminal kedua.
 
 ```powershell
 curl.exe -i http://localhost:5173/api/health/ready

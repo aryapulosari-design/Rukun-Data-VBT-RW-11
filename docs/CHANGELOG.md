@@ -10,3 +10,15 @@
 - UI menambahkan logo, ilustrasi, login, keadaan gagal dan kosong, navigasi adaptif dan empat beranda. Angka wilayah dan tugas berasal dari API.
 - Bootstrap membedakan undangan yang masih berlaku dan akun aktif. Playwright hanya membuat data saat API terhubung ke rd_e2e dengan profil uji.
 - Kontrak OpenAPI 2.0.1 menandai operasi yang diterapkan dengan `x-local`. Belum ada rilis eksternal.
+
+## 29 Desember 2026 · Audit akses FR-03 dan FR-07
+
+- Tab RukunData pada profil yang sama memeriksa ulang sesi saat tab lain masuk, keluar atau berganti penugasan. Tidak ada identitas atau kunci yang dikirim melalui BroadcastChannel.
+- Menu Akun menampilkan durasi sesi biasa atau waktu akhir sesi pribadi dalam WIB.
+- Filter RT pada beranda kini membatasi seluruh daftar terkait. Aktivitas RW hanya tampil pada beranda tanpa filter RT.
+
+## 29 Desember 2026 · FR-03 / AT-03
+
+- Pilihan mengingat perangkat pribadi selama 30 hari muncul pada verifikasi masuk. Halaman utama dan /masuk memulihkan sesi yang sah. Sesi biasa tetap dibatasi 30 menit tanpa aktivitas atau 12 jam absolut.
+- Migrasi m002_remember_device.sql mempertahankan sesi lama sebagai sesi biasa. Jalankan setup.ps1 pada instalasi sebelumnya saat server dihentikan.
+- Pintasan Buka RukunData.cmd menggunakan profil Chrome khusus. Skrip lokal memeriksa koneksi database saat memulai sehingga berkas PID lama tidak menghalangi startup.

@@ -411,6 +411,11 @@
                   "otp": {
                     "type": "string",
                     "minLength": 1
+                  },
+                  "remember_device": {
+                    "type": "boolean",
+                    "default": false,
+                    "description": "Ingat perangkat pribadi selama 30 hari setelah MFA berhasil."
                   }
                 },
                 "additionalProperties": false,
@@ -2437,7 +2442,8 @@
             "schema": {
               "type": "string",
               "format": "uuid"
-            }
+            },
+            "description": "Batasi wilayah, pengurus, undangan dan izin pada RT yang dapat diakses. Daftar aktivitas RW kosong saat filter ini digunakan."
           }
         ],
         "responses": {
@@ -9497,6 +9503,12 @@
           "name": {
             "type": "string",
             "minLength": 1
+          },
+          "remember_seconds": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 2592000,
+            "description": "Sisa masa sesi perangkat. Nol untuk sesi biasa."
           }
         },
         "additionalProperties": false,

@@ -69,4 +69,8 @@ Pengecualian konvensi awal berlaku untuk objek global. Penugasan Super Admin, bo
 
 Rentang RT memanfaatkan satu INSERT dengan generate_series. Kendala unik (rw_id, number) yang sudah ada di M001 melindungi seluruh rentang termasuk permintaan bersamaan. Satu catatan audit merujuk RT pertama beserta rentang nomor. Tidak ada perubahan skema untuk operasi ini.
 
+M002 (m002_remember_device.sql) menambahkan sessions.remembered dengan nilai awal false. Sesi lama tetap biasa. Batas absolut disimpan di expires_at dan tidak diperpanjang saat berganti wilayah.
+
+FR-07. Beranda memeriksa RT di bawah cakupan penugasan semula, lalu mempersempit cakupan transaksi ke RW dan RT terpilih. Kebijakan RLS M001 sudah mencakup tabel terkait. Audit tidak menyimpan rt_id, sehingga respons terfilter tidak menyertakan aktivitas RW. Tidak diperlukan migrasi tambahan.
+
 Pemisahan runtime, migrasi dan tes dijelaskan di [panduan lokal](LOCAL.md). Gunakan migrasi maju untuk perubahan berikut. Jangan menurunkan skema dengan menghapus riwayat.

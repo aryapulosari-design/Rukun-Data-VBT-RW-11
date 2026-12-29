@@ -45,7 +45,7 @@ Setiap orang memiliki akun pribadi. Jabatan, wilayah dan masa tugas ditentukan m
 
 ### RD-01 • Identitas dan penyiapan wilayah
 
-Super Admin membuat RW dengan kelurahan dan kota, lalu RT satuan atau rentang nomor. Tolak RT ganda dalam RW yang sama. Akun baru menerima tautan aktivasi sekali pakai dengan masa berlaku 24 jam. Setelah kedaluwarsa, kirim undangan baru dan batalkan yang lama. Wajibkan verifikasi dua langkah untuk pengurus. Jika satu orang memegang dua jabatan, tampilkan pilihan wilayah aktif dan minta konfirmasi ketika berpindah.
+Super Admin membuat RW dengan kelurahan dan kota, lalu RT satuan atau rentang nomor. Tolak RT ganda dalam RW yang sama. Akun baru menerima tautan aktivasi sekali pakai dengan masa berlaku 24 jam. Setelah kedaluwarsa, kirim undangan baru dan batalkan yang lama. Wajibkan verifikasi dua langkah untuk pengurus. Sesudah verifikasi, pengguna dapat memilih agar browser pribadi membuka kembali beranda selama 30 hari tanpa mengulangi login. Pada komputer bersama, biarkan pilihan ini kosong. Jika satu orang memegang dua jabatan, tampilkan pilihan wilayah aktif dan minta konfirmasi ketika berpindah.
 
 ### RD-02 • Beranda
 

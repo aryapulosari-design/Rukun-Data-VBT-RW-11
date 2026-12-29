@@ -69,7 +69,7 @@ Kondisi awal untuk setiap tugas pengurus adalah sesi aktif, peran sesuai dan wil
 | NFR-07 | Tidak ada mutasi atau impor ganda saat percobaan ulang | Simulasikan respons hilang, dua klik dan dua pekerja mengambil tugas sama. Cocokkan jumlah transaksi |
 | NFR-08 | Seluruh perubahan sensitif dapat ditelusuri tanpa data mentah di log | Sampel akses khusus, perubahan jabatan, koreksi, ekspor ditolak dan berhasil |
 | NFR-09 | Dua pengurus menyelesaikan tiga tugas secara mandiri | Setelah pelatihan, amati pencarian rumah, penambahan penghuni dan unduhan rekap |
-| NFR-10 | Kebijakan sesi diam 30 menit dan undangan 24 jam | Majukan jam uji sampai sesaat sebelum batas dan tepat pada batas. Akses kedaluwarsa pada batas |
+| NFR-10 | Sesi biasa diam 30 menit, perangkat pribadi 30 hari, undangan 24 jam | Majukan jam uji sampai sesaat sebelum batas dan tepat pada batas. Akses kedaluwarsa pada batas |
 
 ## Integritas dan keluaran
 
@@ -85,7 +85,9 @@ FR-01 menerima satu nomor RT atau rentang berurutan 1–999 pada RW yang berwena
 
 Super Admin dibuat lewat bootstrap terbatas, tanpa registrasi publik. Admin RW hanya mengelola RT dan penugasan Ketua RT atau Sekretaris di RW aktif. Super Admin mengelola Admin RW, termasuk kewajiban menjaga admin aktif terakhir. Satu akun dapat memiliki beberapa penugasan, pemilihan dilakukan sesudah MFA. Penonaktifan berlaku pada penugasan sehingga RW lain tidak kehilangan haknya.
 
-Undangan berlaku 24 jam, tautan pemulihan 15 menit, challenge MFA 5 menit dan sesi terverifikasi 30 menit tanpa aktivitas atau 12 jam absolut. TOTP enam digit dengan periode 30 detik. Sandi baru sedikitnya 12 karakter. Kode pemulihan tunggal diperbarui sesudah pendaftaran ulang. Lingkungan lokal hanya memakai surat berkas privat. Batas pengiriman delapan percobaan per operasi dan pengenal selama lima menit.
+Undangan berlaku 24 jam, tautan pemulihan 15 menit, challenge MFA 5 menit dan sesi biasa 30 menit tanpa aktivitas atau 12 jam absolut. FR-03 memberi pilihan eksplisit saat MFA untuk mengingat perangkat pribadi selama 30 hari sejak verifikasi tanpa batas diam tersebut. Sesi aktif dipulihkan di / dan /masuk. Tab aktif dalam profil browser yang sama menyelaraskan sesi setelah login, keluar dan pergantian penugasan. Halaman Akun menunjukkan jenis sesi dan batas waktu perangkat pribadi. Keluar, reset sandi dan pencabutan akses tetap berlaku. TOTP enam digit dengan periode 30 detik. Sandi baru sedikitnya 12 karakter. Kode pemulihan tunggal diperbarui sesudah pendaftaran ulang. Lingkungan lokal hanya memakai surat berkas privat. Batas pengiriman delapan percobaan per operasi dan pengenal selama lima menit.
+
+FR-07. Filter rt_id pada beranda harus membatasi RW induk, daftar RT, pengurus, undangan dan izin ke penugasan yang memang dapat diakses di RT pilihan. Aktivitas audit tingkat RW hanya ditampilkan saat tidak ada filter RT.
 
 Pergantian ketua lokal mengalihkan sisa periode ke sekretaris aktif di RT yang sama. Pengajuan sekretaris terbatas pada registry.write dan import.prepare dengan tenggat maksimal 30 hari, formulir memilih tujuh hari. Persetujuan oleh Admin RW yang berbeda. Hak import.commit untuk sekretaris selalu ditolak. Pengujian kewenangan pada registri, impor dan ekspor tetap mengikuti kriteria asli.
 

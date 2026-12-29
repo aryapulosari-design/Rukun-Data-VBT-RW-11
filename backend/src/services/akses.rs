@@ -16,7 +16,10 @@ pub async fn dashboard(
     cursor: Option<Uuid>,
 ) -> Result<Value> {
     if let Some(id) = rt {
-        row(tx, sql!("SELECT id FROM rts WHERE id=$1", id)).await?;
+        // Verify visibility with the original assignment before narrowing this transaction.
+        let region = row(tx, sql!("SELECT rw_id FROM rts WHERE id=$1", id)).await?;
+        let rw: Uuid = get(&region, "rw_id")?;
+        scope(tx, &rw.to_string(), Some(id)).await?;
     }
     let paged = path == "rts";
     let mut rts=list(tx,sql!("SELECT jsonb_build_object('id',id,'version',version,'data',jsonb_build_object('rw_id',rw_id,'number',number,'start_on',start_on)) data
@@ -35,7 +38,12 @@ pub async fn dashboard(
     if a.manages() {
         data["people"]=json!(list(tx,sql!("SELECT jsonb_build_object('id',a.id,'user_id',u.id,'own',a.user_id=$2,'version',a.version,'name',u.name,'rw_id',a.rw_id,'rt_id',a.rt_id,'role',a.role,'start_on',a.start_on,'end_on',a.end_on,'suspended',a.suspended_at IS NOT NULL,'active',a.start_on<=$1 AND a.suspended_at IS NULL) data FROM assignments a JOIN users u ON u.id=a.user_id WHERE a.rw_id IS NOT NULL AND (a.end_on IS NULL OR a.end_on>$1) AND a.revoked_at IS NULL ORDER BY a.created_at DESC",today(),a.user)).await?);
         data["invites"]=json!(list(tx,sql!("SELECT jsonb_build_object('id',id,'version',version,'name',name,'rw_id',rw_id,'rt_id',rt_id,'role',role,'expired',expires_at<=now(),'start_on',start_on,'end_on',end_on) data FROM invitations WHERE kind='invite' AND used_at IS NULL AND revoked_at IS NULL ORDER BY created_at DESC")).await?);
-        data["events"]=json!(list(tx,sql!("SELECT jsonb_build_object('action',action,'time',created_at,'outcome',outcome) data FROM audit_events ORDER BY created_at DESC LIMIT 5")).await?);
+        // Events are recorded at RW level and cannot be attributed to a single RT.
+        data["events"] = if rt.is_some() {
+            json!([])
+        } else {
+            json!(list(tx,sql!("SELECT jsonb_build_object('action',action,'time',created_at,'outcome',outcome) data FROM audit_events ORDER BY created_at DESC LIMIT 5")).await?)
+        };
     }
     data["grants"]=json!(list(tx,sql!("SELECT jsonb_build_object('id',g.id,'version',g.version,'permission',g.permission,'state',g.state,'expires_at',g.expires_at,'name',u.name,'reason',g.reason,'own',a.user_id=$1) data FROM grants g JOIN assignments a ON a.id=g.assignment_id JOIN users u ON u.id=a.user_id WHERE (g.assignment_id=$2 OR $3) AND g.expires_at>now() AND a.revoked_at IS NULL AND (a.end_on IS NULL OR a.end_on>$4) ORDER BY g.created_at DESC",a.user,a.assignment,a.role=="admin_rw",today())).await?);
     Ok(item(a.assignment, 1, data))

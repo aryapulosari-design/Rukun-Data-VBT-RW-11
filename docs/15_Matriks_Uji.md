@@ -51,7 +51,10 @@ Tabel berikut adalah kriteria penerimaan. Lihat [hasil per ID](TEST_RESULTS.md) 
 
 - AT-01 menambahkan RT 02–18 setelah RT 01, menolak rentang terbalik dan memeriksa bahwa bentrok pada RT 20 tidak menyimpan RT 19 maupun 21. Periksa juga pratinjau, satu nomor dan duplikat melalui UI.
 - AT-02 menolak undangan ke alamat sendiri walau huruf kapital berbeda. AT-05 menolak admin yang menunjuk dirinya sendiri sebagai ketua, lalu menerima pengganti lain tanpa kehilangan riwayat.
+- AT-03. Uji dua tab pada kedua jenis sesi. Setelah keluar, kedua tab menutup beranda. Pastikan halaman Akun menampilkan jenis sesi.
+- AT-07. Sebagai Admin RW, pilih RT kosong dan RT berisi pengurus, undangan serta izin. Periksa data setiap daftar, aktivitas tingkat RW disembunyikan, dan tampilan RW utuh saat filter dilepas.
 - AT-01 dan AT-07 memakai nomor RT sama pada RW berbeda dan RT 02 pada RW yang sama. Sertakan RLS tanpa konteks, dua tugas per akun, CSRF dan ulangan kunci.
+- AT-03 / NFR-10. Setelah MFA, tutup browser dan buka /masuk di profil yang sama. Perangkat yang diingat memulihkan beranda hingga 30 hari. Periksa kedaluwarsa, keluar, pemulihan MFA serta sesi biasa tanpa cookie persisten.
 - AT-02 dan AT-03 menguji tautan awal, pengiriman ulang, kedaluwarsa, challenge tanpa sesi bisnis, pembatasan laju, pencabutan dan MFA pemulihan.
 - AT-04 memeriksa dua tautan serta sesi lama. AT-05 dan AT-06 menguji penggantian jabatan, permintaan izin, keputusan terpisah dan suspend. Uji terhadap worker, impor dan unduhan tidak dihapus dari kriteria.
 - NFR-06 diotomatisasi pada enam viewport untuk login. Jalankan pengujian perangkat nyata dan UAT sebelum pilot. Lihat [rincian hasil](TEST_RESULTS.md).

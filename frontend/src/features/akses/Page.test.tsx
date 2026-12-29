@@ -30,6 +30,31 @@ it("menahan isian salah tanpa mengirim ke server", async () => {
   ).toBeTruthy();
   expect(request).not.toHaveBeenCalled();
 });
+it("menawarkan perangkat pribadi hanya sesudah sandi dan mengirim pilihan saat MFA", async () => {
+  const user = userEvent.setup();
+  const request = vi.fn<(url: string, init: RequestInit) => Promise<Response>>(async () =>
+    Response.json({ status: "mfa_required", challenge_id: "test" }),
+  );
+  vi.stubGlobal("fetch", request);
+  const done = vi.fn();
+  render(<Page onLogin={done} />);
+  await user.type(screen.getByLabelText("Alamat email"), "uji@example.test");
+  await user.type(screen.getByLabelText("Kata sandi"), "latihan-sintetis");
+  await user.click(screen.getByRole("button", { name: "Masuk" }));
+  const remember = await screen.findByRole("checkbox", {
+    name: /Ingat perangkat/,
+  });
+  expect((remember as HTMLInputElement).checked).toBe(false);
+  await user.click(remember);
+  await user.type(screen.getByLabelText("Kode verifikasi"), "123456");
+  await user.click(
+    screen.getByRole("button", { name: "Verifikasi dan masuk" }),
+  );
+  expect(
+    JSON.parse(String(request.mock.calls[1][1].body)).remember_device,
+  ).toBe(true);
+  expect(done).toHaveBeenCalledOnce();
+});
 it("menampilkan pesan sesi berakhir", () => {
   render(<Page notice="Sesi berakhir. Silakan masuk kembali." />);
   expect(screen.getByRole("alert").textContent).toContain("Sesi berakhir");

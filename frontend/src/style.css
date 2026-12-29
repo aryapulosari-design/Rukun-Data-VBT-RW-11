@@ -139,6 +139,25 @@
   margin: 11px 0 28px;
   line-height: 1.6;
 }
+.remember-device {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  cursor: pointer;
+}
+.remember-device input {
+  width: 21px;
+  height: 21px;
+  min-height: 21px;
+  margin: 2px 0 0;
+  flex: none;
+  accent-color: #075c47;
+}
+.remember-device small:not(:empty) {
+  display: block;
+  color: #49625e;
+  font-weight: 500;
+}
 .formwrap form,
 .stack {
   display: grid;

@@ -17,9 +17,16 @@ if (process.argv[2]==='stop') {
 if (!existsSync('.local/dbpass')) writeFileSync('.local/dbpass',random(),{flag:'wx',mode:0o600})
 const password=readFileSync('.local/dbpass','utf8').trim()
 if(!existsSync(data+'/PG_VERSION')) run('initdb',['-D',data,'-U','rd_owner','--encoding=UTF8','--locale=C','--auth=scram-sha-256','--pwfile='+resolve('.local/dbpass')])
-if(!existsSync(data+'/postmaster.pid')) run('pg_ctl',['start','-D',data,'-l',resolve('.local/postgres.log'),'-o','-h 127.0.0.1 -p '+port,'-w'])
-const client=new pg.Client({user:'rd_owner',password,host:'127.0.0.1',port,database:'postgres'})
-await client.connect()
+const connect=()=>new pg.Client({user:'rd_owner',password,host:'127.0.0.1',port,database:'postgres',connectionTimeoutMillis:5000})
+let client=connect()
+try {
+  await client.connect()
+} catch (error) {
+  if (error.code!=='ECONNREFUSED') throw error
+  run('pg_ctl',['start','-D',data,'-l',resolve('.local/postgres.log'),'-o','-h 127.0.0.1 -p '+port,'-w'])
+  client=connect()
+  await client.connect()
+}
 if(!existsSync('.local/appkey')) writeFileSync('.local/appkey',random(),{flag:'wx',mode:0o600})
 const appkey=readFileSync('.local/appkey','utf8').trim()
 if(!/^[a-f0-9]{64}$/.test(appkey)) throw Error('Kunci lokal rusak')

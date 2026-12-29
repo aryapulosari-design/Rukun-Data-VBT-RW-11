@@ -56,3 +56,29 @@ E2E mencakup bootstrap awal, aktivasi dan login MFA, pembuatan wilayah, undangan
 [Tambah RT desktop](screenshots/tambah-rt-1366.png) · [Tambah RT HP](screenshots/tambah-rt-390.png)
 
 [Super Admin](screenshots/platform-1366.png) · [Admin RW](screenshots/admin-rw-390.png) · [Ketua RT](screenshots/ketua_rt-390.png) · [Sekretaris](screenshots/sekretaris-390.png)
+
+## 29 Desember 2026 · FR-03 / AT-03 · Perangkat pribadi
+
+- Sebelum perubahan, simulasi sesi tanpa aktivitas dua hari menghasilkan 401 dan tes UI gagal menemukan pilihan perangkat. Setelah M002 pada rd_test, rd_e2e dan rd_local, tiga tes fokus AT-03 dan lima tes UI lulus.
+- Verifikasi dengan scripts/verify.ps1 setelah membetulkan lint tes menghasilkan 20 tes Rust dan 5 tes UI lulus. Format, Clippy, lint, TypeScript, kontrak dan build lulus.
+- Chrome pertama kali menemukan lebar kolom sandi aktivasi 0 px pada layar 390 px. Sesudah koreksi CSS, kolom berukuran 231 px. Build web diulang dan dua skenario npm run e2e lulus dalam 31,5 detik. Cookie persisten, sesi biasa, pembukaan /masuk dan keluar ikut diperiksa.
+- Pengujian tambahan dengan profil Chrome lokal khusus akun latihan menutup proses browser sepenuhnya lalu membukanya lagi di /masuk. Ringkasan platform tampil tanpa POST login atau MFA. Pintasan dijalankan setelah API dan Vite dihentikan. Readiness kembali 200.
+- Batas 30 hari diuji dengan simulasi waktu kedaluwarsa server. Belum ada uji 30 hari kalender atau perangkat HP fisik.
+
+## 29 Desember 2026 · Audit FR-03 / AT-03 dan FR-07 / AT-07
+
+| Perintah | Hasil akhir |
+| --- | --- |
+| `npm run e2e -- sesi.spec.ts` | Sebelum perubahan dua tes gagal. Sesudah perbaikan, dua tes Chrome dengan API simulasi lulus untuk sesi biasa dan sesi 30 hari. Menu Akun diperiksa di keduanya. |
+| `cargo test --locked --offline --test guards at_07_filter_dashboard_admin` | Awalnya dua pengurus tampil pada RT kosong. Setelah perbaikan satu tes lulus untuk RT kosong, RT berisi data, dan tampilan RW penuh. |
+| `cargo test --locked --offline --test flows at_07` | Dua tes lulus untuk penugasan ganda, RT saudara dan RW lain. |
+| `.\scripts\verify.ps1` | Exit 0. Format, Clippy, 21 tes Rust, lint, TypeScript, 5 tes Vitest, build web, pemeriksaan 60 operasi rancangan dan 42 pasangan FR/AT lulus. |
+| `npm --prefix frontend run e2e` | Empat skenario lulus dalam 48,5 detik. Dua memakai API simulasi, satu menguji layar masuk, dan satu menjalankan alur pengurus serta keluar antartab dengan API Rust dan PostgreSQL rd_e2e. |
+| `npm run typecheck` dan `npm run build` | Lulus setelah perubahan pemeriksa kontrak. |
+| HTTP setelah memulihkan profil lokal | GET /api/health/ready 200 tanpa penanda E2E. GET /api/v1/dashboard tanpa cookie 401. |
+
+Dua putaran awal pengujian browser gagal membaca isi respons ketika berpindah halaman. Menunggu validasi sebelum navigasi saja belum cukup. frontend/e2e/contract.ts sekarang menggunakan route.fetch untuk memeriksa respons server sebelum meneruskannya ke browser. Kontrak tidak dilonggarkan. Skenario kedua memakai dua tab nyata. Tidak ada data warga yang dipakai.
+
+Windows sempat menolak kompilasi ulang karena executable API digunakan. Server sementara dijalankan dari salinan lokal selama build dan dikembalikan ke executable baru setelah tes.
+
+Lihat [temuan dan keterbatasan](AUDIT_AKSES.md).

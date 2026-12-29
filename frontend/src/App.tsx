@@ -5,21 +5,36 @@ import Page, { Logo } from "./features/akses/Page";
 import { api, Problem, roles, type Role } from "./features/akses/api";
 const Dashboard = lazy(() => import("./features/akses/Dashboard"));
 type Context = { id: string; role: Role; region: string };
-type Current = { name: string; active: string | null; contexts: Context[] };
+type Current = {
+  remember_seconds: number;
+  name: string;
+  active: string | null;
+  contexts: Context[];
+};
+function notifySessionChange() {
+  if (!("BroadcastChannel" in window)) return;
+  const channel = new BroadcastChannel("rukundata-session");
+  channel.postMessage("changed");
+  channel.close();
+}
 export default function App() {
   const [signed, setSigned] = useState(
-    !["/masuk", "/lupa-sandi", "/aktivasi", "/atur-ulang"].includes(
-      location.pathname,
-    ),
+    !["/lupa-sandi", "/aktivasi", "/atur-ulang"].includes(location.pathname),
   );
   const [notice, setNotice] = useState("");
   const [choosing, choose] = useState(false);
   const cache = useQueryClient();
-  const { data, error, refetch } = useQuery({
+  const { data, error, refetch, dataUpdatedAt } = useQuery({
     queryKey: ["session"],
     queryFn: () => api<Current>("sessions/current"),
     enabled: signed,
   });
+  useEffect(() => {
+    if (!signed || !("BroadcastChannel" in window)) return;
+    const channel = new BroadcastChannel("rukundata-session");
+    channel.onmessage = () => location.reload();
+    return () => channel.close();
+  }, [signed]);
   function leave(message = "") {
     cache.clear();
     setSigned(false);
@@ -31,7 +46,7 @@ export default function App() {
     if (!signed) return;
     if (error instanceof Problem && error.status === 401) {
       leave(
-        location.pathname === "/"
+        ["/", "/masuk"].includes(location.pathname)
           ? ""
           : "Sesi berakhir. Silakan masuk kembali.",
       );
@@ -42,6 +57,29 @@ export default function App() {
       if (e.persisted) location.reload();
     };
     let timer: number;
+    if (data.remember_seconds > 0) {
+      const expires = dataUpdatedAt + data.remember_seconds * 1000;
+      const check = () => {
+        clearTimeout(timer);
+        const left = expires - Date.now();
+        if (left <= 0) {
+          leave("Sesi perangkat ini berakhir. Silakan masuk kembali.");
+        } else {
+          timer = window.setTimeout(check, Math.min(left, 86400000));
+        }
+      };
+      check();
+      const resume = () => {
+        if (document.visibilityState === "visible") void refetch();
+      };
+      document.addEventListener("visibilitychange", resume);
+      window.addEventListener("pageshow", onBack);
+      return () => {
+        clearTimeout(timer);
+        document.removeEventListener("visibilitychange", resume);
+        window.removeEventListener("pageshow", onBack);
+      };
+    }
     const restart = () => {
       clearTimeout(timer);
       timer = window.setTimeout(
@@ -57,12 +95,13 @@ export default function App() {
       window.removeEventListener("rd:activity", restart);
       window.removeEventListener("pageshow", onBack);
     };
-  }, [signed, error, data]);
+  }, [signed, error, data, dataUpdatedAt, refetch]);
   if (!signed)
     return (
       <Page
         notice={notice}
         onLogin={() => {
+          notifySessionChange();
           setNotice("");
           setSigned(true);
         }}
@@ -84,6 +123,7 @@ export default function App() {
   const ctx = data.contexts.find((c) => c.id === data.active);
   async function logout(all = false) {
     await api(all ? "sessions" : "sessions/current", undefined, "DELETE");
+    notifySessionChange();
     leave();
   }
   if (!ctx || choosing)
@@ -101,6 +141,7 @@ export default function App() {
             onClick={async () => {
               try {
                 await api("sessions/context", { assignment_id: c.id });
+                notifySessionChange();
                 cache.removeQueries({ queryKey: ["dashboard"] });
                 await refetch();
                 choose(false);
@@ -134,6 +175,11 @@ export default function App() {
         key={ctx.id}
         ctx={ctx}
         name={data.name}
+        expiresAt={
+          data.remember_seconds
+            ? dataUpdatedAt + data.remember_seconds * 1000
+            : null
+        }
         onExpire={() =>
           leave("Sesi berakhir atau izin berubah. Silakan masuk kembali.")
         }

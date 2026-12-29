@@ -34,6 +34,7 @@ type Fields = {
   password: string;
   otp: string;
   recovery_code: string;
+  remember_device: boolean;
 };
 const copy: Record<Step, [string, string, string?]> = {
   login: [
@@ -178,7 +179,11 @@ export default function Page({
         setChallenge(s.challenge_id);
         go("mfa");
       } else if (step === "mfa") {
-        await api("sessions/mfa", { challenge_id: challenge, otp: f.otp });
+        await api("sessions/mfa", {
+          challenge_id: challenge,
+          otp: f.otp,
+          remember_device: f.remember_device,
+        });
         onLogin();
       } else if (step === "forgot") {
         await api("password/request", { email: f.email.trim() });
@@ -417,6 +422,15 @@ export default function Page({
                 <p role="alert" className="error">
                   {error}
                 </p>
+              )}
+              {step === "mfa" && (
+                <label className="remember-device">
+                  <input type="checkbox" {...register("remember_device")} />
+                  <span>
+                    Ingat perangkat ini selama 30 hari
+                    <small>Gunakan hanya di perangkat pribadi.</small>
+                  </span>
+                </label>
               )}
               <Button className="submit" type="submit" disabled={isSubmitting}>
                 {isSubmitting ? (

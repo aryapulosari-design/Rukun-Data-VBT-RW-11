@@ -4,6 +4,8 @@ Gunakan data rekaan dan perangkat pribadi. Akses [halaman masuk](http://localhos
 
 ## 1. Menjalankan aplikasi
 
+Pada Windows dengan Chrome, klik dua kali **Buka RukunData.cmd** di folder utama setelah instalasi. Pintasan membuka profil Chrome khusus dan menjalankan layanan bila perlu. Gunakan pintasan yang sama setiap kali membuka aplikasi. Profil Chrome lain memiliki sesi sendiri. Di komputer bersama jangan aktifkan pilihan mengingat perangkat. Jika baru memperbarui versi sebelumnya, hentikan layanan aplikasi dan jalankan `.\scripts\setup.ps1` sekali untuk menerapkan M002.
+
 Pada instalasi yang sudah siap, bila halaman belum berjalan, buka PowerShell dan jalankan satu perintah.
 
 ```powershell
@@ -39,6 +41,10 @@ Bootstrap hanya menerbitkan undangan saat belum ada Super Admin atau undangan bo
 2. Ketik enam angka, pilih **Aktifkan akun**, lalu simpan kode pemulihan sekali pakai secara terpisah. Jangan mengambil screenshot pada tahap ini.
 3. Masuk dengan email tadi, kata sandi pribadi dan kode autentikator yang berlaku. Bila kode sudah pernah digunakan untuk login, tunggu kode berikutnya.
 4. Tidak ada pendaftaran, pilihan jabatan saat login atau kata sandi bawaan. Untuk akun dengan beberapa penugasan, pilih satu setelah MFA. Gunakan **Akun → Ganti penugasan** untuk berpindah.
+
+### Membuka kembali tanpa login
+
+Di layar verifikasi, centang **Ingat perangkat ini selama 30 hari** hanya di komputer pribadi. Buka http://localhost:5173/ di profil browser yang sama. Cukup tutup tab saat selesai. Memilih **Keluar** atau menghapus cookie mengakhiri akses di browser itu. Mode privat tidak menyimpan sesi setelah semua jendelanya ditutup. Kode pemulihan hanya digunakan jika autentikator tidak dapat diakses.
 
 ## 3. Menambah RW, RT dan pengurus
 

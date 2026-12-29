@@ -75,12 +75,19 @@ fn csrf(token: &str) -> String {
     hex::encode(hash(format!("rd-csrf|{token}")))
 }
 fn response(data: Value, token: Option<&str>, rotate: bool) -> Response {
+    let seconds = data["remember_seconds"].as_i64().unwrap_or(0);
     let mut r = Json(data).into_response();
     if let Some(key) = token {
         r.headers_mut()
             .insert("x-csrf-token", csrf(key).parse().unwrap());
         if rotate {
-            let expiry = if key.is_empty() { "; Max-Age=0" } else { "" };
+            let expiry = if key.is_empty() {
+                "; Max-Age=0".to_owned()
+            } else if seconds > 0 {
+                format!("; Max-Age={seconds}")
+            } else {
+                String::new()
+            };
             r.headers_mut().insert(
                 "set-cookie",
                 format!("rd_session={key}; Path=/api; Secure; HttpOnly; SameSite=Strict{expiry}")
@@ -154,7 +161,7 @@ async fn private(
     }
     let tx = ctx.db.begin().await?;
     scope(&tx, "auth", None).await?;
-    let session=tx.query_one_raw(sql!("UPDATE sessions s SET last_seen_at=now() FROM users u WHERE s.user_id=u.id AND u.disabled_at IS NULL AND s.token_hash=$1 AND s.verified AND s.revoked_at IS NULL AND s.expires_at>now() AND s.last_seen_at>now()-interval '30 min' RETURNING s.id,s.user_id,s.assignment_id,u.name",hash(key))).await?.ok_or(EXPIRED)?;
+    let session=tx.query_one_raw(sql!("UPDATE sessions s SET last_seen_at=now() FROM users u WHERE s.user_id=u.id AND u.disabled_at IS NULL AND s.token_hash=$1 AND s.verified AND s.revoked_at IS NULL AND s.expires_at>now() AND (s.remembered OR s.last_seen_at>now()-interval '30 min') RETURNING s.id,s.user_id,s.assignment_id,u.name,CASE WHEN s.remembered THEN greatest(1,floor(extract(epoch from s.expires_at-now()))::bigint) ELSE 0 END AS remember_seconds",hash(key))).await?.ok_or(EXPIRED)?;
     let sid: Uuid = get(&session, "id")?;
     let user: Uuid = get(&session, "user_id")?;
     let active: Option<Uuid> = get(&session, "assignment_id")?;
@@ -187,7 +194,7 @@ async fn private(
         if !contexts.iter().any(|x| x["id"] == json!(selected)) {
             selected = None
         }
-        json!({"status":"verified","active":selected,"contexts":contexts,"name":get::<String>(&session,"name")?})
+        json!({"status":"verified","active":selected,"contexts":contexts,"remember_seconds":get::<i64>(&session,"remember_seconds")?,"name":get::<String>(&session,"name")?})
     } else {
         let a = Actor::load(&tx, user, active.ok_or(DENIED)?).await?;
         if write {

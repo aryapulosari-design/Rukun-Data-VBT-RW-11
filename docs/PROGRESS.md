@@ -32,6 +32,16 @@
 
 **Verifikasi.** [Hasil tes dan screenshot](TEST_RESULTS.md), [keputusan dan konflik](DECISIONS.md), [batasan](KNOWN_ISSUES.md), [riwayat](CHANGELOG.md), [cara menjalankan](LOCAL.md).
 
+## Pembaruan 29 Desember 2026
+
+- [x] FR-03 / AT-03. Pilihan perangkat pribadi dan pemulihan sesi setelah Chrome ditutup. Lihat [hasil verifikasi](TEST_RESULTS.md). Perubahan mencakup M002, layanan dan controller akses, App.tsx, Page.tsx, style.css, tes, kontrak API dan pintasan Windows.
+
+## Audit akses 29 Desember 2026
+
+- [x] FR-03 / AT-03. Uji keluar lintas tab dan penjelasan masa sesi pada halaman Akun.
+- [x] FR-07 / AT-07. Periksa beranda terfilter untuk RT kosong dan RT berisi data sintetis. Pembuktian unduhan dan registri tetap tertunda.
+- [Temuan menurut prioritas](AUDIT_AKSES.md) dan [catatan tes](TEST_RESULTS.md).
+
 ## Antrean sesudah lingkup ini
 
 | Fase | Checklist dan kriteria penerimaan | Berkas, hasil dan verifikasi |

@@ -107,6 +107,9 @@ async function login(page: Page, account: Account) {
   const totp = new TOTP({ secret: account.seed });
   if (totp.remaining() < 3000)
     await page.waitForTimeout(totp.remaining() + 100);
+  const remember = page.getByRole("checkbox", { name: /Ingat perangkat/ });
+  await expect(remember).not.toBeChecked();
+  if (account.email === "platform@example.test") await remember.check();
   await page.getByLabel("Kode verifikasi").fill(totp.generate());
   await page.getByRole("button", { name: "Verifikasi dan masuk" }).click();
   await expect(page.getByRole("navigation")).toBeVisible();
@@ -121,7 +124,7 @@ test("Aktivasi MFA, tambah RW, RT, undang Admin RW dan logout", async ({
     "Hentikan API lokal dan jalankan scripts/start.ps1 -ProfileName e2e",
   ).toBe("1");
   expect(existsSync(mailbox), "Kotak surat E2E belum tersedia").toBe(true);
-  const verify = watch(page);
+  const verify = await watch(page);
   const account: Account = existsSync(secretFile)
     ? JSON.parse(readFileSync(secretFile, "utf8"))
     : await activate(page, "platform@example.test");
@@ -131,6 +134,13 @@ test("Aktivasi MFA, tambah RW, RT, undang Admin RW dan logout", async ({
       flag: "wx",
     });
   await login(page, account);
+  const saved = (await page.context().cookies()).find(
+    (c) => c.name === "rd_session",
+  );
+  expect(saved?.expires).toBeGreaterThan(Date.now() / 1000 + 29 * 86400);
+  expect(saved?.httpOnly && saved.secure).toBe(true);
+  await page.goto("/masuk");
+  await expect(page.getByText("Ringkasan platform")).toBeVisible();
   await page.setViewportSize({ width: 1366, height: 850 });
   await expect(page.getByText("Ringkasan platform")).toBeVisible();
   const code = randomUUID();
@@ -177,14 +187,24 @@ test("Aktivasi MFA, tambah RW, RT, undang Admin RW dan logout", async ({
   await expect(dialog).toBeHidden();
   await page.reload();
   await expect(page.getByText("Ringkasan platform")).toBeVisible();
+  const secondTab = await page.context().newPage();
+  await secondTab.goto("/masuk");
+  await expect(secondTab.getByText("Ringkasan platform")).toBeVisible();
+  await page.bringToFront();
   await screenshot(page, "platform-1366");
   await axe(page);
   await page.getByRole("button", { name: "Akun", exact: true }).click();
   await page.getByRole("button", { name: "Keluar", exact: true }).click();
   await expect(page.getByText("Selamat datang kembali")).toBeVisible();
+  await expect(secondTab.getByText("Selamat datang kembali")).toBeVisible();
+  await secondTab.close();
   await page.setViewportSize({ width: 390, height: 844 });
   const admin = await activate(page, email);
   await login(page, admin);
+  expect(
+    (await page.context().cookies()).find((c) => c.name === "rd_session")
+      ?.expires,
+  ).toBe(-1);
   await expect(page.getByRole("heading", { level: 1 })).toContainText(name);
   await expect(page.getByRole("button", { name: "Tambah RW" })).toHaveCount(0);
   await screenshot(page, "admin-rw-390");
@@ -240,7 +260,7 @@ test("Aktivasi MFA, tambah RW, RT, undang Admin RW dan logout", async ({
       .click();
     await expect(page.getByText("Selamat datang kembali")).toBeVisible();
   }
-  await verify();
+  verify();
   await page.goBack();
   await expect(page.getByRole("navigation")).toHaveCount(0);
   expect(
